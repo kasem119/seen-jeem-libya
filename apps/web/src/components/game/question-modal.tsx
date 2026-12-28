@@ -1,0 +1,108 @@
+import Image from "next/image";
+import { other, type Controls } from "@/hooks/use-mock-match";
+import { Modal } from "../ui/modal";
+import { TripoliArchFrame } from "../ui/tripoli-arch-frame";
+import { Badge, Num } from "../ui/badge";
+import { Button } from "../ui/button";
+import { TimerRing } from "./timer-ring";
+import { AwardSheet } from "./award-sheet";
+import { StealOverlay } from "./steal-overlay";
+import { LifelineBar } from "./lifeline-bar";
+import { ar, colors } from "./copy-ar";
+export function QuestionModal({ s, send }: Controls) {
+  const { phase: p, tieBreaker: t, activeCell: c, settings: x } = s,
+    q = t?.question ?? c?.question;
+  if (!q) return null;
+  const steal = p === "stealActive",
+    team = s.teams[steal ? other(s.activeTeam) : s.activeTeam],
+    pre = p === "cellSelected",
+    shown = p === "reveal" || t?.isAnswerRevealed;
+  const title = t
+    ? ar.tie
+    : (s.board.find((b) => b.categoryId === q.categoryId)?.nameAr ?? "");
+  const reveal = () => send({ type: "REVEAL_ANSWER" });
+  const clock = [s.matchId, q.id, p, t?.round].join("/");
+  return (
+    <Modal title={title}>
+      <TripoliArchFrame />
+      <div className="row">
+        <Badge color={colors[team.color]}>{team.name}</Badge>
+        <h3>{title}</h3>
+        <Badge>
+          <Num n={q.tier} /> {ar.points}
+        </Badge>
+      </div>
+      {!pre && (
+        <>
+          <h2 className="prompt">{q.promptText}</h2>
+          {q.mediaUrl && (
+            <Image
+              unoptimized
+              className="mx-auto max-h-[25vh] object-contain"
+              src={q.mediaUrl}
+              alt={q.mediaAltAr ?? title}
+              width={480}
+              height={300}
+            />
+          )}
+        </>
+      )}
+      {shown ? (
+        <>
+          <h2 aria-live="polite">{q.answerText}</h2>
+          <p>{q.explanation}</p>
+          {t ? (
+            <div className="row">
+              <Button
+                variant="primary"
+                onClick={() => send({ type: "AWARD", to: s.activeTeam })}
+              >
+                {ar.correct}
+              </Button>
+              <Button onClick={() => send({ type: "AWARD", to: "none" })}>
+                {ar.wrong}
+              </Button>
+            </div>
+          ) : (
+            <AwardSheet s={s} send={send} />
+          )}
+        </>
+      ) : (
+        <>
+          {!pre && (
+            <TimerRing
+              key={clock}
+              clock={clock}
+              total={
+                t
+                  ? x.tiebreakerSeconds
+                  : steal
+                    ? x.stealSeconds
+                    : x.answerSeconds + (c?.bonusSecondsAdded ?? 0)
+              }
+              expire={() => send({ type: "TIMER_EXPIRED" })}
+            />
+          )}
+          {!t && !steal && <LifelineBar s={s} send={send} />}
+          {steal ? (
+            <StealOverlay name={team.name} reveal={reveal} />
+          ) : (
+            <div className="row">
+              {p === "questionActive" && x.stealEnabled && (
+                <Button onClick={() => send({ type: "START_STEAL" })}>
+                  {ar.steal}
+                </Button>
+              )}
+              <Button
+                variant="primary"
+                onClick={pre ? () => send({ type: "SHOW_QUESTION" }) : reveal}
+              >
+                {pre ? ar.show : ar.reveal}
+              </Button>
+            </div>
+          )}
+        </>
+      )}
+    </Modal>
+  );
+}
