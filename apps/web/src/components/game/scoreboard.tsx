@@ -3,7 +3,7 @@ import { animate, useReducedMotion } from "motion/react";
 import { TEAM_IDS, LIFELINE_TYPES, type MatchState } from "@sjl/shared";
 import { Badge, Num } from "../ui/badge";
 import { ar, colors } from "./copy-ar";
-import { other } from "@/hooks/use-mock-match";
+import { other } from "@/hooks/use-match";
 function Score({ value, reduce }: { value: number; reduce: boolean }) {
   const os = useReducedMotion(),
     last = useRef(value),
@@ -26,7 +26,8 @@ function Score({ value, reduce }: { value: number; reduce: boolean }) {
 }
 export function Scoreboard({ s }: { s: MatchState }) {
   const current =
-    s.phase === "stealActive" ? other(s.activeTeam) : s.activeTeam;
+    s.tieBreaker?.currentTeam ??
+    (s.phase === "stealActive" ? other(s.activeTeam) : s.activeTeam);
   return (
     <header className="duo scores">
       {TEAM_IDS.map((id) => {
@@ -46,9 +47,9 @@ export function Scoreboard({ s }: { s: MatchState }) {
                 {LIFELINE_TYPES.map((k) => (
                   <span
                     key={k}
-                    data-used={t.lifelines[k]}
+                    data-used={!t.lifelines[k]}
                     title={
-                      ar[k] + " • " + (t.lifelines[k] ? ar.used : ar.ready)
+                      ar[k] + " • " + (t.lifelines[k] ? ar.ready : ar.used)
                     }
                   >
                     {ar[k]}

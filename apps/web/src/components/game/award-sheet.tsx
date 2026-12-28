@@ -1,4 +1,4 @@
-import { other, type Controls } from "@/hooks/use-mock-match";
+import { other, type Controls } from "@/hooks/use-match";
 import { Button } from "../ui/button";
 import { Num } from "../ui/badge";
 import { ar, colors } from "./copy-ar";

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { useMockMatch } from "@/hooks/use-mock-match";
+import { useMatch } from "@/hooks/use-match";
 import { cue, useSfx } from "@/hooks/use-sfx";
 import type { GameAction } from "@sjl/shared";
 import { BRAND } from "@/config/brand";
@@ -13,11 +13,10 @@ import { GameBoard } from "@/components/game/game-board";
 import { Scoreboard } from "@/components/game/scoreboard";
 import { ResultsView } from "@/components/game/results-view";
 import { QuestionModal } from "@/components/game/question-modal";
-import { CategoryCard } from "@/components/game/category-card";
-import { catalog } from "@/components/game/samples";
+import { Draft } from "@/components/game/draft";
 import { ar, colors } from "@/components/game/copy-ar";
 export default function Play() {
-  const { match: s, dispatch, configure } = useMockMatch(),
+  const { match: s, dispatch, configure, error, demo } = useMatch(),
     { enabled, sound } = useSfx(),
     [panel, open] = useState("");
   if (!s)
@@ -28,8 +27,8 @@ export default function Play() {
     );
   const close = () => open("");
   function send(a: GameAction) {
-    dispatch(a);
-    const phase = useMockMatch.getState().match?.phase;
+    if (!dispatch(a)) return;
+    const phase = useMatch.getState().match?.phase;
     if (a.type === "SELECT_CELL" || a.type === "AWARD")
       localStorage.removeItem("sjl-clock");
     cue(
@@ -47,18 +46,20 @@ export default function Play() {
     );
   }
   const picked = s.draft.pickedCategoryIds,
-    team = s.teams[s.activeTeam],
+    team = s.teams[s.draft.currentDrafter],
     draft = s.phase === "categoryDraft",
     done = s.phase === "finished";
   return (
     <>
+      {error && <p role="alert">{error}</p>}
+      {demo && <p>{ar.demo}</p>}
       {done ? (
         <ResultsView s={s} send={send} />
       ) : draft ? (
         <>
           <header>
             <h1>{ar.draft}</h1>
-            <p>{ar.demo}</p>
+
             <h3 aria-live="polite">
               {ar.turn}{" "}
               <bdi style={{ color: colors[team.color] }}>{team.name}</bdi>
@@ -67,18 +68,7 @@ export default function Play() {
               </bdi>
             </h3>
           </header>
-          <div className="draft">
-            {catalog.map((category) => (
-              <CategoryCard
-                key={category.id}
-                category={category}
-                order={picked.indexOf(category.id) + 1}
-                pick={() =>
-                  send({ type: "PICK_CATEGORY", categoryId: category.id })
-                }
-              />
-            ))}
-          </div>
+          <Draft key={s.matchId} s={s} send={send} />
         </>
       ) : (
         <>

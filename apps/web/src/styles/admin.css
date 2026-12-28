@@ -1,0 +1,201 @@
+.office {
+  min-height: 100dvh;
+  color: var(--color-text);
+  background:
+    radial-gradient(ellipse at 75% 0%, #183860, transparent 58vh),
+    var(--color-bg);
+  padding: clamp(1rem, 3vw, 3rem) max(4vw, calc((100vw - 76rem) / 2));
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  & :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  & :is(header, .headline, .tools, nav) {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+  & :is(header, .headline) {
+    justify-content: space-between;
+  }
+  & :is(h1, h2, h3, header strong) {
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+  & :is(h1, header strong, legend) {
+    color: var(--color-gold-soft);
+  }
+  & h1 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+  }
+  & h2,
+  & header strong {
+    font-size: 1.45rem;
+  }
+  & h3 {
+    font-size: 1.2rem;
+  }
+  & nav {
+    margin-block: 1.5rem 2rem;
+    border-block-end: 1px solid #e9dcc333;
+  }
+  & nav a {
+    padding: 0.75rem 0.5rem;
+    border-block-end: 3px solid transparent;
+    color: #c5d5ef;
+  }
+  & nav a[aria-current] {
+    color: var(--color-gold-soft);
+    border-color: var(--color-gold);
+  }
+  & :is(button, input, textarea, select) {
+    min-height: 44px;
+    min-width: 44px;
+    border-radius: 0.65rem;
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid #a7bdd35e;
+    padding: 0.55rem 0.85rem;
+  }
+  & button {
+    cursor: pointer;
+    background: var(--color-surface-2);
+    font-weight: 700;
+  }
+  & .gold {
+    color: var(--color-bg);
+    background: linear-gradient(#f2d28b, #d9a441);
+  }
+  & button:enabled:hover,
+  & summary:hover {
+    background-color: #224773;
+  }
+  & button:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+  & .seal {
+    border-radius: 1rem;
+    padding: 0.15rem 0.75rem;
+    font-weight: bold;
+    background: #f2d28b;
+    color: var(--color-bg);
+  }
+  & [data-status="approved"] {
+    background: #62dbca;
+  }
+  & :is([data-status="retired"], [data-status="draft"]) {
+    background: #bdcce1;
+  }
+  & :is(input, textarea, select) {
+    display: block;
+    width: 100%;
+    margin-block-start: 0.25rem;
+  }
+  & label {
+    display: block;
+    color: #dbebff;
+    font-weight: 500;
+    min-width: 0;
+  }
+  & :is(article, details, dialog, .login form, .filters, fieldset) {
+    background: var(--color-surface);
+    border: 1px solid #e9dcc32a;
+    border-radius: 1rem;
+    padding: 1.2rem;
+    margin-block: 1rem;
+    min-width: 0;
+  }
+  & .filters,
+  & .library {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    gap: 1rem;
+  }
+  & .library article {
+    margin: 0;
+  }
+  & details {
+    padding: 0;
+    overflow: hidden;
+  }
+  & summary {
+    cursor: pointer;
+    padding: 1.2rem;
+  }
+  & summary strong {
+    margin-inline: 0.7rem;
+    font-size: 1.1rem;
+  }
+  & .details {
+    padding: 1.2rem;
+    border-block-start: 1px solid #ffffff20;
+  }
+  & .details a {
+    color: #7fe4da;
+    text-decoration: underline;
+    display: inline-block;
+  }
+  & dl > div {
+    display: grid;
+    grid-template-columns: min(32%, 11rem) 1fr;
+    padding-block: 0.65rem;
+  }
+  & dt {
+    color: #b5cbe6;
+  }
+  & time,
+  & bdi {
+    font-variant-numeric: tabular-nums;
+    color: #c6d6ee;
+  }
+  & :is(p, .tools) {
+    margin-block: 0.65rem;
+  }
+  & [role="alert"] {
+    color: #ffb1ab;
+  }
+  & dialog {
+    color: inherit;
+    margin: auto;
+    width: min(94vw, 48rem);
+    max-height: 92dvh;
+    overflow: auto;
+  }
+  & dialog::backdrop {
+    background: #020a19cc;
+    backdrop-filter: blur(8px);
+  }
+  & form > label,
+  & fieldset > label {
+    margin-block: 0.85rem;
+  }
+  & fieldset,
+  & form .filters {
+    background: #16305a88;
+  }
+  & .login {
+    min-height: 85dvh;
+    display: grid;
+    place-items: center;
+  }
+  & .login form {
+    width: min(100%, 27rem);
+    padding: clamp(1rem, 4vw, 2rem);
+    box-shadow: 0 20px 70px #02091680;
+    border-block-start: 3px solid var(--color-gold);
+  }
+  & .login :is(h1, h2) {
+    text-align: center;
+  }
+  & .login .crest {
+    max-width: 13rem;
+    margin: auto;
+  }
+  & .login button {
+    width: 100%;
+    margin-block-start: 0.7rem;
+  }
+}

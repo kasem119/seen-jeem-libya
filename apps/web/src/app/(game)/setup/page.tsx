@@ -8,7 +8,7 @@ import {
   type TeamId,
 } from "@sjl/shared";
 import { BRAND } from "@/config/brand";
-import { defaults, toss, useMockMatch, other } from "@/hooks/use-mock-match";
+import { defaults, toss, useMatch, other } from "@/hooks/use-match";
 import { cue, useSfx } from "@/hooks/use-sfx";
 import { ar, colors } from "@/components/game/copy-ar";
 import { Crest } from "@/components/game/crest";
@@ -19,7 +19,7 @@ import { ConfirmDialog } from "@/components/ui/confirm-dialog";
 import { Num } from "@/components/ui/badge";
 export default function Setup() {
   const router = useRouter(),
-    { match, dispatch } = useMockMatch(),
+    { match, dispatch } = useMatch(),
     { enabled, sound } = useSfx();
   const [starter, flip] = useState<TeamId>(toss),
     [names, name] = useState(ar.teams),
@@ -92,11 +92,7 @@ export default function Setup() {
         ))}
       </div>
       <div className="row">
-        <Button
-          variant="ghost"
-          title={ar.flip}
-          onClick={() => flip(toss())}
-        >
+        <Button variant="ghost" title={ar.flip} onClick={() => flip(toss())}>
           ⚄ {ar.starter}{" "}
           <bdi style={{ color: colors[palette[starter]] }}>
             {label(starter)}
