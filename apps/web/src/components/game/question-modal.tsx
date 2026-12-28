@@ -1,5 +1,7 @@
+import { getEffectiveQuestionSeconds } from "@sjl/game-engine";
+import { useMatch } from "@/hooks/use-match";
 import Image from "next/image";
-import { other, type Controls } from "@/hooks/use-mock-match";
+import { other, type Controls } from "@/hooks/use-match";
 import { Modal } from "../ui/modal";
 import { TripoliArchFrame } from "../ui/tripoli-arch-frame";
 import { Badge, Num } from "../ui/badge";
@@ -12,9 +14,12 @@ import { ar, colors } from "./copy-ar";
 export function QuestionModal({ s, send }: Controls) {
   const { phase: p, tieBreaker: t, activeCell: c, settings: x } = s,
     q = t?.question ?? c?.question;
+  const localTie = useMatch((state) => state.localTie);
+  const error = useMatch((state) => state.error);
   if (!q) return null;
   const steal = p === "stealActive",
-    team = s.teams[steal ? other(s.activeTeam) : s.activeTeam],
+    team =
+      s.teams[t?.currentTeam ?? (steal ? other(s.activeTeam) : s.activeTeam)],
     pre = p === "cellSelected",
     shown = p === "reveal" || t?.isAnswerRevealed;
   const title = t
@@ -25,6 +30,8 @@ export function QuestionModal({ s, send }: Controls) {
   return (
     <Modal title={title}>
       <TripoliArchFrame />
+      {localTie && t && <p>{ar.localTie}</p>}
+      {error && <p role="alert">{error}</p>}
       <div className="row">
         <Badge color={colors[team.color]}>{team.name}</Badge>
         <h3>{title}</h3>
@@ -55,7 +62,7 @@ export function QuestionModal({ s, send }: Controls) {
             <div className="row">
               <Button
                 variant="primary"
-                onClick={() => send({ type: "AWARD", to: s.activeTeam })}
+                onClick={() => send({ type: "AWARD", to: t.currentTeam })}
               >
                 {ar.correct}
               </Button>
@@ -78,9 +85,9 @@ export function QuestionModal({ s, send }: Controls) {
                   ? x.tiebreakerSeconds
                   : steal
                     ? x.stealSeconds
-                    : x.answerSeconds + (c?.bonusSecondsAdded ?? 0)
+                    : getEffectiveQuestionSeconds(s)
               }
-              expire={() => send({ type: "TIMER_EXPIRED" })}
+              expire={t ? reveal : () => send({ type: "TIMER_EXPIRED" })}
             />
           )}
           {!t && !steal && <LifelineBar s={s} send={send} />}

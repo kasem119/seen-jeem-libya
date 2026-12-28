@@ -2,8 +2,7 @@ import {
   CATEGORY_IDS,
   type CategorySummary,
   type MatchQuestion,
-  type BoardColumn,
-  type BoardCell,
+  type MatchPoolData,
 } from "@sjl/shared";
 import { digits } from "./copy-ar";
 // Local puzzle fixtures only. No publication or catalog writes.
@@ -157,34 +156,17 @@ export function puzzle(categoryId: string, k: number): MatchQuestion {
     acceptableAnswers: [],
   };
 }
-export function buildBoard(ids: readonly string[]): BoardColumn[] {
-  return ids.map((categoryId) => {
-    const cells: BoardCell[] = [];
-    for (let j = 0; j < 6; j += 2) {
-      const flip = Math.random() < 0.5;
-      for (const slotIndex of [0, 1] as const) {
-        const question = puzzle(
-          categoryId,
-          j + (flip ? 1 - slotIndex : slotIndex),
-        );
-        cells.push({
-          cellId: question.id,
-          categoryId,
-          tier: question.tier,
-          slotIndex,
-          question,
-          isPlayed: false,
-          awardedTo: null,
-          awardedPoints: 0,
-          usedLifeline: null,
-        });
-      }
-    }
-    return {
+
+export function demoPool(ids: readonly string[]): MatchPoolData {
+  return {
+    categories: ids.map((categoryId) => ({
       categoryId,
       nameAr: catalog.find((c) => c.id === categoryId)?.nameAr ?? categoryId,
       coverMediaUrl: null,
-      cells,
-    };
-  });
+      questions: Array.from({ length: 6 }, (_, k) => puzzle(categoryId, k)),
+    })),
+    reserveTieBreakerQuestions: catalog
+      .filter((c) => !ids.includes(c.id))
+      .flatMap((c) => [6, 2, 3].map((k) => puzzle(c.id, k))),
+  };
 }

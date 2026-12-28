@@ -1,4 +1,4 @@
-import type { Controls } from "@/hooks/use-mock-match";
+import type { Controls } from "@/hooks/use-match";
 import { motion } from "motion/react";
 import { Num } from "../ui/badge";
 import { colors, ar } from "./copy-ar";

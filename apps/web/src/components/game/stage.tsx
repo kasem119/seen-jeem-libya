@@ -1,14 +1,12 @@
 "use client";
 import { useState, useEffect } from "react";
-import { useMockMatch } from "@/hooks/use-mock-match";
+import { useMatch } from "@/hooks/use-match";
 import { MotionConfig } from "motion/react";
 export function Stage({ children }: { children: React.ReactNode }) {
   const [ready, set] = useState(false);
-  const reduced = useMockMatch((x) => x.match?.settings.reducedMotion);
+  const reduced = useMatch((x) => x.match?.settings.reducedMotion);
   useEffect(() => {
-    void Promise.resolve(useMockMatch.persist.rehydrate()).then(() =>
-      set(true),
-    );
+    void Promise.resolve(useMatch.persist.rehydrate()).then(() => set(true));
   }, []);
   return (
     <MotionConfig reducedMotion={reduced ? "always" : "user"}>

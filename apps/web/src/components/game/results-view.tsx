@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { toss, type Controls } from "@/hooks/use-mock-match";
+import { toss, type Controls } from "@/hooks/use-match";
 import { ar, colors } from "./copy-ar";
 import { Button } from "../ui/button";
 import { Num } from "../ui/badge";

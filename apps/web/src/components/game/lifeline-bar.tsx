@@ -1,5 +1,6 @@
+import { canUseLifeline } from "@sjl/game-engine";
 import { LIFELINE_TYPES } from "@sjl/shared";
-import type { Controls } from "@/hooks/use-mock-match";
+import type { Controls } from "@/hooks/use-match";
 import { Button } from "../ui/button";
 import { Badge, Num } from "../ui/badge";
 import { ar } from "./copy-ar";
@@ -10,7 +11,7 @@ export function LifelineBar({ s, send }: Controls) {
       {l ? (
         <Badge>
           {ar[l]}{" "}
-          {l === "twoAnswers" ? (
+          {s.activeCell?.attemptsAllowed === 2 ? (
             <>
               <Num n={2} /> {ar.attempts}
             </>
@@ -29,7 +30,7 @@ export function LifelineBar({ s, send }: Controls) {
         ).map((k) => (
           <Button
             key={k}
-            disabled={s.teams[s.activeTeam].lifelines[k]}
+            disabled={!canUseLifeline(s, k)}
             onClick={() => send({ type: "USE_LIFELINE", lifeline: k })}
           >
             {ar[k]}
