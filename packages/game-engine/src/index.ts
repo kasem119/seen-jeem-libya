@@ -30,3 +30,22 @@ export type {
   TeamLifelines,
   TieBreakerState,
 } from "@sjl/shared";
+
+export {
+  buildBoardFromPool,
+  createDefaultSettings,
+  createInitialMatchState,
+  createTeam,
+  otherTeam,
+  type BuildBoardOptions,
+  type CategoryPoolInput,
+} from "./state";
+export { reduceMatchState } from "./reducer";
+export {
+  canUseLifeline,
+  getActiveTeam,
+  getEffectiveQuestionSeconds,
+  getOpposingTeam,
+  getRemainingCellsCount,
+  selectTieBreakerQuestion,
+} from "./selectors";
