@@ -11,7 +11,7 @@ import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 const statusQuerySchema = z
-  .enum(["draft", "pending_review", "approved", "retired"])
+  .enum(["draft", "pending_review", "approved", "rejected", "retired"])
   .optional();
 
 export async function GET(request: Request) {
@@ -70,8 +70,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const normalizedStatus: QuestionStatus =
-    q.status === "rejected" ? "draft" : q.status;
+  const normalizedStatus: QuestionStatus = q.status;
 
   await insertQuestionWithSources(db, {
     id: q.id,

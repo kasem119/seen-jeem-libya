@@ -5,7 +5,7 @@ import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 const updateStatusSchema = z.object({
-  status: z.enum(["draft", "pending_review", "approved", "retired"]),
+  status: z.enum(["draft", "pending_review", "approved", "rejected", "retired"]),
 });
 
 export async function PATCH(
@@ -28,14 +28,16 @@ export async function PATCH(
     return jsonError("VALIDATION_ERROR", "Invalid status value.", 400);
   }
 
-  // Human publishing gate: only `owner` may approve or retire questions.
+  // Human publishing gate: only `owner` may approve, reject, or retire questions.
   if (
-    (parsed.data.status === "approved" || parsed.data.status === "retired") &&
+    (parsed.data.status === "approved" ||
+      parsed.data.status === "rejected" ||
+      parsed.data.status === "retired") &&
     guard.session.role !== "owner"
   ) {
     return jsonError(
       "FORBIDDEN",
-      "Only an authenticated owner can approve or retire questions.",
+      "Only an authenticated owner can approve, reject, or retire questions.",
       403,
     );
   }

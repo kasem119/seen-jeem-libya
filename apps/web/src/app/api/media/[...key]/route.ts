@@ -6,7 +6,10 @@ export async function GET(
 ) {
   const { key } = await context.params;
   const r2Key = key.join("/");
-  if (!r2Key.startsWith("media/") || r2Key.includes("..")) {
+  if (
+    (!r2Key.startsWith("media/") && !r2Key.startsWith("categories/")) ||
+    r2Key.includes("..")
+  ) {
     return new Response("Not Found", { status: 404 });
   }
 

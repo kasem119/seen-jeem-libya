@@ -339,15 +339,126 @@ export async function listAdminQuestions(
     conditions.push(eq(questions.status, filters.status));
   }
 
-  const query = db
+  const baseQuery = db
     .select()
     .from(questions)
     .orderBy(desc(questions.createdAt));
 
-  if (conditions.length > 0) {
-    return query.where(and(...conditions));
+  const rows =
+    conditions.length > 0 ? await baseQuery.where(and(...conditions)) : await baseQuery;
+
+  const allSources = await db.select().from(questionSources);
+  const sourcesByQuestion = new Map<
+    string,
+    {
+      readonly id: string;
+      readonly url: string;
+      readonly domain: string;
+      readonly title: string;
+      readonly publisher: string | null;
+      readonly accessedAt: string;
+      readonly quote: string | null;
+    }[]
+  >();
+
+  for (const src of allSources) {
+    const list = sourcesByQuestion.get(src.questionId) ?? [];
+    list.push({
+      id: src.id,
+      url: src.url,
+      domain: src.domain,
+      title: src.title,
+      publisher: src.publisher ?? null,
+      accessedAt: src.accessedAt,
+      quote: src.quote ?? null,
+    });
+    sourcesByQuestion.set(src.questionId, list);
   }
-  return query;
+
+  return rows.map((row) => {
+    const acceptableAnswers = safeParseStringArray(row.acceptableJson);
+    const tags = safeParseStringArray(row.tagsJson);
+    const options = row.optionsJson ? safeParseStringArray(row.optionsJson) : null;
+    return {
+      ...row,
+      acceptableAnswers,
+      altAnswers: acceptableAnswers,
+      tags,
+      options,
+      sources: sourcesByQuestion.get(row.id) ?? [],
+    };
+  });
+}
+
+export async function updateAdminQuestion(
+  db: SjlDatabase,
+  questionId: string,
+  patch: {
+    readonly categoryId?: string;
+    readonly tier?: PointTier;
+    readonly promptText?: string;
+    readonly answerText?: string;
+    readonly acceptableAnswers?: readonly string[];
+    readonly explanation?: string | null;
+    readonly tags?: readonly string[];
+    readonly mediaId?: string | null;
+    readonly sources?: readonly {
+      readonly id: string;
+      readonly url: string;
+      readonly domain: string;
+      readonly title: string;
+      readonly publisher: string | null;
+      readonly accessedAt: string;
+      readonly quote: string | null;
+    }[];
+  },
+): Promise<boolean> {
+  const existing = await db
+    .select({ id: questions.id })
+    .from(questions)
+    .where(eq(questions.id, questionId))
+    .limit(1);
+
+  if (existing.length === 0) return false;
+
+  const updates: Partial<typeof questions.$inferInsert> = {};
+  if (patch.categoryId !== undefined) updates.categoryId = patch.categoryId;
+  if (patch.tier !== undefined) updates.tier = patch.tier;
+  if (patch.promptText !== undefined) updates.promptText = patch.promptText;
+  if (patch.answerText !== undefined) updates.answerText = patch.answerText;
+  if (patch.acceptableAnswers !== undefined) {
+    updates.acceptableJson = JSON.stringify(patch.acceptableAnswers);
+  }
+  if (patch.explanation !== undefined) updates.explanation = patch.explanation;
+  if (patch.tags !== undefined) updates.tagsJson = JSON.stringify(patch.tags);
+  if (patch.mediaId !== undefined) updates.mediaId = patch.mediaId;
+
+  if (Object.keys(updates).length > 0) {
+    await db
+      .update(questions)
+      .set(updates)
+      .where(eq(questions.id, questionId));
+  }
+
+  if (patch.sources !== undefined) {
+    await db
+      .delete(questionSources)
+      .where(eq(questionSources.questionId, questionId));
+    for (const src of patch.sources) {
+      await db.insert(questionSources).values({
+        id: src.id,
+        questionId,
+        url: src.url,
+        domain: src.domain,
+        title: src.title,
+        publisher: src.publisher,
+        accessedAt: src.accessedAt,
+        quote: src.quote,
+      });
+    }
+  }
+
+  return true;
 }
 
 export async function insertQuestionWithSources(
