@@ -2,12 +2,9 @@ import type { CategoryId, PointTier } from "./constants";
 
 export type QuestionType = "open" | "mcq";
 
-export type QuestionStatus =
-  | "draft"
-  | "pending_review"
-  | "approved"
-  | "rejected"
-  | "retired";
+export type QuestionStatus = "draft" | "pending_review" | "approved" | "retired";
+
+export type QuestionReviewStatus = QuestionStatus | "rejected";
 
 export type QuestionLanguage = "ar-MSA" | "ar-LY";
 

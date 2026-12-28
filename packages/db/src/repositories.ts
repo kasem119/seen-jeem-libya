@@ -7,7 +7,7 @@ import type {
   MatchQuestion,
   PointTier,
   QuestionLanguage,
-  QuestionStatus,
+  QuestionReviewStatus,
   QuestionType,
 } from "@sjl/shared";
 import { GAME_DEFAULTS } from "@sjl/shared";
@@ -265,7 +265,7 @@ export async function updateQuestionStatus(
   db: SjlDatabase,
   params: {
     readonly questionId: string;
-    readonly status: QuestionStatus;
+    readonly status: QuestionReviewStatus;
     readonly reviewedBy: string;
   },
 ): Promise<boolean> {
@@ -328,7 +328,7 @@ export async function listAdminQuestions(
   db: SjlDatabase,
   filters?: {
     readonly categoryId?: string;
-    readonly status?: QuestionStatus;
+    readonly status?: QuestionReviewStatus;
   },
 ) {
   const conditions = [];
@@ -477,7 +477,7 @@ export async function insertQuestionWithSources(
     readonly tags: readonly string[];
     readonly timeSensitive: boolean;
     readonly asOf: string | null;
-    readonly status: QuestionStatus;
+    readonly status: QuestionReviewStatus;
     readonly createdBy: string;
     readonly createdAt: string;
     readonly sources: readonly {

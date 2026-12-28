@@ -5,7 +5,7 @@ import {
   insertQuestionWithSources,
   listAdminQuestions,
 } from "@sjl/db";
-import type { QuestionStatus } from "@sjl/shared";
+import type { QuestionReviewStatus } from "@sjl/shared";
 import { requireAdmin } from "@/server/auth/guard";
 import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
@@ -30,7 +30,7 @@ export async function GET(request: Request) {
 
   const filters: {
     categoryId?: string;
-    status?: QuestionStatus;
+    status?: QuestionReviewStatus;
   } = {};
   if (categoryId) filters.categoryId = categoryId;
   if (parsedStatus.data) filters.status = parsedStatus.data;
@@ -70,7 +70,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const normalizedStatus: QuestionStatus = q.status;
+  const normalizedStatus: QuestionReviewStatus = q.status;
 
   await insertQuestionWithSources(db, {
     id: q.id,
