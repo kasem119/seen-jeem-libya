@@ -18,6 +18,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "db:migrate:local": "pnpm --filter @sjl/web db:migrate:local",
+    "db:seed:local": "node --experimental-strip-types scripts/seed-local.mjs",
     "content:validate": "node --experimental-strip-types scripts/validate-content.mjs",
     "cf-typegen": "pnpm --filter @sjl/web cf-typegen"
   },
