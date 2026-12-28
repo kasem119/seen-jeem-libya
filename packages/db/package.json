@@ -12,6 +12,8 @@
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {
+    "@sjl/content-schema": "workspace:*",
+    "@sjl/shared": "workspace:*",
     "drizzle-orm": "^0.45.1"
   },
   "devDependencies": {
