@@ -418,3 +418,109 @@ export async function insertQuestionWithSources(
       .onConflictDoNothing();
   }
 }
+
+export async function listAllAdminCategories(db: SjlDatabase) {
+  return db
+    .select({
+      id: categories.id,
+      packId: categories.packId,
+      nameAr: categories.nameAr,
+      descriptionAr: categories.descriptionAr,
+      coverMediaId: categories.coverMediaId,
+      sortOrder: categories.sortOrder,
+      isActive: categories.isActive,
+    })
+    .from(categories)
+    .orderBy(categories.sortOrder);
+}
+
+export async function upsertAdminCategory(
+  db: SjlDatabase,
+  input: {
+    readonly id: string;
+    readonly packId?: string;
+    readonly nameAr: string;
+    readonly descriptionAr: string;
+    readonly coverMediaId?: string | null;
+    readonly sortOrder: number;
+    readonly isActive: boolean;
+  },
+): Promise<void> {
+  const packId = input.packId ?? "pack-launch-free";
+  await db
+    .insert(packs)
+    .values({
+      id: packId,
+      nameAr: "الباقة الليبية الأساسية",
+      isFree: true,
+      priceMinor: 0,
+      currency: "LYD",
+      status: "active",
+    })
+    .onConflictDoNothing();
+
+  await db
+    .insert(categories)
+    .values({
+      id: input.id,
+      packId,
+      nameAr: input.nameAr,
+      descriptionAr: input.descriptionAr,
+      coverMediaId: input.coverMediaId ?? null,
+      sortOrder: input.sortOrder,
+      isActive: input.isActive,
+    })
+    .onConflictDoUpdate({
+      target: categories.id,
+      set: {
+        nameAr: input.nameAr,
+        descriptionAr: input.descriptionAr,
+        coverMediaId: input.coverMediaId ?? null,
+        sortOrder: input.sortOrder,
+        isActive: input.isActive,
+      },
+    });
+}
+
+export async function setCategoryActive(
+  db: SjlDatabase,
+  categoryId: string,
+  isActive: boolean,
+): Promise<boolean> {
+  const existing = await db
+    .select({ id: categories.id })
+    .from(categories)
+    .where(eq(categories.id, categoryId))
+    .limit(1);
+  if (existing.length === 0) return false;
+
+  await db
+    .update(categories)
+    .set({ isActive })
+    .where(eq(categories.id, categoryId));
+  return true;
+}
+
+export async function insertMediaRecord(
+  db: SjlDatabase,
+  record: {
+    readonly id: string;
+    readonly r2Key: string;
+    readonly mimeType: string;
+    readonly byteSize: number;
+    readonly altAr: string;
+    readonly credit: string | null;
+    readonly license: string | null;
+    readonly createdAt: string;
+  },
+): Promise<void> {
+  await db.insert(media).values(record);
+}
+
+export async function listMediaRecords(db: SjlDatabase, limit = 100) {
+  return db
+    .select()
+    .from(media)
+    .orderBy(desc(media.createdAt))
+    .limit(limit);
+}
