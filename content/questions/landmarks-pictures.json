@@ -1,0 +1,668 @@
+[
+  {
+    "id": "landmarks-pictures-0001",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القلعة التاريخية الشهيرة التي تطل على ميدان الشهداء وسط العاصمة الليبية طرابلس؟"
+    },
+    "answer": {
+      "text": "السرايا الحمراء",
+      "acceptable": ["قلعة السرايا الحمراء", "متحف السرايا الحمراء"],
+      "explanation": "تُعد السرايا الحمراء أبرز قلعة تاريخية في طرابلس، وتضم متحفاً وطنياً يروي آلاف السنين من تاريخ ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "السرايا الحمراء هي أشهر معلم تاريخي وسط طرابلس ويعرفها معظم الليبيين فوراً.",
+    "tags": ["معالم ليبيا", "طرابلس", "السرايا الحمراء", "قلاع"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Tripoli",
+        "title": "Tripoli | Capital, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Red Castle (As-saraya Al-hamra) is a massive historic fortress overlooking Tripoli's waterfront and central Martyrs' Square."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Red_Castle_of_Tripoli",
+        "title": "Red Castle of Tripoli",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Red Castle (Assaraya Alhamra) is a historic fortress in Tripoli, Libya, located directly beside Martyrs' Square and housing the national museum."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0002",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الضريح الرخامي الأبيض الشهير في مدينة أغرا الهندية الذي بناه الإمبراطور شاه جهان؟"
+    },
+    "answer": {
+      "text": "تاج محل",
+      "acceptable": ["ضريح تاج محل"],
+      "explanation": "بُني تاج محل في مدينة أغرا بالهند بأمر من الإمبراطور المغولي شاه جهان تخليداً لذكرى زوجته ممتاز محل، وبدأ تشييده عام 1632."
+    },
+    "language": "msa",
+    "difficultyRationale": "تاج محل من أشهر معالم العالم وأكثرها رسوخاً في الثقافة العامة.",
+    "tags": ["معالم العالم", "الهند", "تاج محل", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Taj-Mahal",
+        "title": "Taj Mahal | Definition, Story, Site, History, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Taj Mahal is a mausoleum complex in Agra, northern India, commissioned by the Mughal emperor Shah Jahan for his wife Mumtaz Mahal."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/252/",
+        "title": "Taj Mahal",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "An immense mausoleum of white marble, built in Agra between 1631 and 1648 by order of the Mughal emperor Shah Jahan in memory of his favourite wife."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0003",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المدرج الروماني البيضاوي العملاق الذي يُعد أشهر معالم العاصمة الإيطالية روما؟"
+    },
+    "answer": {
+      "text": "الكولوسيوم",
+      "acceptable": ["مدرج الكولوسيوم", "المدرج الفلافي"],
+      "explanation": "بُني الكولوسيوم (المدرج الفلافي) في روما في القرن الأول الميلادي وكان يتسع لما بين 50 و70 ألف متفرج."
+    },
+    "language": "msa",
+    "difficultyRationale": "الكولوسيوم رمز عالمي معروف لمدينة روما والعمارة الرومانية.",
+    "tags": ["معالم العالم", "إيطاليا", "روما", "الكولوسيوم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Colosseum",
+        "title": "Colosseum | Definition, Architecture, History, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Colosseum, originally known as the Flavian Amphitheatre, is a giant freestanding amphitheater in Rome built under Vespasian and Titus."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/91/",
+        "title": "Historic Centre of Rome",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Historic Centre of Rome, inscribed on the World Heritage List in 1980, includes major ancient monuments such as the Colosseum."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0004",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المدينة الأثرية المنحوتة في الصخر الوردي بجنوب الأردن والتي كانت عاصمة الأنباط؟"
+    },
+    "answer": {
+      "text": "البتراء",
+      "acceptable": ["مدينة البتراء", "المدينة الوردية"],
+      "explanation": "تشتهر البتراء بعمارتها المنحوتة في الصخر الرملي الوردي مثل الخزنة والدير، وأُدرجت في قائمة التراث العالمي لليونسكو عام 1985."
+    },
+    "language": "msa",
+    "difficultyRationale": "البتراء من أشهر المعالم العربية والعالمية ويسهل التعرف عليها فوراً.",
+    "tags": ["معالم العالم", "الأردن", "البتراء", "الأنباط"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/326/",
+        "title": "Petra",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Inhabited since prehistoric times, this Nabataean caravan-city, situated between the Red Sea and the Dead Sea, is half-built, half-carved into the rock."
+      },
+      {
+        "url": "https://www.britannica.com/place/Petra-ancient-city-Jordan",
+        "title": "Petra | Ancient city, Jordan",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Petra, known as the Rose City for the hue of its sandstone cliffs, was the flourishing capital of the Nabataeans in southwestern Jordan."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0005",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أكبر أهرامات الجيزة في مصر وهو المعلم الوحيد الباقي من عجائب الدنيا السبع القديمة؟"
+    },
+    "answer": {
+      "text": "الهرم الأكبر",
+      "acceptable": ["هرم خوفو", "الهرم الأكبر بالجيزة", "هرم الجيزة الأكبر"],
+      "explanation": "بُني هرم خوفو في عهد الأسرة الرابعة ليكون مقبرة للفرعون خوفو، وهو أقدم عجائب الدنيا السبع القديمة والوحيد الباقي منها."
+    },
+    "language": "msa",
+    "difficultyRationale": "الهرم الأكبر (هرم خوفو) من بديهيات الثقافة العامة العربية والعالمية.",
+    "tags": ["معالم العالم", "مصر", "أهرامات الجيزة", "خوفو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Pyramids-of-Giza",
+        "title": "Pyramids of Giza | History, Location, Age, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Great Pyramid of Giza was built for Khufu, the second king of Egypt's 4th dynasty, and consists of an estimated 2.3 million stone blocks."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "title": "Great Pyramid of Giza",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Great Pyramid of Giza is the oldest of the Seven Wonders of the Ancient World, and the only wonder that has remained largely intact."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0006",
+    "categoryId": "landmarks-pictures",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القصر والحصن الأندلسي الشهير في مدينة غرناطة الإسبانية الذي يضم بهو السباع؟"
+    },
+    "answer": {
+      "text": "قصر الحمراء",
+      "acceptable": ["الحمراء", "حصن الحمراء"],
+      "explanation": "شُيّد قصر الحمراء في عهد بنو نصر (النصريين) بغرناطة، وأُدرج مع حدائق جنة العريف على قائمة اليونسكو عام 1984."
+    },
+    "language": "msa",
+    "difficultyRationale": "قصر الحمراء في غرناطة من أشهر معالم الحضارة الإسلامية والأندلسية المعروفة للجميع.",
+    "tags": ["معالم العالم", "الأندلس", "إسبانيا", "قصر الحمراء", "غرناطة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Alhambra-fortress-Granada-Spain",
+        "title": "Alhambra | Fortress, Granada, Spain",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Alhambra is a palace and fortress complex built by the Nasrid dynasty in Granada, Spain, famed for the Court of the Lions."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Court_of_the_Lions",
+        "title": "Court of the Lions",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Court of the Lions is the main courtyard of the Nasrid dynasty's Alhambra in Granada, featuring a central fountain supported by twelve stone lions."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0007",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القوس الروماني الرخامي الوحيد المتبقي في المدينة القديمة بطرابلس والذي شُيّد عام 165 ميلادية؟"
+    },
+    "answer": {
+      "text": "قوس ماركوس أوريليوس",
+      "acceptable": ["قوس ماركس أوريليوس", "قوس الإمبراطور ماركوس أوريليوس"],
+      "explanation": "شُيّد قوس ماركوس أوريليوس الرخامي ذو الواجهات الأربع عام 165م في أويا (طرابلس القديمة) تخليداً لانتصارات لوسيوس فيروس."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلم طرابلسي بارز لكن تحديد اسمه الكامل يمثل مستوى متوسطاً جيداً.",
+    "tags": ["معالم ليبيا", "طرابلس", "الرومان", "قوس ماركوس أوريليوس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Arch_of_Marcus_Aurelius_(Tripoli)",
+        "title": "Arch of Marcus Aurelius (Tripoli)",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Arch of Marcus Aurelius is a Roman triumphal arch erected in 165 CE in Oea (modern Tripoli, Libya), built entirely of marble as a quadrifrons."
+      },
+      {
+        "url": "https://www.atlasobscura.com/places/arch-of-marcus-aurelius",
+        "title": "Arch of Marcus Aurelius",
+        "publisher": "Atlas Obscura",
+        "accessedAt": "2026-12-28",
+        "quote": "The four-sided Roman triumphal arch topped with an octagonal cupola is the most prominent surviving Roman monument in Tripoli's old Medina."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0008",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم مدينة الإنكا الأثرية في جبال الأنديز ببيرو التي أُدرجت في قائمة التراث العالمي لليونسكو عام 1983؟"
+    },
+    "answer": {
+      "text": "ماتشو بيتشو",
+      "acceptable": ["قلعة ماتشو بيتشو", "ماتشو بيكشو"],
+      "explanation": "تقع ماتشو بيتشو على قمة جبلية فوق وادي نهر أوروبامبا في بيرو، وقد بناها الإنكا في القرن الخامس عشر الميلادي."
+    },
+    "language": "msa",
+    "difficultyRationale": "ماتشو بيتشو معروفة عالمياً لكن ربطها بحضارة الإنكا وتاريخ اليونسكو يناسب الفئة المتوسطة.",
+    "tags": ["معالم العالم", "بيرو", "الإنكا", "ماتشو بيتشو", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Machu-Picchu",
+        "title": "Machu Picchu | History, Facts, Maps, Elevation, & Pictures",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Machu Picchu is a 15th-century Inca citadel in the Andes Mountains of Peru, designated a UNESCO World Heritage site in 1983."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/274/",
+        "title": "Historic Sanctuary of Machu Picchu",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Machu Picchu stands 2,430 m above sea-level, in the midst of a tropical mountain forest, as the most amazing urban creation of the Inca Empire."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0009",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي مدينة أثرية ليبية يقع المسرح الروماني الشهير ذو الواجهة المكونة من ثلاثة طوابق من الأعمدة؟"
+    },
+    "answer": {
+      "text": "صبراتة",
+      "acceptable": ["مدينة صبراتة", "صبراتة الأثرية"],
+      "explanation": "يُعد مسرح صبراتة الذي بُني في أواخر القرن الثاني الميلادي أحد أعظم المسارح الرومانية المحفوظة في شمال أفريقيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "يميز السؤال بين المدن الرومانية الليبية الثلاث من خلال الوصف المعماري الدقيق للمسرح.",
+    "tags": ["معالم ليبيا", "صبراتة", "الرومان", "مسرح صبراتة", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/184/",
+        "title": "Archaeological Site of Sabratha",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Archaeological Site of Sabratha was inscribed on the World Heritage List in 1982 and is renowned for its monumental Roman theatre."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sabratha",
+        "title": "Sabratha",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Roman Theatre of Sabratha features a restored three-story stage wall with 108 marble and granite columns overlooking the Mediterranean Sea."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0010",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم مجمع المعابد الضخم في كمبوديا الذي يُعد أكبر صرح ديني أثري في العالم؟"
+    },
+    "answer": {
+      "text": "أنغكور وات",
+      "acceptable": ["أنجكور وات", "معبد أنغكور وات"],
+      "explanation": "بُني أنغكور وات في القرن الثاني عشر خلال عهد إمبراطورية الخمير، وأُدرج إقليم أنغكور في اليونسكو عام 1992."
+    },
+    "language": "msa",
+    "difficultyRationale": "أنغكور وات معلم آسيوي شهير لكن تذكر اسمه الدقيق يتطلب معرفة ثقافية متوسطة.",
+    "tags": ["معالم العالم", "كمبوديا", "أنغكور وات", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Angkor-Wat",
+        "title": "Angkor Wat | Description, History, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Angkor Wat is the world's largest religious structure, covering some 400 acres in northwestern Cambodia, built under King Suryavarman II."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/668/",
+        "title": "Angkor",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Angkor Archaeological Park, inscribed in 1992, contains the magnificent remains of the Khmer Empire including the famed temple of Angkor Wat."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0011",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم السلسلة الجبلية الصحراوية بجنوب غرب ليبيا الشهيرة برسومها الصخرية التي تمتد لآلاف السنين؟"
+    },
+    "answer": {
+      "text": "تدرارت أكاكوس",
+      "acceptable": ["جبال أكاكوس", "أكاكوس", "تدرارت أكاكوس"],
+      "explanation": "تضم تدرارت أكاكوس آلاف اللوحات والرسوم الصخرية التي توثق التغيرات المناخية للصحراء الكبرى بين نحو 12000 ق.م و100م."
+    },
+    "language": "msa",
+    "difficultyRationale": "جبال أكاكوس من أهم مواقع التراث العالمي في ليبيا وتسميتها الصحيحة مناسبة لمستوى 400 نقطة.",
+    "tags": ["معالم ليبيا", "أكاكوس", "فزان", "فنون صخرية", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/287/",
+        "title": "Rock-Art Sites of Tadrart Acacus",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "This rocky massif in southwestern Libya contains thousands of cave paintings in very different styles, dating from 12,000 BCE to 100 CE."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tadrart_Acacus",
+        "title": "Tadrart Acacus",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Tadrart Acacus is a desert mountain range in southwestern Libya inscribed as a UNESCO World Heritage Site in 1985 for its prehistoric rock art."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0012",
+    "categoryId": "landmarks-pictures",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الصرح المعماري التاريخي في إسطنبول الذي اكتمل بناؤه عام 537 ميلادية ويتميز بقبته المركزية الضخمة؟"
+    },
+    "answer": {
+      "text": "آيا صوفيا",
+      "acceptable": ["مسجد آيا صوفيا", "جامع آيا صوفيا"],
+      "explanation": "شُيّد آيا صوفيا في عهد الإمبراطور البيزنطي جستنيان الأول عام 537م، ثم تحول إلى جامع بعد فتح القسطنطينية عام 1453."
+    },
+    "language": "msa",
+    "difficultyRationale": "آيا صوفيا معلم عالمي بارز وتاريخ بنائه 537م يساعد في تحديده بدقة.",
+    "tags": ["معالم العالم", "إسطنبول", "تركيا", "آيا صوفيا", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Hagia-Sophia",
+        "title": "Hagia Sophia | History, Facts, & Significance",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Completed in 537 CE under Byzantine Emperor Justinian I, Hagia Sophia in Istanbul is famed for its massive central dome and pendentive architecture."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/356/",
+        "title": "Historic Areas of Istanbul",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Historic Areas of Istanbul, inscribed in 1985, encompass masterpieces of Byzantine and Ottoman architecture including Hagia Sophia."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0013",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المعبد الإغريقي الضخم على الطراز الدوري في مدينة قورينا (شحات) الأثرية شرق ليبيا؟"
+    },
+    "answer": {
+      "text": "معبد زيوس",
+      "acceptable": ["معبد زوس", "معبد زيوس في قورينا"],
+      "explanation": "يُعد معبد زيوس في قورينا من أضخم المعابد الإغريقية في العالم القديم ويضاهي في حجمه معبد البارثينون في أثينا."
+    },
+    "language": "msa",
+    "difficultyRationale": "تسمية المعبد الأكبر في قورينا تحديداً سؤال أثري دقيق يناسب الفئة الصعبة.",
+    "tags": ["معالم ليبيا", "قورينا", "شحات", "معبد زيوس", "الإغريق"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Cyrene",
+        "title": "Temple of Zeus, Cyrene",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Temple of Zeus in Cyrene is a monumental Doric octastyle peripteral temple measuring 68.3 by 30.4 meters, comparable in scale to the Parthenon."
+      },
+      {
+        "url": "https://www.britannica.com/place/Cyrene-ancient-Greek-colony-Libya",
+        "title": "Cyrene | Ancient Greek colony, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Among the major ruins of ancient Cyrene near Shahhat is the massive late 6th-century BCE Temple of Zeus, later remodeled under Roman rule."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0014",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القوس الروماني ذي الواجهات الأربع في تقاطع الشارعين الرئيسيين بمدينة لبدة الكبرى الأثرية؟"
+    },
+    "answer": {
+      "text": "قوس سيبتيموس سيفيروس",
+      "acceptable": ["قوس سبتيموس سيفيروس", "قوس سيبتيميوس سيفيروس"],
+      "explanation": "شُيّد قوس سيبتيموس سيفيروس نحو عام 203م تكريماً للإمبراطور الروماني ابن لبدة الكبرى وأعيد تركيبه عام 1928."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تمييز قوس لبدة الكبرى عن قوس ماركوس أوريليوس في طرابلس بدقة.",
+    "tags": ["معالم ليبيا", "لبدة الكبرى", "الرومان", "قوس سيبتيموس سيفيروس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus_(Leptis_Magna)",
+        "title": "Arch of Septimius Severus (Leptis Magna)",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Built around 203 CE as a four-way quadrifrons arch at a major crossroads in Leptis Magna, it was reconstructed by Italian archaeologists in 1928."
+      },
+      {
+        "url": "https://www.britannica.com/place/Leptis-Magna",
+        "title": "Leptis Magna | Ancient city, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Arch of Septimius Severus stands at Leptis Magna as a richly sculpted monument honoring the Roman emperor born in the city."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0015",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القصر الدائري الأثري في سفوح جبل نفوسة غرب ليبيا والمعروف بـ 114 حجرة لتخزين الحبوب والزيت؟"
+    },
+    "answer": {
+      "text": "قصر الحاج",
+      "acceptable": ["قصر الحاج الأثري"],
+      "explanation": "بُني قصر الحاج في القرن الثالث عشر الميلادي على يد الشيخ عبد الله أبو جطلة ليكون مخزناً جماعياً للحبوب وزيت الزيتون."
+    },
+    "language": "msa",
+    "difficultyRationale": "قصر الحاج معلم معماري أمازيغي ليبي فريد لكنه أقل شهرة من لبدة أو صبراتة مما يجعله سؤالاً صعباً ممتازاً.",
+    "tags": ["معالم ليبيا", "جبل نفوسة", "قصر الحاج", "العمارة الأمازيغية"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Qasr_al-Hajj",
+        "title": "Qasr al-Hajj",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Qasr al-Hajj is a large circular fortified granary in the Nafusa Mountains of Libya, constructed in the 13th century with 114 storage rooms."
+      },
+      {
+        "url": "https://www.atlasobscura.com/places/qasr-al-hajj",
+        "title": "Qasr al-Hajj",
+        "publisher": "Atlas Obscura",
+        "accessedAt": "2026-12-28",
+        "quote": "Built as a circular communal granary, Qasr al-Hajj contains 114 cave-like chambers historically used to store grain and olive oil."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0016",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الهرم المدرج الشهير في مدينة تشيتشن إيتزا بحضارة المايا في المكسيك؟"
+    },
+    "answer": {
+      "text": "معبد كوكولكان",
+      "acceptable": ["هرم كوكولكان", "إل كاستيو", "الكاستيو"],
+      "explanation": "يتألف هرم كوكولكان (إل كاستيو) من 365 درجة تمثل أيام السنة الشمسية، ويشتهر بظاهرة ظل الثعبان خلال الاعتدالين."
+    },
+    "language": "msa",
+    "difficultyRationale": "الكثيرون يعرفون تشيتشن إيتزا لكن تسمية الهرم الرئيسي نفسه (كوكولكان / إل كاستيو) صعبة ومميزة.",
+    "tags": ["معالم العالم", "المكسيك", "المايا", "تشيتشن إيتزا", "كوكولكان"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/El-Castillo",
+        "title": "El Castillo | Pyramid, Chichen Itza, Mexico",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "El Castillo, also known as the Temple of Kukulkan, is the iconic stepped pyramid at the center of the Maya city of Chichen Itza in Mexico."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/483/",
+        "title": "Pre-Hispanic City of Chichen-Itza",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Chichen-Itza, inscribed in 1988, is one of the greatest Mayan centres of the Yucatan peninsula, crowned by the pyramid of Kukulkan (El Castillo)."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0017",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المسجد التاريخي في الأندلس الذي بدأ بناؤه الأمير الأموي عبد الرحمن الداخل عام 785 ميلادية؟"
+    },
+    "answer": {
+      "text": "جامع قرطبة الكبير",
+      "acceptable": ["مسجد قرطبة", "جامع قرطبة", "مسجد قرطبة الجامع", "مسجد-كاتدرائية قرطبة"],
+      "explanation": "يشتهر جامع قرطبة الكبير بغابة الأعمدة والأقواس المزدوجة المخططة بالأحمر والأبيض، وأُدرج مركز قرطبة التاريخي باليونسكو عام 1984."
+    },
+    "language": "msa",
+    "difficultyRationale": "ربط سنة التأسيس 785م وعبد الرحمن الداخل باسم جامع قرطبة يجمع بين التاريخ والعمارة الإسلامية بدقة.",
+    "tags": ["معالم العالم", "الأندلس", "قرطبة", "العمارة الإسلامية", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Mosque-Cathedral-of-Cordoba",
+        "title": "Mosque-Cathedral of Cordoba | History, Architecture, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Initiated by Abd al-Rahman I in 784–786 CE, the Great Mosque of Cordoba is famed for its hypostyle hall and double-tiered horseshoe arches."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/313/",
+        "title": "Historic Centre of Cordoba",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Great Mosque of Cordoba, begun in the late 8th century under Abd al-Rahman I, is the centerpiece of the Historic Centre of Cordoba inscribed in 1984."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "landmarks-pictures-0018",
+    "categoryId": "landmarks-pictures",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أضخم نصب بوذي أثري في العالم والواقع في وسط جزيرة جاوة بإندونيسيا؟"
+    },
+    "answer": {
+      "text": "بوروبودور",
+      "acceptable": ["معبد بوروبودور", "نصب بوروبودور"],
+      "explanation": "بُني معبد بوروبودور في القرنين الثامن والتاسع الميلاديين من حجارة بركانية رمادية، ويضم 72 ستوبا دائرية على شرفاته العليا."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلم عالمي مدرج في اليونسكو لكن تذكر اسمه وموقعه في جاوة يمثل مستوى صعوبة مرتفعاً.",
+    "tags": ["معالم العالم", "إندونيسيا", "جاوة", "بوروبودور", "يونسكو"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Borobudur",
+        "title": "Borobudur | Temple, Location, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Borobudur in central Java, Indonesia, is the world's largest Buddhist monument, built in the 8th and 9th centuries during the Shailendra dynasty."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Borobudur",
+        "title": "Borobudur",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Constructed from gray volcanic andesite stone, Borobudur is crowned by 72 bell-shaped stupas surrounding a large central dome."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]

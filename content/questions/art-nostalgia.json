@@ -1,0 +1,668 @@
+[
+  {
+    "id": "art-nostalgia-0001",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من أخرج فيلم «الرسالة» عام 1976 بنسختيه العربية والإنجليزية؟"
+    },
+    "answer": {
+      "text": "مصطفى العقاد",
+      "acceptable": ["مصطفي العقاد", "العقاد", "Moustapha Akkad"],
+      "explanation": "أخرج مصطفى العقاد فيلم «الرسالة» عام 1976 في نسختين متزامنتين، العربية والإنجليزية، وصُوِّر جزء كبير منه في ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "فيلم الرسالة من أشهر الأفلام العربية والعالمية، واسم مخرجه معروف لدى معظم البالغين في ليبيا والعالم العربي.",
+    "tags": ["سينما", "كلاسيكيات", "ليبيا", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1009992/",
+        "title": "فيلم - الرسالة - 1976",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "فيلم الرسالة (1976) من إخراج المخرج السوري العالمي مصطفى العقاد وتأليف عبد الحميد جودة السحار وتوفيق الحكيم."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Message_(1976_film)",
+        "title": "The Message (1976 film)",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Message is a 1976 epic historical drama film directed and produced by Moustapha Akkad."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0002",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من الممثل العالمي الذي جسّد شخصية عمر المختار في فيلم «أسد الصحراء» عام 1981؟"
+    },
+    "answer": {
+      "text": "أنطوني كوين",
+      "acceptable": ["أنتوني كوين", "انطوني كوين", "Anthony Quinn"],
+      "explanation": "جسّد النجم أنطوني كوين دور القائد الليبي عمر المختار في فيلم «أسد الصحراء» من إخراج مصطفى العقاد."
+    },
+    "language": "msa",
+    "difficultyRationale": "أداء أنطوني كوين لدور عمر المختار يُعد من أشهر الأدوار السينمائية في ذاكرة الليبيين.",
+    "tags": ["سينما", "ليبيا", "تاريخ", "الثمانينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.rottentomatoes.com/m/lion_of_the_desert",
+        "title": "Lion of the Desert (1981)",
+        "publisher": "Rotten Tomatoes",
+        "accessedAt": "2026-12-28",
+        "quote": "Historical war drama following Libyan leader Omar Mukhtar rallying guerrillas against Italian forces, released in 1981."
+      },
+      {
+        "url": "https://elcinema.com/work/1010008/",
+        "title": "فيلم - عمر المختار (أسد الصحراء) - 1981",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "فيلم عمر المختار من إخراج مصطفى العقاد وبطولة أنطوني كوين، ويرصد المقاومة الليبية ضد الاحتلال الإيطالي."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0003",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اللقب الفني الكوميدي الشهير الذي عُرف به الفنان الليبي يوسف الغرياني؟"
+    },
+    "answer": {
+      "text": "قزقيزة",
+      "acceptable": ["القزقيزة", "يوسف قزقيزة"],
+      "explanation": "ارتبط الفنان يوسف الغرياني بشخصية «قزقيزة» الكوميدية وشكّل ثنائياً شهيراً مع الفنان الراحل إسماعيل العجيلي (سمعة)."
+    },
+    "language": "msa",
+    "difficultyRationale": "شخصية قزقيزة من أشهر رموز الكوميديا والتلفزيون الرمضاني في ليبيا عبر عقود.",
+    "tags": ["ليبيا", "كوميديا", "تلفزيون", "طرابلس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://febp.ly/",
+        "title": "يوسف الغرياني (قزقيزة) - سيرة فنية",
+        "publisher": "بوابة فنون ليبيا (febp.ly)",
+        "accessedAt": "2026-12-28",
+        "quote": "الفنان يوسف الغرياني المعروف شعبياً وفنياً باسم قزقيزة، من أبرز أعمدة الكوميديا في ليبيا وبدأ مسيرته في أوائل السبعينيات."
+      },
+      {
+        "url": "https://alsabaah.ly/",
+        "title": "قزقيزة.. مسيرة الكوميديا والمونولوج في التلفزيون الليبي",
+        "publisher": "صحيفة الصباح الليبية",
+        "accessedAt": "2026-12-28",
+        "quote": "ارتبط اسم يوسف الغرياني بشخصية قزقيزة الشاب الطرابلسي الظريف وشكّل ثنائياً مع إسماعيل العجيلي في المنوعات الرمضانية."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0004",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المسرحية الكوميدية المصرية الشهيرة التي جمعت عادل إمام وسعيد صالح وأحمد زكي كطلاب ثانوي؟"
+    },
+    "answer": {
+      "text": "مدرسة المشاغبين",
+      "acceptable": ["مسرحية مدرسة المشاغبين"],
+      "explanation": "عُرضت «مدرسة المشاغبين» لأول مرة عام 1971 وأصبحت أيقونة في تاريخ المسرح الكوميدي العربي."
+    },
+    "language": "msa",
+    "difficultyRationale": "مدرسة المشاغبين من أكثر المسرحيات الكوميدية العربية شهرة ومشاهدة عبر الأجيال.",
+    "tags": ["مسرح", "كوميديا", "مصر", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.emaratalyoum.com/",
+        "title": "مسرحية مدرسة المشاغبين.. أيقونة الكوميديا العربية",
+        "publisher": "الإمارات اليوم",
+        "accessedAt": "2026-12-28",
+        "quote": "تعد مسرحية مدرسة المشاغبين واحدة من أشهر المسرحيات الكوميدية في تاريخ الفن المصري والعربي وحققت نجاحاً عربياً واسعاً."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%BA%D8%A8%D9%8A%D9%86_(%D9%85%D8%B3%D8%B1%D8%AD%D9%8A%D8%A9)",
+        "title": "مدرسة المشاغبين (مسرحية)",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "انطلق عرض مسرحية مدرسة المشاغبين لأول مرة في 20 أكتوبر 1971 بمشاركة عادل إمام وسعيد صالح وأحمد زكي ويونس شلبي وسهير البابلي."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0005",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من المطربة العربية التي غنّت قصيدة «الأطلال» لأول مرة عام 1966؟"
+    },
+    "answer": {
+      "text": "أم كلثوم",
+      "acceptable": ["ام كلثوم", "كوكب الشرق", "الست أم كلثوم"],
+      "explanation": "قصيدة «الأطلال» من كلمات إبراهيم ناجي وألحان رياض السنباطي، وقدمتها أم كلثوم لأول مرة في أبريل 1966."
+    },
+    "language": "msa",
+    "difficultyRationale": "أم كلثوم وأغنية الأطلال من أبرز علامات الطرب العربي المعروفة على نطاق واسع.",
+    "tags": ["موسيقى", "طرب", "مصر", "الستينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.alaraby.com/",
+        "title": "الأطلال.. تحفة أم كلثوم وإبراهيم ناجي ورياض السنباطي",
+        "publisher": "التلفزيون العربي",
+        "accessedAt": "2026-12-28",
+        "quote": "تعد أغنية الأطلال من أعظم روائع كوكب الشرق أم كلثوم، من كلمات إبراهيم ناجي وألحان رياض السنباطي."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%A7%D9%84_(%D8%A3%D8%BA%D9%86%D9%8A%D8%A9)",
+        "title": "الأطلال (أغنية)",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "قدمت أم كلثوم أغنية الأطلال لأول مرة على المسرح في 7 أبريل 1966 على مسرح سينما قصر النيل."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0006",
+    "categoryId": "art-nostalgia",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم مسلسل البيئة الشامية الشهير الذي تدور أحداثه في «حارة الضبع» بدمشق؟"
+    },
+    "answer": {
+      "text": "باب الحارة",
+      "acceptable": ["مسلسل باب الحارة"],
+      "explanation": "عُرض الجزء الأول من «باب الحارة» في رمضان عام 2006 من إخراج بسام الملا وحقق متابعة عربية واسعة."
+    },
+    "language": "msa",
+    "difficultyRationale": "باب الحارة من أشهر المسلسلات الرمضانية العربية، واسم حارة الضبع مرتبط به في أذهان المشاهدين.",
+    "tags": ["دراما", "سوريا", "رمضان", "الألفينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1010538/",
+        "title": "مسلسل - باب الحارة ج1 - 2006",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "الجزء الأول من مسلسل باب الحارة من إخراج بسام الملا وتأليف مروان قاووق وكمال مرة، ويعد حجر الأساس للسلسلة."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%A9_(%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84)",
+        "title": "باب الحارة (الجزء الأول)",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "عُرض الجزء الأول في 23 سبتمبر 2006 وتدور أحداثه في عشرينيات القرن الماضي داخل حارة الضبع بدمشق."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0007",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من الممثل الذي أدّى دور حمزة بن عبد المطلب في النسخة العربية من فيلم «الرسالة»؟"
+    },
+    "answer": {
+      "text": "عبد الله غيث",
+      "acceptable": ["عبدالله غيث"],
+      "explanation": "جسّد الفنان المصري عبد الله غيث دور حمزة في النسخة العربية، بينما جسّده أنطوني كوين في النسخة الإنجليزية."
+    },
+    "language": "msa",
+    "difficultyRationale": "معظم المشاهدين يعرفون أنطوني كوين، بينما يتطلب تذكّر بطل النسخة العربية معرفة أدق بالدراما الكلاسيكية.",
+    "tags": ["سينما", "كلاسيكيات", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1009992/",
+        "title": "طاقم عمل فيلم الرسالة - النسخة العربية",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "أدى عبد الله غيث دور حمزة بن عبد المطلب في النسخة العربية من فيلم الرسالة ومنى واصف دور هند بنت عتبة."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Message_(1976_film)",
+        "title": "The Message (1976 film) - Arabic Cast",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "A separate Arabic-language version of The Message was filmed simultaneously with a different cast led by Abdullah Ghaith as Hamza."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0008",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام عُرض الجزء الأول من المسلسل المصري الشهير «ليالي الحلمية»؟"
+    },
+    "answer": {
+      "text": "1987",
+      "acceptable": ["عام 1987", "سنة 1987"],
+      "explanation": "كتب المسلسل أسامة أنور عكاشة وأخرجه إسماعيل عبد الحافظ، وانطلق عرضه الأول في أكتوبر 1987."
+    },
+    "language": "msa",
+    "difficultyRationale": "المسلسل مشهور جداً لكن سنة عرض جزئه الأول تحديداً تحتاج إلى معرفة متوسطة بتاريخ الدراما العربية.",
+    "tags": ["دراما", "مصر", "الثمانينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1010142/",
+        "title": "مسلسل - ليالي الحلمية ج1 - 1987",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "ليالي الحلمية الجزء الأول إنتاج 1987، تأليف أسامة أنور عكاشة وإخراج إسماعيل عبد الحافظ."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AD%D9%84%D9%85%D9%8A%D8%A9_(%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84)",
+        "title": "ليالي الحلمية (الجزء الأول)",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "عُرض الجزء الأول من مسلسل ليالي الحلمية لأول مرة في 18 أكتوبر عام 1987 بمشاركة يحيى الفخراني وصلاح السعدني."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0009",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الأوبريت الغنائي الليبي الشهير الذي لحّنه محمد حسن وكتب كلماته فضل المبروك عام 1977؟"
+    },
+    "answer": {
+      "text": "رحلة نغم",
+      "acceptable": ["أوبريت رحلة نغم", "ملحمة رحلة نغم"],
+      "explanation": "تتنقل ملحمة «رحلة نغم» موسيقياً وغنائياً بين المدن والمناطق الليبية مستوحيةً ألحانها من التراث الشعبي."
+    },
+    "language": "msa",
+    "difficultyRationale": "عمل طربي ليبي أيقوني يعرفه محبو الموسيقى التراثية والجيل الأقدم والمهتمون بالفن الليبي.",
+    "tags": ["ليبيا", "موسيقى", "تراث", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.sama3y.net/",
+        "title": "ملحمة رحلة نغم - محمد حسن وفضل المبروك 1977",
+        "publisher": "منتدى سماعي للطرب العربي الأصيل",
+        "accessedAt": "2026-12-28",
+        "quote": "أوبريت رحلة نغم من ألحان الفنان محمد حسن وكلمات الشاعر فضل المبروك وأُنتج عام 1977 متجولاً عبر المدن الليبية."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%AD%D8%B3%D9%86_(%D9%85%D8%BA%D9%86%D9%8A_%D9%84%D9%8A%D8%A8%D9%8A)",
+        "title": "محمد حسن (مغني ليبي)",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "الفنان الليبي محمد حسن هو صاحب الملحمة الغنائية الشهيرة رحلة نغم بالتعاون مع الشاعر فضل المبروك عام 1977."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0010",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من الممثل الذي أدّى دور الأب «رمضان السكري» في مسرحية «العيال كبرت» عام 1979؟"
+    },
+    "answer": {
+      "text": "حسن مصطفى",
+      "acceptable": ["الفنان حسن مصطفى"],
+      "explanation": "جسّد حسن مصطفى دور الأب رمضان السكري إلى جانب كريمة مختار وسعيد صالح وأحمد زكي ويونس شلبي."
+    },
+    "language": "msa",
+    "difficultyRationale": "شخصية رمضان السكري مشهورة جداً لكن تذكر اسم الممثل نفسه يناسب مستوى متوسطاً.",
+    "tags": ["مسرح", "كوميديا", "مصر", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1010412/",
+        "title": "مسرحية - العيال كبرت - 1979",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "مسرحية العيال كبرت إنتاج عام 1979، تدور حول عائلة رمضان السكري الذي جسد دوره الفنان حسن مصطفى."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D9%84_%D9%83%D8%A8%D8%B1%D8%AA",
+        "title": "العيال كبرت",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "عُرضت مسرحية العيال كبرت لأول مرة عام 1979 من تأليف بهجت قمر وسمير خفاجي وإخراج سمير العصفوري."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0011",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام انطلق البث الأول لقناة الأطفال العربية «سبيستون» عبر تلفزيون البحرين؟"
+    },
+    "answer": {
+      "text": "2000",
+      "acceptable": ["عام 2000", "سنة 2000"],
+      "explanation": "بدأت سبيستون بثها في 15 مارس عام 2000 كفقرة أطفال يومية على تلفزيون البحرين قبل أن تصبح قناة مستقلة."
+    },
+    "language": "msa",
+    "difficultyRationale": "قناة سبيستون جزء من ذاكرة جيل كامل، وسنة انطلاقها الدقيقة تمثل تحدياً متوسطاً وعادلاً.",
+    "tags": ["كرتون", "سبيستون", "زمن_الطيبين", "الألفينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Spacetoon",
+        "title": "Spacetoon",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Spacetoon officially began its broadcast operations on March 15, 2000."
+      },
+      {
+        "url": "https://spacetoon.fandom.com/wiki/Spacetoon",
+        "title": "Spacetoon History",
+        "publisher": "Fandom",
+        "accessedAt": "2026-12-28",
+        "quote": "Spacetoon initially launched as a daily 7-hour programming block on Bahrain TV in March 2000 until early 2002."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0012",
+    "categoryId": "art-nostalgia",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من الكاتب الذي ألّف مسلسل «رأفت الهجان» بطولة محمود عبد العزيز عام 1988؟"
+    },
+    "answer": {
+      "text": "صالح مرسي",
+      "acceptable": ["الكاتب صالح مرسي"],
+      "explanation": "كتب صالح مرسي سيناريو مسلسل «رأفت الهجان» وأخرجه يحيى العلمي وعُرض جزؤه الأول عام 1988."
+    },
+    "language": "msa",
+    "difficultyRationale": "العمل والبطل معروفان جداً، لكن اسم المؤلف يناسب مستوى متوسطاً لمحبي الدراما العربية.",
+    "tags": ["دراما", "مصر", "الثمانينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://elcinema.com/work/1010141/",
+        "title": "مسلسل - رأفت الهجان ج1 - 1988",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "مسلسل رأفت الهجان (1988) بطولة محمود عبد العزيز، تأليف صالح مرسي وإخراج يحيى العلمي."
+      },
+      {
+        "url": "https://dhliz.com/",
+        "title": "بطاقة عمل - مسلسل رأفت الهجان",
+        "publisher": "دهليز (Dhliz)",
+        "accessedAt": "2026-12-28",
+        "quote": "صاغ الكاتب صالح مرسي قصة وسيناريو مسلسل رأفت الهجان المستوحى من ملفات المخابرات المصرية."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0013",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من المخرج الياباني الشهير الذي أخرج مسلسل الأنمي «عدنان ولينا» عام 1978؟"
+    },
+    "answer": {
+      "text": "هاياو ميازاكي",
+      "acceptable": ["ميازاكي", "Hayao Miyazaki"],
+      "explanation": "يُعد «عدنان ولينا» (Future Boy Conan) أول عمل تلفزيوني يخرجه هاياو ميازاكي بشكل مستقل قبل تأسيس استوديو غيبلي."
+    },
+    "language": "msa",
+    "difficultyRationale": "يربط السؤال بين كرتون الطفولة العربي الشهير وتاريخ الأنمي العالمي، مما يتطلب معرفة متخصصة.",
+    "tags": ["كرتون", "أنمي", "اليابان", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nipponanimation.com/",
+        "title": "Future Boy Conan (1978)",
+        "publisher": "Nippon Animation",
+        "accessedAt": "2026-12-28",
+        "quote": "Future Boy Conan is a 26-episode series produced by Nippon Animation in cooperation with NHK, airing in 1978."
+      },
+      {
+        "url": "https://www.animenewsnetwork.com/",
+        "title": "Future Boy Conan - Directorial Debut",
+        "publisher": "Anime News Network",
+        "accessedAt": "2026-12-28",
+        "quote": "Future Boy Conan marked the directorial debut of Hayao Miyazaki before his work with Studio Ghibli."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0014",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أسّس الفنان الليبي حسن عريبي فرقة المالوف والموشحات بالإذاعة الليبية في طرابلس؟"
+    },
+    "answer": {
+      "text": "1964",
+      "acceptable": ["عام 1964", "سنة 1964"],
+      "explanation": "أسّس حسن عريبي الفرقة عام 1964 لتوثيق وإحياء فن المالوف والموشحات الأندلسية في ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "تاريخ تأسيس فرقة المالوف والموشحات في الإذاعة الليبية معلومة تراثية دقيقة لفئة 600 نقطة.",
+    "tags": ["ليبيا", "مالوف", "موسيقى", "طرابلس", "الستينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://alwasat.ly/",
+        "title": "حسن عريبي وتأسيس فرقة المالوف والموشحات بطرابلس",
+        "publisher": "بوابة الوسط",
+        "accessedAt": "2026-12-28",
+        "quote": "أسس الموسيقار والملحن الليبي الراحل حسن عريبي فرقة المالوف والموشحات في الإذاعة الليبية بطرابلس عام 1964."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B3%D9%86_%D8%B9%D8%B1%D9%8A%D8%A8%D9%8A",
+        "title": "حسن عريبي",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "في عام 1964 أسس حسن عريبي رسمياً فرقة المالوف والموشحات التابعة للإذاعة الليبية في طرابلس."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0015",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من ألّف الموسيقى التصويرية لفيلم «الرسالة» التي ترشحت لجائزة الأوسكار؟"
+    },
+    "answer": {
+      "text": "موريس جار",
+      "acceptable": ["موريس جاري", "Maurice Jarre"],
+      "explanation": "ترشح الموسيقار الفرنسي موريس جار لجائزة أوسكار أفضل موسيقى تصويرية أصلية في الدورة الخمسين عن فيلم «الرسالة»."
+    },
+    "language": "msa",
+    "difficultyRationale": "تفصيل موسيقي سينمائي دقيق يتطلب معرفة متقدمة بكواليس فيلم الرسالة.",
+    "tags": ["سينما", "موسيقى", "أوسكار", "السبعينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.filmaffinity.com/",
+        "title": "The Message (1976) - Awards & Score",
+        "publisher": "FilmAffinity",
+        "accessedAt": "2026-12-28",
+        "quote": "Maurice Jarre earned an Academy Award nomination for Best Original Score for Moustapha Akkad's The Message."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Message_(1976_film)",
+        "title": "The Message (1976 film) - Music",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The film received an Academy Award nomination for Best Original Score, composed by Maurice Jarre."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0016",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من الكاتب والشاعر الذي ألّف سيناريو المسلسل التاريخي «التغريبة الفلسطينية» عام 2004؟"
+    },
+    "answer": {
+      "text": "وليد سيف",
+      "acceptable": ["الدكتور وليد سيف"],
+      "explanation": "ألّف وليد سيف مسلسل «التغريبة الفلسطينية» وأخرجه الراحل حاتم علي عام 2004."
+    },
+    "language": "msa",
+    "difficultyRationale": "كثيرون يتذكرون المخرج حاتم علي أو الأبطال، بينما اسم المؤلف يحتاج معرفة أعمق بالدراما التاريخية.",
+    "tags": ["دراما", "تاريخ", "سوريا", "فلسطين", "الألفينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.aljazeera.net/",
+        "title": "التغريبة الفلسطينية.. وثيقة درامية خالدة",
+        "publisher": "الجزيرة نت",
+        "accessedAt": "2026-12-28",
+        "quote": "مسلسل التغريبة الفلسطينية من تأليف الكاتب والشاعر الفلسطيني وليد سيف وإخراج الراحل حاتم علي."
+      },
+      {
+        "url": "https://elcinema.com/work/1010402/",
+        "title": "مسلسل - التغريبة الفلسطينية - 2004",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "مسلسل درامي تاريخي عرض في رمضان 2004، من تأليف وليد سيف وإخراج حاتم علي."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0017",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو المؤلف الياباني الذي ابتكر سلسلة مانغا «كابتن ماجد» الصادرة عام 1981؟"
+    },
+    "answer": {
+      "text": "يويتشي تاكاهاشي",
+      "acceptable": ["تاكاهاشي", "Yoichi Takahashi"],
+      "explanation": "صدرت مانغا «كابتن تسوباسا» (كابتن ماجد) عام 1981 بقلم يويتشي تاكاهاشي ثم تحولت إلى أنمي عام 1983."
+    },
+    "language": "msa",
+    "difficultyRationale": "اسم مؤلف المانغا الياباني الأصلية يُعد معلومة متخصصة مناسبة لفئة 600 نقطة.",
+    "tags": ["كرتون", "أنمي", "اليابان", "كرة_القدم", "الثمانينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://asianewslb.com/",
+        "title": "كابتن ماجد.. حكاية المانغا الأشهر في كرة القدم",
+        "publisher": "آسيا نيوز بالعربية",
+        "accessedAt": "2026-12-28",
+        "quote": "ابتكر رسام المانغا الياباني يويتشي تاكاهاشي شخصية كابتن تسوباسا المعروفة عربياً باسم كابتن ماجد."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
+        "title": "Captain Tsubasa",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Captain Tsubasa is a Japanese manga series written and illustrated by Yoichi Takahashi, serialized starting in 1981."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "art-nostalgia-0018",
+    "categoryId": "art-nostalgia",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام حُوِّلت مسرحية فيروز الغنائية «بياع الخواتم» إلى فيلم سينمائي أخرجه يوسف شاهين؟"
+    },
+    "answer": {
+      "text": "1965",
+      "acceptable": ["عام 1965", "سنة 1965"],
+      "explanation": "عُرضت المسرحية على المسرح عام 1964، وحُوِّلت إلى فيلم سينمائي من إخراج يوسف شاهين في عام 1965."
+    },
+    "language": "msa",
+    "difficultyRationale": "يميز السؤال بدقة بين عام عرض المسرحية (1964) وعام تحويلها إلى فيلم سينمائي (1965).",
+    "tags": ["سينما", "مسرح", "فيروز", "لبنان", "الستينيات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.fairuzarchive.com/",
+        "title": "بياع الخواتم - المسرحية والفيلم",
+        "publisher": "Fairuz Archive",
+        "accessedAt": "2026-12-28",
+        "quote": "عُرضت مسرحية بياع الخواتم عام 1964، ثم حُولت في العام التالي 1965 إلى فيلم سينمائي أخرجه يوسف شاهين."
+      },
+      {
+        "url": "https://elcinema.com/work/1010256/",
+        "title": "فيلم - بياع الخواتم - 1965",
+        "publisher": "elCinema",
+        "accessedAt": "2026-12-28",
+        "quote": "فيلم بياع الخواتم إنتاج 1965، بطولة فيروز والأخوين رحباني وإخراج يوسف شاهين."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "id": "lib-proverbs-0001",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما معنى كلمة «هلبا» الشائعة في اللهجة الليبية، خصوصاً في المنطقة الغربية؟"
+    },
+    "answer": {
+      "text": "كثير",
+      "acceptable": ["كثيراً", "جداً", "بالكثير", "كثير جداً"],
+      "explanation": "تُستخدم «هلبا» في الغرب الليبي وطرابلس للدلالة على الكثرة، ويقابلها في شرق ليبيا وجنوبها كلمة «واجد»."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "من أشهر مفردات اللهجة الليبية وأكثرها تداولاً يومياً، ويعرف معناها جميع الليبيين في مختلف المناطق.",
+    "tags": ["مفردات", "طرابلس", "الغرب", "شائع"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%D8%A8%D8%A7",
+        "title": "هلبا - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-28",
+        "quote": "هلبا (Libyan Arabic): much, a lot, very, many."
+      },
+      {
+        "url": "https://addarij.com/",
+        "title": "الدارج - معجم اللهجة الليبية: هلبا",
+        "publisher": "الدارج (Addarij)",
+        "accessedAt": "2026-12-28",
+        "quote": "كلمة هلبا أو هلبه تُستخدم في اللهجة الليبية بمعنى كثيراً أو كثير جداً."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0002",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في اللهجة الليبية اليومية، ماذا يُقصد بعبارة التحية «شنو الجو؟»؟"
+    },
+    "answer": {
+      "text": "كيف الحال؟",
+      "acceptable": ["كيف حالك", "ما أخبارك", "شن أخبارك", "شخبارك", "كيف الأمور", "أخبارك"],
+      "explanation": "تُستعمل «شنو الجو؟» أو «شن الجو؟» مجازياً للسؤال عن الحال والأخبار، وقد تُستعمل حرفياً للسؤال عن الطقس."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "تحية يومية مألوفة لدى الصغار والكبار في جميع ربوع ليبيا.",
+    "tags": ["تحيات", "تعابير", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://addarij.com/",
+        "title": "الدارج - معنى عبارة شنو الجو",
+        "publisher": "الدارج (Addarij)",
+        "accessedAt": "2026-12-28",
+        "quote": "عبارة شنو الجو أو شن الجو شهيرة في اللهجة الليبية وتُستخدم بمعنى كيف الحال وما أخبارك."
+      },
+      {
+        "url": "https://polyglotclub.com/",
+        "title": "Libyan Arabic Common Expressions",
+        "publisher": "Polyglot Club",
+        "accessedAt": "2026-12-28",
+        "quote": "Shin el-jaw (literally 'what is the weather') is used casually in Libyan Arabic to mean 'how is it going?'"
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0003",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما معنى كلمة «حوش» في اللهجة الليبية اليومية؟"
+    },
+    "answer": {
+      "text": "البيت",
+      "acceptable": ["بيت", "المنزل", "منزل", "الدار", "دار"],
+      "explanation": "تُطلق كلمة «حوش» في ليبيا على المنزل أو بيت الأسرة، وهي من أكثر الكلمات تداولاً بين الليبيين."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "كلمة أساسية من المفردات المنزلية اليومية المعروفة لدى كل ناطق باللهجة الليبية.",
+    "tags": ["مفردات", "البيت", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Libyan_Arabic",
+        "title": "Libyan Arabic - Vocabulary",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "In Libyan Arabic, hosh (حوش) is commonly used to mean house or home."
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/%D8%AD%D9%88%D8%B4",
+        "title": "حوش - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-28",
+        "quote": "حوش in Libyan Arabic refers to a house, home, or courtyard dwelling."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0004",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما معنى كلمة «باهي» التي تُستخدم كثيراً في الحديث اليومي بليبيا؟"
+    },
+    "answer": {
+      "text": "حسناً",
+      "acceptable": ["جيد", "موافق", "تمام", "طيب", "زين", "ممتاز"],
+      "explanation": "تُستخدم «باهي» للموافقة أو لوصف الشيء الجيد، وقد تُكرر للتأكيد فيُقال «باهي باهي»."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "من أولى الكلمات التي يكتسبها ويعرفها كل شخص داخل ليبيا أو مطّلع على لهجتها.",
+    "tags": ["مفردات", "عام", "طرابلس", "برقة", "فزان"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%87%D9%8A",
+        "title": "باهي - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-28",
+        "quote": "باهي (bahi) in Maghrebi and Libyan Arabic means good, fine, okay, or alright."
+      },
+      {
+        "url": "https://addarij.com/",
+        "title": "الدارج - كلمة باهي في اللهجة الليبية",
+        "publisher": "الدارج (Addarij)",
+        "accessedAt": "2026-12-28",
+        "quote": "تُستخدم كلمة باهي بكثرة في ليبيا بمعنى حسن وجيد أو للموافقة."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0005",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أكمل المثل الشعبي الليبي الشهير: «أكبر منك بليلة…»"
+    },
+    "answer": {
+      "text": "يغلبك بكل حيلة",
+      "acceptable": ["أغلب منك بحيلة", "أزيد منك بحيلة", "يغلبك بحيلة"],
+      "explanation": "يُضرب المثل لتقدير الخبرة والتجربة؛ فمن يسبقك في العمر أو التجربة ولو بليلة قد يمتلك حكمة وحيلة أوسع."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مثل شعبي واسع الانتشار يتداوله الليبيون في مختلف الأعمار والمناسبات.",
+    "tags": ["أمثال", "حكمة", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://mawdoo3.com/",
+        "title": "أمثال شعبية ليبية ومعانيها - موضوع",
+        "publisher": "موضوع (Mawdoo3)",
+        "accessedAt": "2026-12-28",
+        "quote": "أكبر منك بليلة يغلبك بكل حيلة، ويُقصد به تقدير الخبرة والتجارب الحياتية."
+      },
+      {
+        "url": "https://elfahras.com/",
+        "title": "شرح مثل أكبر منك بليلة يغلبك بكل حيلة",
+        "publisher": "الفهرس (Elfahras)",
+        "accessedAt": "2026-12-28",
+        "quote": "يؤكد المثل على أهمية التجربة والخبرة المكتسبة بمرور الوقت حتى لو كان الفارق قليلاً."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0006",
+    "categoryId": "lib-proverbs",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما معنى كلمة «قطوس» في اللهجة الليبية؟"
+    },
+    "answer": {
+      "text": "القط",
+      "acceptable": ["قط", "الهر", "هر", "قطة", "القطة"],
+      "explanation": "تُجمع كلمة «قطوس» على «قطاطيس»، وتؤنث بـ«قطوسة»، وهي شائعة في ليبيا وبلدان المغرب العربي."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "اسم حيوان منزلي مألوف جداً يُستعمل بصيغته الليبية في الكلام والأمثال الشعبية.",
+    "tags": ["مفردات", "عام", "طرابلس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D9%88%D8%B3",
+        "title": "قطوس - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-28",
+        "quote": "قطوس (qaṭṭūs) in Libyan and Tunisian Arabic means cat (plural قطاطيس)."
+      },
+      {
+        "url": "https://hawramani.com/",
+        "title": "القطوس في المعاجم العربية التاريخية",
+        "publisher": "موسوعة هوراماني للغة",
+        "accessedAt": "2026-12-28",
+        "quote": "ورد في تاج العروس استخدام لفظ القطوس للدلالة على القط."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0007",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما الكلمة المقابلة لـ«هلبا» بمعنى «كثير» في شرق ليبيا وجنوبها؟"
+    },
+    "answer": {
+      "text": "واجد",
+      "acceptable": ["بالواجد", "الواجد"],
+      "explanation": "تُعد «واجد» من أبرز سمات اللهجة في برقة وفزان والمنطقة الوسطى، وتُقابل «هلبا» الشائعة في الغرب الليبي."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "يتطلب معرفة بالتنوع الجغرافي واللهجي بين الشرق والغرب والجنوب داخل ليبيا.",
+    "tags": ["مفردات", "برقة", "فزان", "تنوع_لهجي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://eanlibya.com/",
+        "title": "فروق ومفردات في اللهجة الليبية: واجد وهلبا",
+        "publisher": "عين ليبيا",
+        "accessedAt": "2026-12-28",
+        "quote": "تُستخدم واجد للدلالة على الكثرة في الشرق الليبي، بينما تُستخدم هلبا في الغرب الليبي."
+      },
+      {
+        "url": "https://atinternational.org/",
+        "title": "خصائص اللهجة الشرقية في ليبيا",
+        "publisher": "AT International",
+        "accessedAt": "2026-12-28",
+        "quote": "كلمة واجد تعني كثير وتُعد من الكلمات الأساسية في إقليم برقة والشرق الليبي."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0008",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أكمل المثل الشعبي الليبي: «دير ما يدير جارك…»"
+    },
+    "answer": {
+      "text": "وإلا حوّل باب دارك",
+      "acceptable": ["والا حول باب دارك", "ولا تحول باب دارك", "وإلا تحول باب دارك"],
+      "explanation": "يدعو المثل إلى الانسجام مع أعراف الجوار وتقاليد المجتمع المحيط، وإلا فضّل الابتعاد وتغيير السكن."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مثل تقليدي معروف يتطلب إتمام الصيغة الشعبية الدقيقة دون خلط.",
+    "tags": ["أمثال", "جوار", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://mawdoo3.com/",
+        "title": "أمثال شعبية ليبية - موضوع",
+        "publisher": "موضوع (Mawdoo3)",
+        "accessedAt": "2026-12-28",
+        "quote": "دير ما يدير جارك والا تحول باب دارك، يُضرب لمراعاة أعراف الجوار والانسجام المجتمعي."
+      },
+      {
+        "url": "https://elfahras.com/",
+        "title": "معنى مثل دير ما يدير جارك",
+        "publisher": "الفهرس (Elfahras)",
+        "accessedAt": "2026-12-28",
+        "quote": "المثل يعبر عن التكيف مع أعراف المحيط وتقاليد الجيران لتحقيق الانسجام."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0009",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من أي لغة استعارت اللهجة الليبية كلمة «قونتي» التي تعني القفازات؟"
+    },
+    "answer": {
+      "text": "الإيطالية",
+      "acceptable": ["اللغة الإيطالية", "إيطالي", "إيطالية"],
+      "explanation": "تعود كلمة «قونتي» إلى اللفظ الإيطالي guanti، وهي من الكلمات الدخيلة التي بقيت في الاستخدام اليومي."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "يربط بين المفردات اليومية الليبية وتاريخ التبادل والتأثير اللغوي في المنطقة.",
+    "tags": ["أصول_كلمات", "إيطالي", "طرابلس", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/guanti",
+        "title": "guanti - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-28",
+        "quote": "Italian guanti (plural of guanto): gloves."
+      },
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%87%D8%AC%D8%A9_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "لهجة ليبية - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "تحتوي اللهجة الليبية على عدد من المفردات الدخيلة من اللغة الإيطالية بحكم التاريخ."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0010",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الوعاء التقليدي الليبي المصنوع يدوياً من سعف النخيل لحمل الحاجيات؟"
+    },
+    "answer": {
+      "text": "القفة",
+      "acceptable": ["قفة", "القُفة", "السلة السعفية"],
+      "explanation": "تُصنع القفة من سعف النخل بعد تجفيفه وتليينه بالماء، وتُعد من أبرز الصناعات التقليدية في مناطق مثل تاورغاء."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "يتعلق بالمفردات الحرفية والتراثية التقليدية المنتشرة في الواحات والمدن الليبية.",
+    "tags": ["تراث", "حرف_يدوية", "عام", "فزان"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.independentarabia.com/",
+        "title": "صناعة السعفيات والقفة في التراث الليبي",
+        "publisher": "إندبندنت عربية",
+        "accessedAt": "2026-12-28",
+        "quote": "تعتبر القفة المصنوعة من سعف النخيل جزءاً أصيلاً من الموروث الشعبي والصناعات التقليدية في ليبيا."
+      },
+      {
+        "url": "https://www.alaraby.co.uk/",
+        "title": "سعف النخيل في الحرف التقليدية الليبية",
+        "publisher": "العربي الجديد",
+        "accessedAt": "2026-12-28",
+        "quote": "يُنقع سعف النخل المجفف في الماء لتليينه ونسجه على هيئة قفف وأطباق تراثية."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0011",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أكمل المثل الليبي الذي يدعو للوضوح منذ البداية: «إلا أوله شرط…»"
+    },
+    "answer": {
+      "text": "أعقابه سلامة",
+      "acceptable": ["آخره سلامة", "عقابه سلامة", "أعقابه السلامة"],
+      "explanation": "يؤكد المثل أن الاتفاق على الشروط بوضوح في بداية البيع أو الشراكة يمنع الخلافات في نهايتها."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "صيغته الليبية التراثية «أعقابه سلامة» أدق من الصيغة العربية العامة «آخره نور» أو «آخره سلامة».",
+    "tags": ["أمثال", "حكمة", "معاملات", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://mawdoo3.com/",
+        "title": "أمثال شعبية ليبية ومعانيها - موضوع",
+        "publisher": "موضوع (Mawdoo3)",
+        "accessedAt": "2026-12-28",
+        "quote": "إلا أوله شرط أعقابه سلامة، ويؤكد على أهمية الوضوح والاتفاق المسبق في المعاملات."
+      },
+      {
+        "url": "https://alwasat.ly/",
+        "title": "الأمثال الشعبية في الذاكرة الليبية",
+        "publisher": "بوابة الوسط",
+        "accessedAt": "2026-12-28",
+        "quote": "تحتفي الأمثال الليبية بوضوح الشروط في المعاملات لضمان سلامة العاقبة."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0012",
+    "categoryId": "lib-proverbs",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أكمل المثل الشعبي المتداول في ليبيا لتهويل أمر صغير: «الجنازة كبيرة والميت…»"
+    },
+    "answer": {
+      "text": "فار",
+      "acceptable": ["فأر", "الفأر", "الفار"],
+      "explanation": "يُضرب المثل عند المبالغة والتهويل في أمر بسيط لا يستحق كل ما أُثير حوله من ضجيج."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مثل شعبي بليغ ومعروف يتداوله الليبيون والمغاربيون، ومناسب تماماً لمستوى 400.",
+    "tags": ["أمثال", "نقد_اجتماعي", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://mawdoo3.com/",
+        "title": "أمثال شعبية ليبية - الجنازة كبيرة",
+        "publisher": "موضوع (Mawdoo3)",
+        "accessedAt": "2026-12-28",
+        "quote": "الجنازة كبيرة والميت فار، يُضرب للمبالغة الكبيرة والتهويل في أمر تافه."
+      },
+      {
+        "url": "https://elfahras.com/",
+        "title": "شرح مثل الجنازة كبيرة والميت فار",
+        "publisher": "الفهرس (Elfahras)",
+        "accessedAt": "2026-12-28",
+        "quote": "يصور المثل حالة من الضجيج المبالغ فيه حول حدث صغير لا يستحق كل هذا العناء."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0013",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو مؤلف الكتاب التراثي المرجعي «المجتمع الليبي من خلال أمثاله الشعبية» الصادر عام 1962؟"
+    },
+    "answer": {
+      "text": "علي مصطفى المصراتي",
+      "acceptable": ["المصراتي", "علي المصراتي"],
+      "explanation": "يُعد كتاب علي مصطفى المصراتي (الطبعة الأولى يوليو 1962) من أوائل الدراسات المنهجية التي حلّلت المجتمع الليبي عبر أمثاله."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "سؤال أدبي وتراثي متخصص عن أحد أبرز مراجع الفولكلور والأمثال الليبية.",
+    "tags": ["أدب", "تراث", "مراجع", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://archive.org/",
+        "title": "المجتمع الليبي من خلال أمثاله الشعبية - علي مصطفى المصراتي",
+        "publisher": "Internet Archive",
+        "accessedAt": "2026-12-28",
+        "quote": "المجتمع الليبي من خلال أمثاله الشعبية: دراسة في التراث الشعبي، تأليف علي مصطفى المصراتي، الطبعة الأولى يوليو 1962."
+      },
+      {
+        "url": "https://libyanarchive.ly/",
+        "title": "دراسة المجتمع الليبي من خلال أمثاله الشعبية",
+        "publisher": "الأرشيف الليبي",
+        "accessedAt": "2026-12-28",
+        "quote": "يُعد كتاب علي مصطفى المصراتي من أوائل الدراسات المنهجية المبكرة في ليبيا التي قرأت بنية المجتمع عبر الأمثال."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0014",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما معنى كلمة «قعمورة» في التعبير الشعبي الليبي «الكتابة بقعمورة نخلة»؟"
+    },
+    "answer": {
+      "text": "قاعدة جذع النخلة",
+      "acceptable": ["أسفل جذع النخلة", "نهاية جذع النخلة", "أصل جذع النخلة", "نهاية الشيء أو قاعدته"],
+      "explanation": "يُضرب التعبير لوصف استحالة إقناع شخص شديد العناد، كمن يحاول عبثاً الكتابة بأسفل جذع النخلة."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مفردة تراثية دقيقة من التعابير الشعبية العميقة لا يعرف معناها الحرفي الجميع.",
+    "tags": ["تعابير", "تراث", "فزان", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://alwasat.ly/",
+        "title": "الكتابة بقعمورة نخلة - بوابة الوسط",
+        "publisher": "بوابة الوسط",
+        "accessedAt": "2026-12-28",
+        "quote": "قعمورة نخلة تعني القاعدة أو الجزء السفلي من جذع النخلة المتصل بالجذور."
+      },
+      {
+        "url": "https://addarij.com/",
+        "title": "معجم التعابير الليبية التراثية: قعمورة",
+        "publisher": "الدارج (Addarij)",
+        "accessedAt": "2026-12-28",
+        "quote": "القعمورة في اللهجة الليبية تدل على نهاية الشيء أو قاعدته السفلية."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0015",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من أي فعل أو جذر عربي فصيح تُشتق كلمة «هلبا» الليبية الدالة على الكثرة؟"
+    },
+    "answer": {
+      "text": "هَلَبَ",
+      "acceptable": ["هلب", "الهلب", "هلبت السماء"],
+      "explanation": "في معاجم العربية يُقال «هَلَبَتِ السماءُ» أي أمطرت بغزارة وشدة، مما يثبت الأصل الفصيح للكلمة الليبية."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "سؤال تأصيلي لغوي يجمع بين اللهجة الليبية ومعاجم اللغة العربية الفصحى.",
+    "tags": ["أصول_كلمات", "لغة_عربية", "طرابلس", "الغرب"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://meemmagazine.net/",
+        "title": "أصل كلمة هلبا في اللهجة الليبية",
+        "publisher": "مجلة ميم",
+        "accessedAt": "2026-12-28",
+        "quote": "كلمة هلبا من أشهر المفردات الدارجة في اللهجة الليبية وتُستخدم للدلالة على الكثرة."
+      },
+      {
+        "url": "https://ar.wiktionary.org/wiki/%D9%87%D9%84%D8%A8",
+        "title": "هلب - ويكاموس",
+        "publisher": "ويكاموس (Wiktionary)",
+        "accessedAt": "2026-12-28",
+        "quote": "الفعل هلب في العربية يفيد الكثرة والغزارة، ومنه هلبت السماء أي مطرت بغزارة."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0016",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في الموروث البدوي الليبي، ما اسم صغير الإبل بين عمر سنة وسنتين بعد فطامه؟"
+    },
+    "answer": {
+      "text": "المفرود",
+      "acceptable": ["مفرود", "ابن مخاض"],
+      "explanation": "يتلو المفرودُ مرحلة الحُوار، ثم يُسمى بعد بلوغه السنتين لَقِياً أو ابن لبون."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مصطلح بدوي متخصص يرتبط بثقافة الإبل والصحراء في برقة وفزان والبادية الليبية.",
+    "tags": ["بادية", "تراث", "برقة", "فزان"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D9%84",
+        "title": "إبل - أعمار الإبل ومسمياتها",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "المفرود أو ابن مخاض هو صغير الإبل الذي أتم سنة من عمره ودخل في الثانية."
+      },
+      {
+        "url": "https://www.alyaum.com/",
+        "title": "مراحل أعمار الإبل في التراث البدوي",
+        "publisher": "صحيفة اليوم",
+        "accessedAt": "2026-12-28",
+        "quote": "في مرحلة المفرود ينفصل صغير الإبل عن أمه ويعتمد على نفسه في الرعي والأكل."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0017",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "أكمل المثل الشعبي الليبي الذي يُضرب للعاقل الوقور قليل الكلام: «الزير المليان…»"
+    },
+    "answer": {
+      "text": "ما يرنش",
+      "acceptable": ["ما يرن", "لا يرن"],
+      "explanation": "الزير جرة فخار كبيرة لحفظ الماء؛ فإذا امتلأت لم يُصدر طرقها رنيناً، تماماً كالحكيم الذي لا يكثر من الضجيج."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "مثل تراثي بليغ أقل شهرة بين الجيل الجديد من الأمثال اليومية السريعة.",
+    "tags": ["أمثال", "حكمة", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://ar.wikiquote.org/",
+        "title": "أمثال شعبية ليبية - ويكي الاقتباس",
+        "publisher": "ويكي الاقتباس (Wikiquote)",
+        "accessedAt": "2026-12-28",
+        "quote": "الزير المليان ما يرنش، يُضرب في مدح الشخص الوقور صاحب العقل الراجح."
+      },
+      {
+        "url": "https://elfahras.com/",
+        "title": "شرح مثل الزير المليان ما يرنش",
+        "publisher": "الفهرس (Elfahras)",
+        "accessedAt": "2026-12-28",
+        "quote": "يُشبه صاحب العلم والحكمة بالزير الممتلئ بالماء الذي لا يصدر رنيناً عند الطرق عليه."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "lib-proverbs-0018",
+    "categoryId": "lib-proverbs",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الرداء النسائي التقليدي الليبي الذي يُلف حول الجسم ويُثبت بمشبك معدني يُعرف بـ«الخلال»؟"
+    },
+    "answer": {
+      "text": "الحولي",
+      "acceptable": ["حولي", "الرداء", "الفراشية"],
+      "explanation": "يُنسج الحولي يدوياً بالنول التقليدي من الصوف أو الحرير أو القطن، ويُعد من رموز الهوية واللباس الليبي."
+    },
+    "language": "ly-dialect",
+    "difficultyRationale": "معلومة تراثية تجمع بين اسم الزي التقليدي وأداة تثبيته «الخلال».",
+    "tags": ["أزياء_تقليدية", "تراث", "عام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%88%D9%84%D9%8A",
+        "title": "الحولي (لباس تقليدي) - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-28",
+        "quote": "الحولي زي تقليدي نسائي يُلف حول الجسم بأسلوب محدد ويُثبت بمشبك معدني يُعرف بالخلال."
+      },
+      {
+        "url": "https://www.marefa.org/",
+        "title": "اللباس التقليدي في ليبيا - المعرفة",
+        "publisher": "المعرفة (Marefa)",
+        "accessedAt": "2026-12-28",
+        "quote": "الحولي من أبرز الأزياء التراثية الليبية المصنوعة يدوياً من الصوف أو الحرير."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]

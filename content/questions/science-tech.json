@@ -1,0 +1,668 @@
+[
+  {
+    "id": "science-tech-0001",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو أقرب كوكب إلى الشمس في المجموعة الشمسية؟"
+    },
+    "answer": {
+      "text": "عطارد",
+      "acceptable": ["كوكب عطارد", "Mercury"],
+      "explanation": "يدور عطارد حول الشمس على مسافة متوسطة تبلغ نحو 58 مليون كيلومتر، ويكمل دورته في 88 يومًا أرضيًا."
+    },
+    "language": "msa",
+    "difficultyRationale": "حقيقة فلكية أساسية يعرفها معظم البالغين والطلبة.",
+    "tags": ["فلك", "فضاء", "كواكب"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://science.nasa.gov/mercury/",
+        "title": "Mercury - NASA Science",
+        "publisher": "NASA",
+        "accessedAt": "2026-12-28",
+        "quote": "Mercury is the planet in our solar system that is closest to the Sun, and the smallest major planet."
+      },
+      {
+        "url": "https://www.britannica.com/place/Mercury-planet",
+        "title": "Mercury | Planet, Distance, Orbit, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Mercury orbits the Sun at an average distance of about 58 million kilometers (0.4 AU) and completes one orbit every 88 Earth days."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0002",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو الرمز الكيميائي لعنصر الذهب في الجدول الدوري؟"
+    },
+    "answer": {
+      "text": "Au",
+      "acceptable": ["au", "AU"],
+      "explanation": "يُشتق رمز الذهب Au من الكلمة اللاتينية aurum التي تعني الفجر الساطع، وعدده الذري 79."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أشهر الرموز الكيميائية المعروفة في الثقافة العامة.",
+    "tags": ["كيمياء", "عناصر", "جدول-دوري"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.rsc.org/periodic-table/element/79/gold",
+        "title": "Gold - Element information, properties and uses",
+        "publisher": "Royal Society of Chemistry",
+        "accessedAt": "2026-12-28",
+        "quote": "Gold is a chemical element with the symbol Au, derived from the Latin word aurum."
+      },
+      {
+        "url": "https://www.britannica.com/science/gold-chemical-element",
+        "title": "Gold | Uses, Properties, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Gold is a dense, lustrous yellow metal with atomic number 79 and chemical symbol Au."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0003",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو الغاز الذي تمتصه النباتات من الهواء للقيام بعملية البناء الضوئي؟"
+    },
+    "answer": {
+      "text": "ثاني أكسيد الكربون",
+      "acceptable": ["ثنائي أكسيد الكربون", "CO2"],
+      "explanation": "تمتص النباتات ثاني أكسيد الكربون عبر الثغور في أوراقها وتحوله مع الماء وضوء الشمس إلى جلوكوز وأكسجين."
+    },
+    "language": "msa",
+    "difficultyRationale": "مفهوم أحياء مدرسي أساسي مألوف لمعظم الجمهور.",
+    "tags": ["أحياء", "نباتات", "بناء-ضوئي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/science/photosynthesis",
+        "title": "Photosynthesis | Definition, Formula, Process, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "During photosynthesis, plants absorb carbon dioxide from the air through stomata and convert it with water into glucose and oxygen."
+      },
+      {
+        "url": "https://www.nationalgeographic.com/environment/article/photosynthesis",
+        "title": "Photosynthesis",
+        "publisher": "National Geographic",
+        "accessedAt": "2026-12-28",
+        "quote": "Plants pull carbon dioxide out of the atmosphere during photosynthesis, acting as vital natural carbon sinks."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0004",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي وحدة قياس القوة في النظام الدولي للوحدات (SI)؟"
+    },
+    "answer": {
+      "text": "النيوتن",
+      "acceptable": ["نيوتن", "N", "Newton"],
+      "explanation": "سُمّيت الوحدة تكريمًا للعالم إسحاق نيوتن، ويساوي النيوتن الواحد القوة اللازمة لتسريع كتلة 1 كغ بمقدار 1 م/ث²."
+    },
+    "language": "msa",
+    "difficultyRationale": "وحدة قياس فيزيائية أساسية شائعة في المناهج والثقافة العامة.",
+    "tags": ["فيزياء", "وحدات-قياس", "ميكانيكا"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.bipm.org/en/measurement-units/si-derived-units",
+        "title": "SI derived units - BIPM",
+        "publisher": "International Bureau of Weights and Measures (BIPM)",
+        "accessedAt": "2026-12-28",
+        "quote": "The newton (symbol N) is the coherent derived unit of force in the International System of Units (SI)."
+      },
+      {
+        "url": "https://www.britannica.com/science/newton-unit-of-measurement",
+        "title": "Newton | Definition & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "One newton is the force necessary to provide a mass of one kilogram with an acceleration of one metre per second squared."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0005",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم الإسكتلندي الذي اكتشف البنسلين عام 1928؟"
+    },
+    "answer": {
+      "text": "ألكسندر فليمنغ",
+      "acceptable": ["ألكسندر فلمنج", "ألكساندر فليمنغ", "فليمنغ", "Alexander Fleming"],
+      "explanation": "لاحظ فليمنغ بالمصادفة أن عفنًا أزرق مخضرًا منع نمو البكتيريا في طبق مختبره، مما قاد إلى أول مضاد حيوي فعال."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أشهر الاكتشافات الطبية في التاريخ الحديث.",
+    "tags": ["طب", "اكتشافات", "تاريخ-العلوم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Alexander-Fleming",
+        "title": "Alexander Fleming | Biography, Education, Discovery, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Scottish bacteriologist Sir Alexander Fleming discovered penicillin in 1928 at St. Mary's Hospital in London."
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403050/",
+        "title": "Alexander Fleming and the discovery of penicillin",
+        "publisher": "National Institutes of Health (NIH)",
+        "accessedAt": "2026-12-28",
+        "quote": "Fleming's serendipitous discovery of penicillin in 1928 ushered in the era of antibiotics and transformed modern medicine."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0006",
+    "categoryId": "science-tech",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من هو عالم الحاسوب البريطاني الذي اخترع الشبكة العنكبوتية العالمية (الويب) عام 1989؟"
+    },
+    "answer": {
+      "text": "تيم بيرنرز لي",
+      "acceptable": ["تيم بيرنرز-لي", "بيرنرز لي", "Tim Berners-Lee"],
+      "explanation": "اقترح تيم بيرنرز لي نظام الويب أثناء عمله في مختبر سيرن (CERN) بسويسرا لتسهيل مشاركة المعلومات بين الباحثين."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أشهر الأسماء في تاريخ الإنترنت والتقنية الحديثة.",
+    "tags": ["تقنية", "إنترنت", "تاريخ-الحوسبة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://home.cern/science/computing/birth-web",
+        "title": "The birth of the Web - CERN",
+        "publisher": "CERN",
+        "accessedAt": "2026-12-28",
+        "quote": "Tim Berners-Lee, a British scientist, invented the World Wide Web in 1989 while working at CERN."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Tim-Berners-Lee",
+        "title": "Tim Berners-Lee | Biography, Education, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "In March 1989, Tim Berners-Lee wrote 'Information Management: A Proposal' outlining the World Wide Web."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0007",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أول قمر اصطناعي يدور حول الأرض وأطلقه الاتحاد السوفيتي عام 1957؟"
+    },
+    "answer": {
+      "text": "سبوتنيك 1",
+      "acceptable": ["سبوتنيك", "سبوتنك 1", "سبوتنك", "Sputnik 1"],
+      "explanation": "أُطلق سبوتنيك 1 في 4 أكتوبر 1957، فدشّن عصر الفضاء وأشعل سباق الفضاء خلال الحرب الباردة."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلم تاريخي في الفضاء معروف للقارئ المثقف، لكنه أعمق قليلًا من الأسئلة البديهية.",
+    "tags": ["فضاء", "تاريخ-العلوم", "أقمار-اصطناعية"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nasa.gov/history/sputnik/",
+        "title": "Sputnik and the Dawn of the Space Age",
+        "publisher": "NASA",
+        "accessedAt": "2026-12-28",
+        "quote": "Sputnik 1 was a 58-centimeter metal sphere launched by the Soviet Union on October 4, 1957, inaugurating the space age."
+      },
+      {
+        "url": "https://www.britannica.com/technology/Sputnik",
+        "title": "Sputnik | History, Satellite, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Sputnik 1 was the world's first artificial Earth satellite, launched by the Soviet Union on October 4, 1957."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0008",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض بنسبة تقارب 78%؟"
+    },
+    "answer": {
+      "text": "النيتروجين",
+      "acceptable": ["نيتروجين", "الآزوت", "آزوت", "N2", "Nitrogen"],
+      "explanation": "يشكل النيتروجين نحو 78.08% من الهواء الجاف، يليه الأكسجين بنسبة تقارب 20.95% ثم الأرجون بنسبة 0.93%."
+    },
+    "language": "msa",
+    "difficultyRationale": "كثيرون يخلطون بين الأكسجين والنيتروجين، مما يجعله سؤالًا متوسطًا ممتازًا.",
+    "tags": ["كيمياء", "غلاف-جوي", "علوم-الأرض"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.noaa.gov/jetstream/atmosphere",
+        "title": "Layers of the Atmosphere - NOAA",
+        "publisher": "NOAA",
+        "accessedAt": "2026-12-28",
+        "quote": "Dry air in Earth's lower atmosphere consists primarily of nitrogen at 78.08% and oxygen at 20.95%."
+      },
+      {
+        "url": "https://www.britannica.com/science/atmosphere",
+        "title": "Atmosphere | Composition & Layers",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Nitrogen is the most abundant gas in Earth's atmosphere, making up approximately 78% of dry air by volume."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0009",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم العضية الخلوية التي تُعرف بـ«بيت الطاقة» لأنها تنتج معظم جزيئات ATP؟"
+    },
+    "answer": {
+      "text": "الميتوكوندريا",
+      "acceptable": ["ميتوكوندريا", "الميتوكندريا", "ميتوكندريا", "المتقدرات", "Mitochondria"],
+      "explanation": "تمتلك الميتوكوندريا غشاءً مزدوجًا وحمضًا نوويًا خاصًا بها، وتحوّل الغذاء إلى طاقة كيميائية قابلة للاستخدام."
+    },
+    "language": "msa",
+    "difficultyRationale": "مصطلح أحياء خلوي يتطلب معرفة علمية متوسطة تتجاوز الثقافة البديهية.",
+    "tags": ["أحياء", "خلية", "طاقة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+        "title": "Mitochondria - NHGRI Talking Glossary",
+        "publisher": "National Human Genome Research Institute",
+        "accessedAt": "2026-12-28",
+        "quote": "Mitochondria generate most of the chemical energy needed to power the cell's biochemical reactions, stored in ATP."
+      },
+      {
+        "url": "https://www.britannica.com/science/mitochondrion",
+        "title": "Mitochondrion | Function, Structure, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Mitochondria are membrane-bound organelles often called the powerhouses of the cell because they synthesize ATP."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0010",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هي العالمة الوحيدة التي فازت بجائزتي نوبل في مجالي الفيزياء والكيمياء؟"
+    },
+    "answer": {
+      "text": "ماري كوري",
+      "acceptable": ["ماري سكوودوفسكا كوري", "Marie Curie"],
+      "explanation": "نالت ماري كوري نوبل الفيزياء عام 1903 لأبحاثها في النشاط الإشعاعي، ثم نوبل الكيمياء عام 1911 لاكتشاف الراديوم والبولونيوم."
+    },
+    "language": "msa",
+    "difficultyRationale": "معروفة جيدًا، لكن تحديد أنها الوحيدة في مجالين علميين مختلفين يضعها في الفئة المتوسطة.",
+    "tags": ["فيزياء", "كيمياء", "نوبل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/",
+        "title": "Marie Curie - Nobel Prizes",
+        "publisher": "Nobel Prize Outreach",
+        "accessedAt": "2026-12-28",
+        "quote": "Marie Curie is the only person to win Nobel Prizes in two different scientific fields: Physics (1903) and Chemistry (1911)."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Marie-Curie",
+        "title": "Marie Curie | Biography, Nobel Prize, Accomplishments, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "She shared the 1903 Nobel Prize in Physics and won the 1911 Nobel Prize in Chemistry for discovering radium and polonium."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0011",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ضد أي مرض كان أول لقاح ناجح طوره الطبيب الإنجليزي إدوارد جينر عام 1796؟"
+    },
+    "answer": {
+      "text": "الجدري",
+      "acceptable": ["مرض الجدري", "Smallpox"],
+      "explanation": "استخدم جينر مادة من بثور جدري البقر لإكساب المناعة ضد الجدري، وأعلنت منظمة الصحة العالمية استئصال المرض عام 1980."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب ربط اسم إدوارد جينر وتاريخ أول لقاح بالمرض الصحيح.",
+    "tags": ["طب", "لقاحات", "تاريخ-العلوم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+        "title": "History of smallpox vaccination - WHO",
+        "publisher": "World Health Organization",
+        "accessedAt": "2026-12-28",
+        "quote": "In May 1796, Edward Jenner successfully tested the first vaccine against smallpox using cowpox matter."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Edward-Jenner",
+        "title": "Edward Jenner | Biography, Discovery, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "English physician Edward Jenner pioneered the smallpox vaccine in 1796, and WHO declared smallpox eradicated in 1980."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0012",
+    "categoryId": "science-tech",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم لغة البرمجة التي ابتكرها غيدو فان روسوم وأُصدرت لأول مرة عام 1991؟"
+    },
+    "answer": {
+      "text": "بايثون",
+      "acceptable": ["Python", "لغة بايثون"],
+      "explanation": "تشتهر بايثون ببساطة صياغتها وسهولة قراءتها، وسُمّيت نسبةً إلى فرقة الكوميديا البريطانية مونتي بايثون."
+    },
+    "language": "msa",
+    "difficultyRationale": "معروفة جدًا لمحبي التقنية والبرمجة، ومتوسطة الصعوبة لبقية الجمهور.",
+    "tags": ["تقنية", "برمجة", "تاريخ-الحوسبة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/technology/Python-computer-language",
+        "title": "Python | computer language",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Python is a widely used, high-level, general-purpose programming language designed with English-like syntax."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+        "title": "Python (programming language) - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Created by Guido van Rossum in the late 1980s as a successor to ABC, Python was first publicly released in February 1991."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0013",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المسبار الفضائي الذي أصبح أول جسم من صنع الإنسان يدخل الفضاء بين النجمي عام 2012؟"
+    },
+    "answer": {
+      "text": "فوياجر 1",
+      "acceptable": ["فوياجر", "فوييجر 1", "Voyager 1"],
+      "explanation": "عبر مسبار ناسا فوياجر 1 (المُطلق عام 1977) حافة الغلاف الشمسي في أغسطس 2012 ليصبح أبعد جسم بشري عن الأرض."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة فلكية دقيقة عن تاريخ استكشاف الفضاء العميق.",
+    "tags": ["فضاء", "ناسا", "فوياجر"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "title": "Voyager 1 - NASA Science",
+        "publisher": "NASA",
+        "accessedAt": "2026-12-28",
+        "quote": "Voyager 1 is the most distant human-made object from Earth, continuing its journey through the interstellar medium."
+      },
+      {
+        "url": "https://www.britannica.com/topic/Voyager-space-probes",
+        "title": "Voyager | Space Probes, Missions, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "On August 25, 2012, Voyager 1 crossed the heliopause, becoming the first human-made object to enter interstellar space."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0014",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "أي فلز نقي يمتلك أعلى درجة انصهار بين جميع الفلزات النقية؟"
+    },
+    "answer": {
+      "text": "التنغستن",
+      "acceptable": ["التنجستن", "الوولفرام", "تنغستن", "تنجستن", "Tungsten", "W"],
+      "explanation": "يبلغ عدد التنغستن الذري 74 ورمزه W، وتصل درجة انصهاره إلى نحو 3422 درجة مئوية."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال كيمياء متخصص نسبيًا يتطلب معرفة خصائص الفلزات الانتقالية.",
+    "tags": ["كيمياء", "فلزات", "خصائص-المواد"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.rsc.org/periodic-table/element/74/tungsten",
+        "title": "Tungsten - Element information, properties and uses",
+        "publisher": "Royal Society of Chemistry",
+        "accessedAt": "2026-12-28",
+        "quote": "Tungsten (symbol W, atomic number 74) holds the record for the highest melting point of any pure metal."
+      },
+      {
+        "url": "https://www.britannica.com/science/tungsten-chemical-element",
+        "title": "Tungsten | Properties, Uses, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Pure tungsten has a melting point of approximately 3,410 to 3,422 °C and exceptional tensile strength at high temperatures."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0015",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم الإنجليزي الذي صاغ مصطلح «الخلية» في كتابه ميكروغرافيا عام 1665؟"
+    },
+    "answer": {
+      "text": "روبرت هوك",
+      "acceptable": ["هوك", "Robert Hooke"],
+      "explanation": "فحص هوك شريحة رقيقة من الفلين تحت المجهر فرأى تجاويف شبيهة بحجرات الرهبان الصغيرة فأطلق عليها اسم الخلايا."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة تاريخ علم الأحياء دقيقة تميز المتخصصين والمطلعين.",
+    "tags": ["أحياء", "تاريخ-العلوم", "مجهر"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Robert-Hooke",
+        "title": "Robert Hooke | Biography, Discoveries, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "In Micrographia (1665), Robert Hooke examined cork under a microscope and coined the term 'cell' for its box-like cavities."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Micrographia",
+        "title": "Micrographia - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Micrographia is a 1665 book by Robert Hooke showcasing microscopic observations, including the naming of biological cells."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0016",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الجسيم الأولي الذي أعلن مختبر سيرن اكتشافه عام 2012 لتفسير اكتساب الجسيمات للكتلة؟"
+    },
+    "answer": {
+      "text": "بوزون هيغز",
+      "acceptable": ["بوزون هيجز", "جسيم هيغز", "Higgs boson"],
+      "explanation": "تنبأت به النظرية عام 1964 وأكدت تجربتا ATLAS وCMS في مصادم الهادرونات الكبير وجوده، فمنح بيتر هيغز وفرانسوا إنغلرت نوبل الفيزياء 2013."
+    },
+    "language": "msa",
+    "difficultyRationale": "مفهوم فيزياء جسيمات متقدم يتطلب إلمامًا بالاكتشافات العلمية الكبرى.",
+    "tags": ["فيزياء", "سيرن", "نوبل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://home.cern/science/physics/higgs-boson",
+        "title": "The Higgs boson - CERN",
+        "publisher": "CERN",
+        "accessedAt": "2026-12-28",
+        "quote": "On July 4, 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider announced the discovery of the Higgs boson."
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2013/summary/",
+        "title": "The Nobel Prize in Physics 2013",
+        "publisher": "Nobel Prize Outreach",
+        "accessedAt": "2026-12-28",
+        "quote": "Francois Englert and Peter Higgs won the 2013 Nobel Prize in Physics following CERN's discovery of the predicted particle."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0017",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أجرى الجراح الجنوب أفريقي كريستيان برنارد أول عملية زراعة قلب بشري ناجحة؟"
+    },
+    "answer": {
+      "text": "1967",
+      "acceptable": ["١٩٦٧", "عام 1967", "3 ديسمبر 1967"],
+      "explanation": "أُجريت العملية في 3 ديسمبر 1967 بمستشفى غروت شور في كيب تاون للمريض لويس واشكانسكي."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تذكر سنة دقيقة لمعلم تاريخي في جراحة القلب.",
+    "tags": ["طب", "جراحة", "تاريخ-العلوم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Christiaan-Barnard",
+        "title": "Christiaan Barnard | Biography, Surgery, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "On December 3, 1967, South African surgeon Christiaan Barnard performed the world's first successful human heart transplant."
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270981/",
+        "title": "The first human-to-human heart transplant",
+        "publisher": "National Institutes of Health (NIH)",
+        "accessedAt": "2026-12-28",
+        "quote": "Barnard's 1967 heart transplant at Groote Schuur Hospital in Cape Town marked a monumental leap forward in cardiac surgery."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "science-tech-0018",
+    "categoryId": "science-tech",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الشبكة الرائدة التي موّلتها وزارة الدفاع الأمريكية عام 1969 وكانت نواة الإنترنت الحديث؟"
+    },
+    "answer": {
+      "text": "أربانت",
+      "acceptable": ["ARPANET", "الأربانت", "أربا نت", "شبكة أربانت"],
+      "explanation": "أُرسلت أول رسالة عبر أربانت في 29 أكتوبر 1969 بين جامعتين، واعتمدت لاحقًا تقنية تبديل الحزم وبروتوكول TCP/IP."
+    },
+    "language": "msa",
+    "difficultyRationale": "تفصيل تاريخي تقني حول جذور الإنترنت الحديثة قبل ظهور الويب.",
+    "tags": ["تقنية", "إنترنت", "تاريخ-الحوسبة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.darpa.mil/about-us/timeline/arpanet",
+        "title": "ARPANET - DARPA",
+        "publisher": "DARPA",
+        "accessedAt": "2026-12-28",
+        "quote": "On October 29, 1969, the first host-to-host message on ARPANET was sent between UCLA and the Stanford Research Institute."
+      },
+      {
+        "url": "https://www.britannica.com/topic/ARPANET",
+        "title": "ARPANET | History & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "ARPANET was the experimental computer network funded by the U.S. Department of Defense that served as the precursor to the Internet."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]

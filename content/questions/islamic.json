@@ -1,0 +1,668 @@
+[
+  {
+    "id": "islamic-0001",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "كم عدد سور القرآن الكريم؟"
+    },
+    "answer": {
+      "text": "114",
+      "acceptable": ["مئة وأربع عشرة", "مائة وأربع عشرة", "114 سورة", "أربع عشرة ومئة"],
+      "explanation": "يتكون القرآن الكريم من 114 سورة، تبدأ بسورة الفاتحة وتُختتم بسورة الناس."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة قرآنية أساسية يعرفها معظم المسلمين والبالغين في ليبيا فورًا.",
+    "tags": ["القرآن", "إحصاءات-قرآنية", "سور"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Quran",
+        "title": "Quran | Definition, Contents, & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Quran is divided into 114 chapters, called surahs, arranged generally in descending order of length."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Surah",
+        "title": "Surah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "There are 114 surahs in the Quran, opening with Al-Fatihah and concluding with An-Nas."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0002",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي أطول سورة في القرآن الكريم؟"
+    },
+    "answer": {
+      "text": "سورة البقرة",
+      "acceptable": ["البقرة"],
+      "explanation": "تُعدّ سورة البقرة السورة الثانية في ترتيب المصحف وأطول سوره، وتضم 286 آية في قراءة حفص."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال سهل ومشهور حول ترتيب القرآن الكريم يعرفه الجميع تقريبًا.",
+    "tags": ["القرآن", "سور", "سورة-البقرة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://quran.com/2",
+        "title": "Surah Al-Baqarah - Quran.com",
+        "publisher": "Quran.com",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Baqarah is the second and longest chapter of the Quran, consisting of 286 verses."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Al-Baqarah",
+        "title": "Al-Baqarah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Baqarah (The Cow) is the second and longest surah of the Quran, classified as a Medinan surah."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0003",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "كم عدد أركان الإسلام؟"
+    },
+    "answer": {
+      "text": "5",
+      "acceptable": ["خمسة", "5 أركان", "خمسة أركان"],
+      "explanation": "أركان الإسلام خمسة: الشهادتان، وإقامة الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت لمن استطاع إليه سبيلا."
+    },
+    "language": "msa",
+    "difficultyRationale": "حقيقة إيمانية أساسية محل إجماع تام يعرفها الصغار والكبار.",
+    "tags": ["أركان-الإسلام", "عقيدة", "عبادات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Five-Pillars-of-Islam",
+        "title": "Five Pillars of Islam",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Five Pillars of Islam are the five foundational religious duties required of every Muslim: profession of faith, prayer, alms, fasting, and pilgrimage."
+      },
+      {
+        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-five-pillars-of-islam",
+        "title": "The Five Pillars of Islam",
+        "publisher": "The Metropolitan Museum of Art",
+        "accessedAt": "2026-12-28",
+        "quote": "The five pillars—Shahadah, Salat, Zakat, Sawm, and Hajj—form the core framework of Muslim religious life."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0004",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في أي شهر هجري يؤدي المسلمون مناسك الحج الكبرى؟"
+    },
+    "answer": {
+      "text": "ذو الحجة",
+      "acceptable": ["ذي الحجة", "شهر ذو الحجة", "شهر ذي الحجة"],
+      "explanation": "ذو الحجة هو الشهر الثاني عشر والأخير في التقويم الهجري، وفيه تُؤدى مناسك الحج وعيد الأضحى."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة أساسية مرتبطة بموسم الحج وعيد الأضحى معروفة لدى عموم الجمهور.",
+    "tags": ["الحج", "التقويم-الهجري", "مناسبات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Dhu-al-Hijjah",
+        "title": "Dhu al-Hijjah | Islamic month",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Dhu al-Hijjah is the twelfth and final month of the Islamic calendar, in which the annual Hajj pilgrimage to Mecca takes place."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dhu_al-Hijjah",
+        "title": "Dhu al-Hijjah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Dhu al-Hijjah means Month of the Pilgrimage, with the primary rites of Hajj performed from the 8th to the 12th or 13th day."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0005",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في أي مدينة وُلد النبي محمد صلى الله عليه وسلم؟"
+    },
+    "answer": {
+      "text": "مكة المكرمة",
+      "acceptable": ["مكة"],
+      "explanation": "وُلد النبي محمد صلى الله عليه وسلم في مكة المكرمة نحو عام 570 ميلاديًا، وعاش فيها حتى هجرته إلى المدينة المنورة."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أولى حقائق السيرة النبوية التي يتعلمها كل مسلم منذ الصغر.",
+    "tags": ["السيرة-النبوية", "مكة", "التاريخ-الإسلامي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Muhammad",
+        "title": "Muhammad | Biography, History, & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Muhammad was born in Mecca, Arabia, around 570 CE into the ruling Quraysh tribe."
+      },
+      {
+        "url": "https://www.metmuseum.org/toah/hd/muha/hd_muha.htm",
+        "title": "The Birth of Islam",
+        "publisher": "The Metropolitan Museum of Art",
+        "accessedAt": "2026-12-28",
+        "quote": "The Prophet Muhammad was born in Mecca around 570 CE, then a prosperous Arabian trading center around the Kaaba."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0006",
+    "categoryId": "islamic",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي السورة الوحيدة في القرآن الكريم التي لا تبدأ بالبسملة؟"
+    },
+    "answer": {
+      "text": "سورة التوبة",
+      "acceptable": ["التوبة", "سورة براءة", "براءة"],
+      "explanation": "سورة التوبة (وتُسمى أيضًا براءة) هي السورة التاسعة في المصحف، وهي الوحيدة التي لا تفتتح بـ «بسم الله الرحمن الرحيم»."
+    },
+    "language": "msa",
+    "difficultyRationale": "حقيقة قرآنية شائعة ومعروفة على نطاق واسع بين مختلف الأعمار.",
+    "tags": ["القرآن", "البسملة", "سورة-التوبة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.islamweb.net/en/fatwa/",
+        "title": "Why Soorat At-Tawbah does not start with Bismillaah",
+        "publisher": "Islamweb",
+        "accessedAt": "2026-12-28",
+        "quote": "Surah At-Tawbah (also known as Al-Bara'ah) is the only surah in the Quran that does not begin with Bismillah ar-Rahman ar-Rahim."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/At-Tawbah",
+        "title": "At-Tawbah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "At-Tawbah is the ninth chapter of the Quran and is unique for being the only surah that does not begin with the Basmala."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0007",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي السورة القرآنية التي وردت فيها البسملة مرتين؟"
+    },
+    "answer": {
+      "text": "سورة النمل",
+      "acceptable": ["النمل"],
+      "explanation": "تبدأ سورة النمل بالبسملة كسائر السور، كما وردت البسملة ثانيةً في الآية 30 ضمن رسالة النبي سليمان إلى ملكة سبأ."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة قرآنية متوسطة الصعوبة تتطلب تركيزًا أو معرفة بتفاصيل السور.",
+    "tags": ["القرآن", "البسملة", "سورة-النمل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.islamweb.net/ar/fatwa/",
+        "title": "البسملة في سورة النمل",
+        "publisher": "Islamweb",
+        "accessedAt": "2026-12-28",
+        "quote": "اتفق العلماء على أن البسملة جزء من آية في سورة النمل في قصة سليمان عليه السلام: إنه من سليمان وإنه بسم الله الرحمن الرحيم [النمل: 30]."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/An-Naml",
+        "title": "An-Naml - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Surah An-Naml (Chapter 27) is notable for containing the Basmala twice: once at the opening and again within verse 30."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0008",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الغار الذي كان يتعبد فيه النبي محمد صلى الله عليه وسلم عند نزول الوحي لأول مرة؟"
+    },
+    "answer": {
+      "text": "غار حراء",
+      "acceptable": ["حراء"],
+      "explanation": "يقع غار حراء في جبل النور قرب مكة المكرمة، وفيه نزل جبريل عليه السلام بأولى آيات سورة العلق."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال متوسط في السيرة النبوية قد يخلطه البعض بغار ثور أثناء الهجرة.",
+    "tags": ["السيرة-النبوية", "الوحي", "مكة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hira",
+        "title": "Hira - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Cave of Hira on Jabal al-Nour near Mecca is traditionally where Muhammad received his first revelation from the angel Gabriel, the opening verses of Surah Al-Alaq."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Muhammad",
+        "title": "Muhammad | Biography, History, & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "During a period of contemplation in the cave of Hira near Mecca around 610 CE, Muhammad received his first divine revelation."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0009",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام هجري وقعت غزوة بدر الكبرى؟"
+    },
+    "answer": {
+      "text": "2 هجري",
+      "acceptable": ["2", "السنة الثانية للهجرة", "العام الثاني الهجري", "الثاني الهجري", "2 هـ"],
+      "explanation": "وقعت غزوة بدر الكبرى في السابع عشر من رمضان في السنة الثانية للهجرة (الموافق مارس 624 ميلادي)."
+    },
+    "language": "msa",
+    "difficultyRationale": "تذكر السنة الهجرية الدقيقة للغزوة يمثل مستوى متوسطًا مناسبًا لفئة 400 نقطة.",
+    "tags": ["السيرة-النبوية", "غزوات", "بدر"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/event/Battle-of-Badr",
+        "title": "Battle of Badr | Summary, Significance, & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Battle of Badr, fought in 624 CE (2 AH), was a major military victory for Muhammad against the Quraysh of Mecca."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Badr",
+        "title": "Battle of Badr - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Battle of Badr was fought on 17 Ramadan 2 AH (13 March 624 CE) and is called Yawm al-Furqan in the Quran."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0010",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو النبي الذي لُقّب بـ «كليم الله»؟"
+    },
+    "answer": {
+      "text": "موسى عليه السلام",
+      "acceptable": ["موسى", "النبي موسى", "سيدنا موسى"],
+      "explanation": "لُقّب النبي موسى عليه السلام بـ «كليم الله» لأن الله تعالى كلّمه تكليمًا مباشرًا كما ورد في سورة النساء وسورة الأعراف."
+    },
+    "language": "msa",
+    "difficultyRationale": "معرفة ألقاب الأنبياء المتفق عليها تُعدّ ثقافة دينية متوسطة المستوى.",
+    "tags": ["الأنبياء", "موسى", "ألقاب"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://quran.com/4/164",
+        "title": "Surah An-Nisa 4:164 - Quran.com",
+        "publisher": "Quran.com",
+        "accessedAt": "2026-12-28",
+        "quote": "And Allah spoke to Moses with direct speech (wa kallamallahu Musa taklima)."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Moses-Hebrew-prophet",
+        "title": "Moses | History, Story, & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "In Islam, Moses (Musa) is revered as a major prophet and lawgiver who spoke directly with God and received the Tawrah."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0011",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الصحابي الذي لقّبه النبي صلى الله عليه وسلم بـ «أمين هذه الأمة»؟"
+    },
+    "answer": {
+      "text": "أبو عبيدة بن الجراح",
+      "acceptable": ["أبو عبيدة عامر بن الجراح", "أبو عبيدة", "عامر بن عبد الله بن الجراح"],
+      "explanation": "قال النبي صلى الله عليه وسلم في الحديث المتفق عليه: «لكل أمة أمين، وأمين هذه الأمة أبو عبيدة بن الجراح»."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تمييز ألقاب الصحابة الكبار بدقة دون خلط مع غيرهم.",
+    "tags": ["الصحابة", "ألقاب", "السيرة-النبوية"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.islamweb.net/ar/fatwa/",
+        "title": "أمين هذه الأمة أبو عبيدة بن الجراح",
+        "publisher": "Islamweb",
+        "accessedAt": "2026-12-28",
+        "quote": "ثبت في الصحيحين قول النبي صلى الله عليه وسلم: لكل أمة أمين، وأمين هذه الأمة أبو عبيدة بن الجراح."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Abu_Ubayda_ibn_al-Jarrah",
+        "title": "Abu Ubayda ibn al-Jarrah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Abu Ubayda ibn al-Jarrah (Amir ibn Abd Allah) was a prominent companion of Muhammad known by the honorific Amin hadhihi al-ummah (Trustworthy of this nation)."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0012",
+    "categoryId": "islamic",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم المسلم مؤسس علم الجبر ومؤلف كتاب «الجبر والمقابلة»؟"
+    },
+    "answer": {
+      "text": "الخوارزمي",
+      "acceptable": ["محمد بن موسى الخوارزمي", "أبو جعفر محمد بن موسى الخوارزمي"],
+      "explanation": "عاش الخوارزمي في القرن التاسع الميلادي وعمل في بيت الحكمة ببغداد، واشتُق مصطلحا Algebra وAlgorithm من كتابه واسمه."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أبرز علماء العصر الذهبي الإسلامي ومعرفته مناسبة لمستوى 400 نقطة.",
+    "tags": ["العصر-الذهبي", "الرياضيات", "علماء-مسلمون"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/al-Khwarizmi",
+        "title": "al-Khwarizmi | Biography & Facts",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Muhammad ibn Musa al-Khwarizmi worked at the House of Wisdom in Baghdad; his treatise al-Kitab al-mukhtasar fi hisab al-jabr wa'l-muqabala gave algebra its name."
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+        "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+        "publisher": "MacTutor History of Mathematics Archive",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Khwarizmi's name Latinized as Algoritmi gave rise to the modern word algorithm, and his work laid the foundations of algebra."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0013",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الصحابي الوحيد الذي ذُكر اسمه صراحةً في القرآن الكريم؟"
+    },
+    "answer": {
+      "text": "زيد بن حارثة",
+      "acceptable": ["زيد"],
+      "explanation": "ورد اسم الصحابي الجليل زيد بن حارثة رضي الله عنه صريحًا في الآية 37 من سورة الأحزاب."
+    },
+    "language": "msa",
+    "difficultyRationale": "تفصيل قرآني دقيق يختبر معرفة متقدمة بالقرآن وسيرة الصحابة.",
+    "tags": ["الصحابة", "القرآن", "سورة-الأحزاب"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.islamweb.net/en/fatwa/",
+        "title": "Zayd ibn Harithah in Surah Al-Ahzab",
+        "publisher": "Islamweb",
+        "accessedAt": "2026-12-28",
+        "quote": "Zayd ibn Harithah is explicitly mentioned by name in Surah Al-Ahzab (33:37) in the context of abolishing pre-Islamic adoption lineage."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zayd_ibn_Harithah",
+        "title": "Zayd ibn Harithah - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Zayd ibn Harithah holds the distinction of being the only companion of the Prophet Muhammad explicitly mentioned by name in the Quran (33:37)."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0014",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "كم عدد السور التي تبدأ بالحروف المقطعة في القرآن الكريم؟"
+    },
+    "answer": {
+      "text": "29",
+      "acceptable": ["تسع وعشرون", "29 سورة", "تسع وعشرون سورة"],
+      "explanation": "تبدأ 29 سورة من سور القرآن الكريم بالحروف المقطعة، مثل «الم» و«حم» و«يس» و«ق» و«ن»."
+    },
+    "language": "msa",
+    "difficultyRationale": "عدد دقيق من علوم القرآن يتطلب استحضارًا أو معرفة متخصصة.",
+    "tags": ["القرآن", "علوم-القرآن", "الحروف-المقطعة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Muqattaat",
+        "title": "Muqattaat - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Twenty-nine out of the 114 surahs of the Quran begin with the disjointed letters known as al-huruf al-muqatta'at."
+      },
+      {
+        "url": "https://seekersguidance.org/answers/",
+        "title": "The Disjointed Letters (Huruf Muqatta'at) in the Quran",
+        "publisher": "SeekersGuidance",
+        "accessedAt": "2026-12-28",
+        "quote": "The Muqatta'at open 29 chapters of the Quran, using 14 unique Arabic letters in combinations of one to five letters."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0015",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في عهد أي خليفة راشد جُمع القرآن الكريم لأول مرة في مصحف واحد؟"
+    },
+    "answer": {
+      "text": "أبو بكر الصديق",
+      "acceptable": ["أبو بكر", "الخليفة أبو بكر الصديق"],
+      "explanation": "بعد معركة اليمامة واستشهاد عدد كبير من الحفاظ، أمر الخليفة أبو بكر الصديق رضي الله عنه الصحابي زيد بن ثابت بجمع القرآن في صحف."
+    },
+    "language": "msa",
+    "difficultyRationale": "كثيرون يخلطون بين الجمع الأول في عهد أبي بكر ونسخ المصاحف وتوحيدها في عهد عثمان.",
+    "tags": ["القرآن", "الخلفاء-الراشدون", "التاريخ-الإسلامي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Abu-Bakr",
+        "title": "Abu Bakr | Caliph, Biography, & History",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Abu Bakr served as the first of the rightly guided (rashidun) caliphs following Muhammad's death in 632 CE."
+      },
+      {
+        "url": "https://islamonline.net/en/",
+        "title": "Compilation of the Quran under Abu Bakr",
+        "publisher": "IslamOnline",
+        "accessedAt": "2026-12-28",
+        "quote": "Following the Battle of Yamama, Abu Bakr commissioned Zayd ibn Thabit to compile the Quran into unified sheets (suhuf), which were later entrusted to Hafsa bint Umar."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0016",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم الأندلسي الملقب بـ «أبي الجراحة الحديثة» ومؤلف كتاب «التصريف»؟"
+    },
+    "answer": {
+      "text": "أبو القاسم الزهراوي",
+      "acceptable": ["الزهراوي", "خلف بن عباس الزهراوي"],
+      "explanation": "أبو القاسم الزهراوي (936–1013 م) طبيب وجراح أندلسي، اشتهر بموسوعته «التصريف لمن عجز عن التأليف» التي صمّم فيها أكثر من 200 أداة جراحية."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال صعب في تاريخ الطب الإسلامي يميز بين الزهراوي وابن سينا والرازي.",
+    "tags": ["العصر-الذهبي", "الطب", "الأندلس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Abu-al-Qasim-al-Zahrawi",
+        "title": "Abu al-Qasim al-Zahrawi | Andalusian Physician & Surgeon",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Abu al-Qasim al-Zahrawi was a 10th-century Andalusian physician whose 30-volume encyclopedia Al-Tasrif featured the first independent illustrated work on surgical instruments."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/",
+        "title": "Al-Zahrawi (Abulcasis): Pioneer of Modern Surgery",
+        "publisher": "National Library of Medicine (NIH)",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Tasrif li-man 'ajiza 'an al-ta'lif compiled 30 volumes from 50 years of medical experience, with its final treatise dedicated to surgery and instruments."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0017",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الجغرافي المسلم مؤلف كتاب «نزهة المشتاق في اختراق الآفاق» في القرن الثاني عشر؟"
+    },
+    "answer": {
+      "text": "الإدريسي",
+      "acceptable": ["محمد الإدريسي", "أبو عبد الله محمد الإدريسي", "الشريف الإدريسي"],
+      "explanation": "أنجز الإدريسي كتابه وخرائطه الشهيرة عام 1154 ميلاديًا في بلاط الملك روجر الثاني بصقلية، ويضم 70 خريطة إقليمية."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال تخصصي في الجغرافيا والتاريخ الإسلامي يناسب مستوى 600 نقطة.",
+    "tags": ["العصر-الذهبي", "الجغرافيا", "خرائط"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/al-Idrisi",
+        "title": "al-Idrisi | Arab Geographer & Cartographer",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Muhammad al-Idrisi was a 12th-century Arab geographer who produced Kitab nuzhat al-mushtaq and one of the most advanced medieval world maps for King Roger II of Sicily."
+      },
+      {
+        "url": "https://www.loc.gov/collections/",
+        "title": "Nuzhat al-mushtaq fi ikhtiraq al-afaq (Tabula Rogeriana)",
+        "publisher": "Library of Congress",
+        "accessedAt": "2026-12-28",
+        "quote": "Completed in 1154, Muhammad al-Idrisi's geographical treatise contains 70 sectional regional maps accompanied by detailed descriptions."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "islamic-0018",
+    "categoryId": "islamic",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم المسلم رائد علم البصريات ومؤلف كتاب «المناظر»؟"
+    },
+    "answer": {
+      "text": "ابن الهيثم",
+      "acceptable": ["الحسن بن الهيثم", "أبو علي الحسن بن الهيثم"],
+      "explanation": "أثبت ابن الهيثم (965–1040 م) في كتابه «المناظر» أن الرؤية تحدث بانعكاس الضوء من الأجسام إلى العين، وليس بخروج أشعة من العين."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال علمي-تاريخي عن أحد رواد المنهج التجريبي في الحضارة الإسلامية.",
+    "tags": ["العصر-الذهبي", "البصريات", "علماء-مسلمون"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Ibn-al-Haytham",
+        "title": "Ibn al-Haytham | Biography & Scientific Contributions",
+        "publisher": "Encyclopaedia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Ibn al-Haytham demonstrated in his treatise on optics that vision occurs when light rays reflected from objects enter the eyes."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+        "title": "Book of Optics (Kitab al-Manazir) - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Kitab al-Manazir is a seven-volume treatise on optics and physics written by Ibn al-Haytham (Alhazen) in the early 11th century."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]

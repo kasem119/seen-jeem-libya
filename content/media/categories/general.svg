@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <pattern id="ghadames-gen" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M48 8 L88 48 L48 88 L8 48 Z" fill="none" stroke="#D9A441" stroke-width="2" opacity="0.08"/>
+      <path d="M48 24 L72 48 L48 72 L24 48 Z" fill="none" stroke="#2EC4B6" stroke-width="1.5" opacity="0.08"/>
+    </pattern>
+    <radialGradient id="glow-gen" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#16305A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A1628" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#glow-gen)"/>
+  <rect width="1024" height="1024" fill="url(#ghadames-gen)"/>
+  <!-- Stylized Globe -->
+  <circle cx="512" cy="430" r="220" fill="#102341" stroke="#D9A441" stroke-width="14"/>
+  <ellipse cx="512" cy="430" rx="110" ry="220" fill="none" stroke="#2EC4B6" stroke-width="10"/>
+  <line x1="292" y1="430" x2="732" y2="430" stroke="#2EC4B6" stroke-width="10"/>
+  <path d="M326 330 Q512 370 698 330" fill="none" stroke="#D9A441" stroke-width="8" opacity="0.8"/>
+  <path d="M326 530 Q512 490 698 530" fill="none" stroke="#D9A441" stroke-width="8" opacity="0.8"/>
+  <!-- Compass Star -->
+  <polygon points="512,340 536,406 602,430 536,454 512,520 488,454 422,430 488,406" fill="#D9A441"/>
+  <!-- Open Book -->
+  <path d="M260 720 Q386 660 512 720 Q638 660 764 720 L764 810 Q638 750 512 810 Q386 750 260 810 Z" fill="#16305A" stroke="#D9A441" stroke-width="12"/>
+  <line x1="512" y1="720" x2="512" y2="810" stroke="#2EC4B6" stroke-width="10"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <pattern id="ghadames" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M48 8 L88 48 L48 88 L8 48 Z" fill="none" stroke="#D9A441" stroke-width="2" opacity="0.08"/>
+      <path d="M48 24 L72 48 L48 72 L24 48 Z" fill="none" stroke="#2EC4B6" stroke-width="1.5" opacity="0.08"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#16305A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0A1628" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <rect width="1024" height="1024" fill="url(#ghadames)"/>
+  <!-- Tripoli arch frame -->
+  <path d="M230 820 V450 C230 270 360 165 512 165 C664 165 794 270 794 450 V820 Z" fill="#102341" stroke="#D9A441" stroke-width="10"/>
+  <!-- Stylized Libyan lantern -->
+  <line x1="512" y1="165" x2="512" y2="275" stroke="#D9A441" stroke-width="10"/>
+  <path d="M432 325 C432 280 592 280 592 325 Z" fill="#D9A441"/>
+  <rect x="412" y="325" width="200" height="24" rx="12" fill="#2EC4B6"/>
+  <polygon points="430,349 594,349 566,575 458,575" fill="#16305A" stroke="#D9A441" stroke-width="10"/>
+  <path d="M512 395 C548 445 548 505 512 535 C476 505 476 445 512 395 Z" fill="#D9A441"/>
+  <rect x="442" y="575" width="140" height="26" rx="12" fill="#2EC4B6"/>
+  <!-- Heritage scroll beneath -->
+  <rect x="330" y="650" width="364" height="96" rx="22" fill="#D9A441"/>
+  <rect x="366" y="676" width="292" height="16" rx="8" fill="#0A1628" opacity="0.65"/>
+  <rect x="406" y="706" width="212" height="14" rx="7" fill="#0A1628" opacity="0.5"/>
+  <circle cx="330" cy="698" r="24" fill="#2EC4B6"/>
+  <circle cx="694" cy="698" r="24" fill="#2EC4B6"/>
+</svg>

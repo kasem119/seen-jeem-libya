@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-28T20:52:00Z",
+  "artDirection": "Deep navy (#0A1628), desert gold (#D9A441), turquoise (#2EC4B6), subtle Ghadames geometric motif, no text, 1:1 ratio",
+  "license": "Project Original (Seen Jeem Libya)",
+  "categories": [
+    {
+      "categoryId": "lib-history",
+      "file": "lib-history.jpg",
+      "altAr": "رسم توضيحي لقوس أثري ذهبي وخط أفق المدينة القديمة"
+    },
+    {
+      "categoryId": "lib-geography",
+      "file": "lib-geography.jpg",
+      "altAr": "رسم توضيحي لكثبان صحراوية ونخيل واحة وموجة بحر متوسطي"
+    },
+    {
+      "categoryId": "football",
+      "file": "football.jpg",
+      "altAr": "رسم توضيحي لكرة قدم ذهبية فوق قوس ملعب"
+    },
+    {
+      "categoryId": "lib-proverbs",
+      "file": "lib-proverbs.svg",
+      "altAr": "رسم هندسي لفانوس تقليدي ومخطوطة تراثية ليبية"
+    },
+    {
+      "categoryId": "lib-cuisine",
+      "file": "lib-cuisine.jpg",
+      "altAr": "رسم توضيحي لقصعة تقليدية وكوب شاهي بالنعناع"
+    },
+    {
+      "categoryId": "art-nostalgia",
+      "file": "art-nostalgia.jpg",
+      "altAr": "رسم توضيحي لمذياع قديم وأقنعة مسرح وبكرة سينما"
+    },
+    {
+      "categoryId": "general",
+      "file": "general.svg",
+      "altAr": "رسم هندسي لكرة أرضية وبوصلة وكتاب مفتوح"
+    },
+    {
+      "categoryId": "islamic",
+      "file": "islamic.jpg",
+      "altAr": "رسم توضيحي لنجمة إسلامية هندسية وهلال ومئذنة"
+    },
+    {
+      "categoryId": "science-tech",
+      "file": "science-tech.jpg",
+      "altAr": "رسم توضيحي لذرة وتلسكوب وشريحة إلكترونية"
+    },
+    {
+      "categoryId": "landmarks-pictures",
+      "file": "landmarks-pictures.jpg",
+      "altAr": "رسم توضيحي لعدسة كاميرا تؤطر معلماً معمارياً مقوساً"
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+[
+  {
+    "id": "general-0001",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما أكبر محيط في العالم من حيث المساحة؟"
+    },
+    "answer": {
+      "text": "المحيط الهادئ",
+      "acceptable": ["الهادئ", "المحيط الهادي", "الهادي"],
+      "explanation": "يغطي المحيط الهادئ نحو ثلث مساحة سطح الأرض، وهو أكبر وأعمق أحواض المحيطات في العالم."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية أساسية يعرفها معظم البالغين فوراً، وتناسب مستوى 200 نقطة.",
+    "tags": ["جغرافيا", "محيطات", "العالم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Pacific-Ocean",
+        "title": "Pacific Ocean",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Pacific Ocean is the largest and deepest ocean basin on Earth, covering about one-third of Earth's total surface area."
+      },
+      {
+        "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+        "title": "Which ocean is the largest?",
+        "publisher": "NOAA National Ocean Service",
+        "accessedAt": "2026-12-28",
+        "quote": "The Pacific Ocean is by far the largest and deepest ocean basin on Earth, containing more than half of the free water on Earth."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0002",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما عاصمة اليابان؟"
+    },
+    "answer": {
+      "text": "طوكيو",
+      "acceptable": ["مدينة طوكيو"],
+      "explanation": "أصبحت طوكيو عاصمة اليابان عام 1868 بعد انتقال البلاط الإمبراطوري من كيوتو إلى مدينة إيدو وتغيير اسمها إلى طوكيو أي العاصمة الشرقية."
+    },
+    "language": "msa",
+    "difficultyRationale": "إحدى أشهر العواصم العالمية على الإطلاق، يعرفها الجميع دون تردد.",
+    "tags": ["جغرافيا", "عواصم", "آسيا"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Tokyo",
+        "title": "Tokyo",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Tokyo is the political, economic, and cultural capital of Japan, located at the head of Tokyo Bay on central Honshu."
+      },
+      {
+        "url": "https://www.japan-guide.com/e/e2164.html",
+        "title": "Tokyo Travel Guide",
+        "publisher": "japan-guide.com",
+        "accessedAt": "2026-12-28",
+        "quote": "Tokyo is Japan's capital and the world's most populous metropolis, previously known as Edo before 1868."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0003",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الفنان الإيطالي الذي رسم لوحة الموناليزا؟"
+    },
+    "answer": {
+      "text": "ليوناردو دا فينشي",
+      "acceptable": ["دا فينشي", "دافنشي", "ليوناردو دافنشي"],
+      "explanation": "رسم ليوناردو دا فينشي لوحة الموناليزا بالزيت على لوح خشبي في مطلع القرن السادس عشر، وهي معروضة اليوم في متحف اللوفر بباريس."
+    },
+    "language": "msa",
+    "difficultyRationale": "أشهر لوحة فنية ورسام في تاريخ الفن العالمي، مناسبة تماماً لمستوى 200 نقطة.",
+    "tags": ["فنون", "رسم", "عصر النهضة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Mona-Lisa-painting",
+        "title": "Mona Lisa",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Mona Lisa is an oil painting on a poplar wood panel by Leonardo da Vinci, widely regarded as the world's most famous painting."
+      },
+      {
+        "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+        "title": "From the Mona Lisa to The Wedding Feast at Cana",
+        "publisher": "Musée du Louvre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Mona Lisa (La Joconde) by Leonardo da Vinci is exhibited in the Salle des États at the Musée du Louvre in Paris."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0004",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من هو أول إنسان سار على سطح القمر؟"
+    },
+    "answer": {
+      "text": "نيل أرمسترونغ",
+      "acceptable": ["أرمسترونغ", "ارمسترونغ", "نيل ارمسترونج", "نيل أرمسترونج"],
+      "explanation": "سار رائد الفضاء الأمريكي نيل أرمسترونغ على سطح القمر في 20 يوليو 1969 خلال مهمة أبولو 11."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أشهر المحطات التاريخية في القرن العشرين، معروفة لدى عامة الجمهور.",
+    "tags": ["فضاء", "تاريخ", "استكشاف"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nasa.gov/mission/apollo-11/",
+        "title": "Apollo 11",
+        "publisher": "NASA",
+        "accessedAt": "2026-12-28",
+        "quote": "On July 20, 1969, American astronaut Neil Armstrong commanded Apollo 11 and became the first human to set foot on the Moon."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Neil-Armstrong",
+        "title": "Neil Armstrong",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "American astronaut Neil Armstrong was the first human to walk on the Moon during NASA's Apollo 11 mission in July 1969."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0005",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في أي دولة يقع ضريح تاج محل الشهير؟"
+    },
+    "answer": {
+      "text": "الهند",
+      "acceptable": ["جمهورية الهند"],
+      "explanation": "يقع تاج محل في مدينة أغرا شمال الهند، وقد أُدرج على قائمة اليونسكو للتراث العالمي عام 1983."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلم عالمي شهير جداً يرتبط مباشرةً بدولة الهند في الذاكرة العامة.",
+    "tags": ["جغرافيا", "معالم", "آسيا"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/252/",
+        "title": "Taj Mahal",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Taj Mahal is an ivory-white marble mausoleum on the bank of the Yamuna river in Agra, India, inscribed as a World Heritage Site in 1983."
+      },
+      {
+        "url": "https://www.britannica.com/topic/Taj-Mahal",
+        "title": "Taj Mahal",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Taj Mahal is a mausoleum complex located in Agra, Uttar Pradesh, northern India, regarded as the finest example of Mughal architecture."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0006",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القارة التي تضم أكبر عدد من الدول ذات السيادة في العالم؟"
+    },
+    "answer": {
+      "text": "إفريقيا",
+      "acceptable": ["قارة إفريقيا", "أفريقيا", "قارة أفريقيا"],
+      "explanation": "تضم قارة إفريقيا 54 دولة ذات سيادة معترف بها عضواً في الأمم المتحدة، وهو العدد الأكبر بين قارات العالم."
+    },
+    "language": "msa",
+    "difficultyRationale": "حقيقة جغرافية واضحة ومباشرة يعرفها معظم اللاعبين بسهولة.",
+    "tags": ["جغرافيا", "قارات", "دول"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Africa",
+        "title": "Africa",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Africa is the world's second-largest continent and features 54 sovereign countries recognized as member states by the United Nations."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Africa",
+        "title": "List of sovereign states and dependent territories in Africa",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Africa comprises 54 fully recognized sovereign states, more than any other continent."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0007",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم القناة المائية التي تربط بين المحيط الأطلسي والمحيط الهادئ؟"
+    },
+    "answer": {
+      "text": "قناة بنما",
+      "acceptable": ["بنما"],
+      "explanation": "تقطع قناة بنما برزخ بنما، وقد افتُتحت رسمياً في 15 أغسطس 1914 لاختصار المسافة البحرية بين المحيطين."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية وتاريخية مألوفة للمثقفين والمتابعين، وتناسب المستوى المتوسط 400 نقطة.",
+    "tags": ["جغرافيا", "تاريخ", "ملاحة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Panama-Canal",
+        "title": "Panama Canal",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Panama Canal is an artificial waterway cutting through the Isthmus of Panama, connecting the Atlantic Ocean and the Pacific Ocean. It officially opened on August 15, 1914."
+      },
+      {
+        "url": "https://www.history.com/topics/americas/panama-canal",
+        "title": "Panama Canal",
+        "publisher": "History.com",
+        "accessedAt": "2026-12-28",
+        "quote": "The Panama Canal links the Atlantic and Pacific oceans through a lock-type waterway opened in 1914."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0008",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو المخترع الألماني الذي ابتكر المطبعة بالحروف المعدنية المتحركة في أوروبا؟"
+    },
+    "answer": {
+      "text": "يوهانس غوتنبرغ",
+      "acceptable": ["غوتنبرغ", "غوتنبرج", "جوتنبرج", "جوتنبرغ", "يوهانس جوتنبرج"],
+      "explanation": "أحدثت مطبعة غوتنبرغ في منتصف القرن الخامس عشر ثورة في نشر الكتب والمعرفة في أوروبا، وكان الكتاب المقدس عام 1455 أبرز مطبوعاتها."
+    },
+    "language": "msa",
+    "difficultyRationale": "اسم تاريخي بارز في تاريخ الاختراعات يتطلب معرفة متوسطة بتاريخ الحضارة.",
+    "tags": ["اختراعات", "تاريخ", "طباعة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Johannes-Gutenberg",
+        "title": "Johannes Gutenberg",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Johannes Gutenberg was a German craftsman and inventor who revolutionized book production in Europe in the mid-15th century by introducing a mechanized printing press using movable metal type."
+      },
+      {
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "title": "The Gutenberg Bible",
+        "publisher": "Library of Congress",
+        "accessedAt": "2026-12-28",
+        "quote": "Johannes Gutenberg's movable metal type press produced the 42-line Bible in Mainz, Germany, around 1455."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0009",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الكاتب المصري الذي فاز بجائزة نوبل في الأدب عام 1988؟"
+    },
+    "answer": {
+      "text": "نجيب محفوظ",
+      "acceptable": ["محفوظ"],
+      "explanation": "يُعد نجيب محفوظ أول كاتب عربي يفوز بجائزة نوبل في الأدب، ومن أشهر أعماله الثلاثية القاهرية."
+    },
+    "language": "msa",
+    "difficultyRationale": "شخصية أدبية عربية محورية؛ مستوى متوسط مناسب لجمهور الثقافة العامة.",
+    "tags": ["أدب", "نوبل", "العالم العربي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/",
+        "title": "Naguib Mahfouz – Facts",
+        "publisher": "NobelPrize.org",
+        "accessedAt": "2026-12-28",
+        "quote": "Naguib Mahfouz was awarded the 1988 Nobel Prize in Literature, becoming the first writer in the Arabic language to receive the award."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Naguib-Mahfouz",
+        "title": "Naguib Mahfouz",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Egyptian novelist and screenwriter Naguib Mahfouz was awarded the Nobel Prize in Literature in 1988."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0010",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هي أول امرأة تصعد إلى الفضاء؟"
+    },
+    "answer": {
+      "text": "فالنتينا تيريشكوفا",
+      "acceptable": ["تيريشكوفا", "تريشكوفا", "فالنتينا تريشكوفا"],
+      "explanation": "انطلقت رائدة الفضاء السوفيتية فالنتينا تيريشكوفا على متن المركبة فوستوك 6 في 16 يونيو 1963."
+    },
+    "language": "msa",
+    "difficultyRationale": "إنجاز فضائي تاريخي أقل شهرة من هبوط القمر، مما يجعله مثالياً لمستوى 400 نقطة.",
+    "tags": ["فضاء", "تاريخ", "رواد الفضاء"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Valentina-Tereshkova",
+        "title": "Valentina Tereshkova",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Soviet cosmonaut Valentina Tereshkova became the first woman to travel into space on June 16, 1963, aboard Vostok 6."
+      },
+      {
+        "url": "https://www.nasa.gov/image-article/valentina-tereshkova-first-woman-in-space/",
+        "title": "Valentina Tereshkova: First Woman in Space",
+        "publisher": "NASA",
+        "accessedAt": "2026-12-28",
+        "quote": "On June 16, 1963, Valentina Tereshkova launched aboard the Vostok 6 spacecraft and orbited Earth 48 times over nearly three days."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0011",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المضيق الذي يفصل بين إسبانيا والمغرب ويربط البحر المتوسط بالمحيط الأطلسي؟"
+    },
+    "answer": {
+      "text": "مضيق جبل طارق",
+      "acceptable": ["جبل طارق"],
+      "explanation": "يبلغ طول مضيق جبل طارق نحو 58 كيلومتراً، وتضيق مسافته بين إسبانيا والمغرب إلى قرابة 13 كيلومتراً في أضيق نقطة."
+    },
+    "language": "msa",
+    "difficultyRationale": "مضيق بحري حيوي قريب من المنطقة المغاربية؛ يتناسب تماماً مع مستوى 400 نقطة.",
+    "tags": ["جغرافيا", "بحار", "المغرب العربي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Strait-of-Gibraltar",
+        "title": "Strait of Gibraltar",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea and separates Spain in Europe from Morocco in Africa."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+        "title": "Strait of Gibraltar",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Strait of Gibraltar is a narrow strait that connects the Atlantic Ocean to the Mediterranean Sea and separates Europe from Africa."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0012",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الفرنسي الذي ابتكر نظام الكتابة بالنقاط البارزة للمكفوفين؟"
+    },
+    "answer": {
+      "text": "لويس برايل",
+      "acceptable": ["برايل"],
+      "explanation": "طور لويس برايل عام 1824 نظامه المكون من ست نقاط بارزة وهو في الخامسة عشرة من عمره، بعد أن فقد بصره في طفولته."
+    },
+    "language": "msa",
+    "difficultyRationale": "نظام برايل معروف على نطاق واسع، لكن معرفة اسم مخترعه الكامل وجنسيته تناسب مستوى 400 نقطة.",
+    "tags": ["اختراعات", "لغة", "تاريخ"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Louis-Braille",
+        "title": "Louis Braille",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Louis Braille was a French educator and inventor who developed the six-dot tactile system of reading and writing for the blind in 1824."
+      },
+      {
+        "url": "https://www.wipo.int/ip-outreach/en/ipday/archive/ipday_2005_braille.html",
+        "title": "Louis Braille",
+        "publisher": "World Intellectual Property Organization (WIPO)",
+        "accessedAt": "2026-12-28",
+        "quote": "Frenchman Louis Braille created a compact six-dot raised tactile writing system inspired by military night writing."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0013",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو العالم الفرنسي الذي فك رموز الكتابة الهيروغليفية عام 1822 مستعيناً بحجر رشيد؟"
+    },
+    "answer": {
+      "text": "جان فرانسوا شامبليون",
+      "acceptable": ["شامبليون", "جان شامبليون"],
+      "explanation": "أعلن شامبليون فك رموز الهيروغليفية في سبتمبر 1822 أمام أكاديمية النقوش في باريس، مما أسس علم المصريات الحديث."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب السؤال معرفة اسم الباحث الذي فك رموز الهيروغليفية تحديداً، وليس فقط اسم الحجر.",
+    "tags": ["تاريخ", "لغات", "آثار"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Jean-Francois-Champollion",
+        "title": "Jean-François Champollion",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "French linguist Jean-François Champollion announced his decipherment of Egyptian hieroglyphs on September 27, 1822, using the Rosetta Stone."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+        "title": "Rosetta Stone",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Rosetta Stone enabled Jean-François Champollion to announce the decipherment of Egyptian hieroglyphs in Paris in 1822."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0014",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أعمق خندق بحري معروف على كوكب الأرض؟"
+    },
+    "answer": {
+      "text": "خندق ماريانا",
+      "acceptable": ["ماريانا", "تشالنجر ديب"],
+      "explanation": "يقع خندق ماريانا في غرب المحيط الهادئ، وتصل أعمق نقطة فيه المعروفة باسم تشالنجر ديب إلى قرابة 11 كيلومتراً تحت سطح البحر."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية متخصصة نوعاً ما تتجاوز المعرفة اليومية العامة وتناسب فئة 600 نقطة.",
+    "tags": ["جغرافيا", "محيطات", "علوم الأرض"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Mariana-Trench",
+        "title": "Mariana Trench",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Mariana Trench in the western North Pacific Ocean is the deepest oceanic trench on Earth, containing the Challenger Deep."
+      },
+      {
+        "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+        "title": "How deep is the ocean?",
+        "publisher": "NOAA National Ocean Service",
+        "accessedAt": "2026-12-28",
+        "quote": "The deepest known part of the ocean is the Challenger Deep in the Mariana Trench, plunging nearly 11,000 meters below the surface."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0015",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو مؤلف رواية «مئة عام من العزلة» الحائز على جائزة نوبل في الأدب عام 1982؟"
+    },
+    "answer": {
+      "text": "غابرييل غارسيا ماركيز",
+      "acceptable": ["غارسيا ماركيز", "ماركيز", "جابرييل جارسيا ماركيز"],
+      "explanation": "نُشرت الرواية بالإسبانية عام 1967 وتُعد من أبرز أعمال تيار الواقعية السحرية في الأدب العالمي."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال أدبي عالمي يتطلب ثقافة قرائية متقدمة لمعرفة الاسم الكامل للمؤلف الكولومبي.",
+    "tags": ["أدب", "نوبل", "أمريكا اللاتينية"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1982/marquez/facts/",
+        "title": "Gabriel García Márquez – Facts",
+        "publisher": "NobelPrize.org",
+        "accessedAt": "2026-12-28",
+        "quote": "Colombian author Gabriel García Márquez received the 1982 Nobel Prize in Literature, best known for his masterpiece One Hundred Years of Solitude."
+      },
+      {
+        "url": "https://www.britannica.com/topic/One-Hundred-Years-of-Solitude",
+        "title": "One Hundred Years of Solitude",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "One Hundred Years of Solitude is a landmark magical realist novel by Gabriel García Márquez chronicling seven generations of the Buendía family."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0016",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام افتُتحت قناة السويس رسمياً للملاحة البحرية؟"
+    },
+    "answer": {
+      "text": "1869",
+      "acceptable": ["عام 1869", "سنة 1869", "1869م"],
+      "explanation": "افتُتحت قناة السويس في 17 نوفمبر 1869 بعد عشر سنوات من العمل، لتربط البحر المتوسط بالبحر الأحمر."
+    },
+    "language": "msa",
+    "difficultyRationale": "تاريخ دقيق لمشروع هندسي وتاريخي عظيم؛ كثيرون يعرفون القناة دون تذكر سنة الافتتاح بدقة.",
+    "tags": ["تاريخ", "مصر", "ملاحة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/topic/Suez-Canal",
+        "title": "Suez Canal",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Suez Canal officially opened on November 17, 1869, after 10 years of construction, connecting the Mediterranean Sea to the Red Sea."
+      },
+      {
+        "url": "https://www.history.com/topics/africa/suez-canal",
+        "title": "Suez Canal",
+        "publisher": "History.com",
+        "accessedAt": "2026-12-28",
+        "quote": "The Suez Canal opened in 1869, linking the Mediterranean Sea to the Red Sea and transforming global maritime trade."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0017",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو القائد العسكري القرطاجي الذي عبر جبال الألب بالأفيال لمحاربة روما عام 218 قبل الميلاد؟"
+    },
+    "answer": {
+      "text": "حنبعل",
+      "acceptable": ["حنبعل برقة", "هانيبال", "هانيبال برقة"],
+      "explanation": "قاد حنبعل برقة الجيش القرطاجي في حملة شهيرة خلال الحرب البونيقية الثانية عبر فيها جبال الألب إلى شمال إيطاليا."
+    },
+    "language": "msa",
+    "difficultyRationale": "شخصية تاريخية بارزة مرتبطة بتاريخ شمال إفريقيا القديم، ويتطلب تذكرها دقة تاريخية.",
+    "tags": ["تاريخ قديم", "قرطاج", "شمال إفريقيا"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Hannibal-Carthaginian-general",
+        "title": "Hannibal",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Carthaginian general Hannibal Barca led an army including war elephants across the Alps into Italy in 218 BCE during the Second Punic War."
+      },
+      {
+        "url": "https://www.history.com/topics/ancient-rome/hannibal",
+        "title": "Hannibal",
+        "publisher": "History.com",
+        "accessedAt": "2026-12-28",
+        "quote": "Hannibal Barca marched his troops and war elephants over the Alps to invade Rome in 218 BCE."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  },
+  {
+    "id": "general-0018",
+    "categoryId": "general",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو أطول نهر في قارة أوروبا؟"
+    },
+    "answer": {
+      "text": "نهر الفولغا",
+      "acceptable": ["الفولغا", "الفولجا", "نهر الفولجا"],
+      "explanation": "يبلغ طول نهر الفولغا نحو 3530 كيلومتراً ويجري في روسيا ليصب في بحر قزوين، متفوقاً على نهر الدانوب في الطول."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال جغرافي خادع وممتع لأن الكثيرين يظنون خطأً أن نهر الدانوب هو الأطول في أوروبا.",
+    "tags": ["جغرافيا", "أنهار", "أوروبا"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Volga-River",
+        "title": "Volga River",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Volga River is the longest river in Europe, spanning approximately 2,193 miles (3,530 kilometers) and emptying into the Caspian Sea."
+      },
+      {
+        "url": "https://education.nationalgeographic.org/resource/volga-river/",
+        "title": "Volga River",
+        "publisher": "National Geographic",
+        "accessedAt": "2026-12-28",
+        "quote": "The Volga River is recognized as the longest river in Europe, flowing through western Russia into the Caspian Sea."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:45:00Z"
+  }
+]
