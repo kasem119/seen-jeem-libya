@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://seen-jeem-libya.local/schemas/question.schema.json",
+  "title": "Seen Jeem Libya Trivia Question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "categoryId",
+    "tier",
+    "type",
+    "prompt",
+    "answer",
+    "language",
+    "difficultyRationale",
+    "sources",
+    "status",
+    "createdBy",
+    "createdAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+-[0-9]{4}$",
+      "description": "Unique identifier formatted as <categorySlug>-<4digit>."
+    },
+    "categoryId": {
+      "type": "string",
+      "enum": [
+        "lib-history",
+        "lib-geography",
+        "football",
+        "lib-proverbs",
+        "lib-cuisine",
+        "art-nostalgia",
+        "general",
+        "islamic",
+        "science-tech",
+        "landmarks-pictures"
+      ]
+    },
+    "tier": {
+      "type": "integer",
+      "enum": [200, 400, 600]
+    },
+    "type": {
+      "type": "string",
+      "enum": ["open", "mcq"]
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 140
+        },
+        "media": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "alt", "credit", "license"],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "image"
+            },
+            "r2Key": {
+              "type": "string",
+              "minLength": 1
+            },
+            "localPath": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 200
+            },
+            "credit": {
+              "type": "string",
+              "minLength": 2
+            },
+            "license": {
+              "type": "string",
+              "minLength": 2
+            }
+          },
+          "anyOf": [{ "required": ["r2Key"] }, { "required": ["localPath"] }]
+        }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "acceptable": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "explanation": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "options": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text", "isCorrect"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "text": { "type": "string", "minLength": 1 },
+          "isCorrect": { "type": "boolean" }
+        }
+      }
+    },
+    "language": {
+      "type": "string",
+      "enum": ["msa", "ly-dialect"]
+    },
+    "difficultyRationale": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "timeSensitive": {
+      "type": "boolean",
+      "default": false
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "title", "publisher", "accessedAt", "quote"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "title": { "type": "string", "minLength": 2 },
+          "publisher": { "type": "string", "minLength": 2 },
+          "accessedAt": { "type": "string", "format": "date" },
+          "quote": { "type": "string", "minLength": 5, "maxLength": 500 }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verifiedBy", "verifiedAt", "notes"],
+      "properties": {
+        "verifiedBy": { "type": "string", "minLength": 2 },
+        "verifiedAt": { "type": "string", "format": "date-time" },
+        "notes": { "type": "string" }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "pending_review", "approved", "rejected", "retired"]
+    },
+    "createdBy": {
+      "type": "string",
+      "minLength": 2
+    },
+    "reviewedBy": {
+      "type": "string",
+      "minLength": 2
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "if": {
+    "properties": {
+      "type": { "const": "mcq" }
+    }
+  },
+  "then": {
+    "required": ["options"]
+  }
+}

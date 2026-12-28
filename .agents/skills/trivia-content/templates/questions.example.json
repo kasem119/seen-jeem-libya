@@ -1,0 +1,80 @@
+[
+  {
+    "id": "general-0001",
+    "categoryId": "general",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "مثال توضيحي — ليس سؤالًا حقيقيًا (نموذج بنية البيانات فقط)"
+    },
+    "answer": {
+      "text": "إجابة توضيحية",
+      "acceptable": ["إجابة بديلة"],
+      "explanation": "سطر توضيحي يظهر بعد كشف الإجابة في شاشة اللعبة."
+    },
+    "language": "msa",
+    "difficultyRationale": "Placeholder example only to demonstrate schema structure for an easy 200-point question.",
+    "tags": ["template", "example"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://example.com/source-one",
+        "title": "Placeholder Source One",
+        "publisher": "Example Publisher A",
+        "accessedAt": "2026-12-27",
+        "quote": "Placeholder excerpt confirming the illustrative sample entry."
+      },
+      {
+        "url": "https://example.org/source-two",
+        "title": "Placeholder Source Two",
+        "publisher": "Example Publisher B",
+        "accessedAt": "2026-12-27",
+        "quote": "Second independent placeholder excerpt confirming the sample entry."
+      }
+    ],
+    "status": "draft",
+    "createdBy": "template-author",
+    "createdAt": "2026-12-27T20:00:00Z"
+  },
+  {
+    "id": "general-0002",
+    "categoryId": "general",
+    "tier": 400,
+    "type": "mcq",
+    "prompt": {
+      "text": "مثال توضيحي — ليس سؤالًا حقيقيًا (نموذج اختيار من متعدد مستقبلي)"
+    },
+    "answer": {
+      "text": "الخيار الصحيح التوضيحي"
+    },
+    "options": [
+      { "id": "a", "text": "الخيار الصحيح التوضيحي", "isCorrect": true },
+      { "id": "b", "text": "خيار توضيحي ثاني", "isCorrect": false },
+      { "id": "c", "text": "خيار توضيحي ثالث", "isCorrect": false },
+      { "id": "d", "text": "خيار توضيحي رابع", "isCorrect": false }
+    ],
+    "language": "msa",
+    "difficultyRationale": "Placeholder example only demonstrating optional future mcq format.",
+    "tags": ["template", "mcq-example"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://example.com/mcq-source-one",
+        "title": "Placeholder MCQ Source One",
+        "publisher": "Example Publisher A",
+        "accessedAt": "2026-12-27",
+        "quote": "Placeholder excerpt illustrating the first independent reference."
+      },
+      {
+        "url": "https://example.org/mcq-source-two",
+        "title": "Placeholder MCQ Source Two",
+        "publisher": "Example Publisher B",
+        "accessedAt": "2026-12-27",
+        "quote": "Placeholder excerpt illustrating the second independent reference."
+      }
+    ],
+    "status": "draft",
+    "createdBy": "template-author",
+    "createdAt": "2026-12-27T20:05:00Z"
+  }
+]

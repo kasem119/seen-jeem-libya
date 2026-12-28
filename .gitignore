@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build & runtime outputs
+.next/
+.open-next/
+.wrangler/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Local SQLite / D1 state
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Local secrets & env
+.dev.vars
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+NEXTJS_ENV=development
+# Used from P5 (Admin auth) — replace with a long random string locally.
+ADMIN_JWT_SECRET=replace-with-a-long-random-string
