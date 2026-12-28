@@ -42,7 +42,7 @@
     "tier": 200,
     "type": "open",
     "prompt": {
-      "text": "ما اسم الضريح الرخامي الأبيض الشهير في مدينة أغرا الهندية الذي بناه الإمبراطور شاه جهان؟"
+      "text": "ما اسم الضريح الرخامي الأبيض الشهير في مدينة أغرا الذي بناه الإمبراطور شاه جهان؟"
     },
     "answer": {
       "text": "تاج محل",
@@ -375,36 +375,36 @@
     "tier": 400,
     "type": "open",
     "prompt": {
-      "text": "ما اسم السلسلة الجبلية الصحراوية بجنوب غرب ليبيا الشهيرة برسومها الصخرية التي تمتد لآلاف السنين؟"
+      "text": "ما اسم الفوهة البركانية الخامدة في صحراء فزان الليبية المحاطة برماد أسود وثلاث بحيرات ملونة؟"
     },
     "answer": {
-      "text": "تدرارت أكاكوس",
-      "acceptable": ["جبال أكاكوس", "أكاكوس", "تدرارت أكاكوس"],
-      "explanation": "تضم تدرارت أكاكوس آلاف اللوحات والرسوم الصخرية التي توثق التغيرات المناخية للصحراء الكبرى بين نحو 12000 ق.م و100م."
+      "text": "واو الناموس",
+      "acceptable": ["فوهة واو الناموس", "بركان واو الناموس", "واحة واو الناموس", "Waw an Namus"],
+      "explanation": "تقع فوهة واو الناموس في صحراء فزان بجنوب ليبيا، وتتميز بهالة واسعة من الرماد البازلتي الأسود وثلاث بحيرات صغيرة وسط الكالديرا."
     },
     "language": "msa",
-    "difficultyRationale": "جبال أكاكوس من أهم مواقع التراث العالمي في ليبيا وتسميتها الصحيحة مناسبة لمستوى 400 نقطة.",
-    "tags": ["معالم ليبيا", "أكاكوس", "فزان", "فنون صخرية", "يونسكو"],
+    "difficultyRationale": "معلم طبيعي وجيولوجي ليبي شهير في فزان يسهل تمييزه من وصف فوهته السوداء وبحيراته الملونة لمستوى 400 نقطة.",
+    "tags": ["معالم ليبيا", "واو الناموس", "فزان", "براكين", "معالم طبيعية"],
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://whc.unesco.org/en/list/287/",
-        "title": "Rock-Art Sites of Tadrart Acacus",
-        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://earthobservatory.nasa.gov/images/86054/desert-contrast",
+        "title": "Desert Contrast (Waw an Namus)",
+        "publisher": "NASA Earth Observatory",
         "accessedAt": "2026-12-28",
-        "quote": "This rocky massif in southwestern Libya contains thousands of cave paintings in very different styles, dating from 12,000 BCE to 100 CE."
+        "quote": "Waw an Namus in the Fezzan region of Libya features a caldera surrounded by a dark apron of black basaltic ash and small lakes."
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Tadrart_Acacus",
-        "title": "Tadrart Acacus",
-        "publisher": "Wikipedia",
+        "url": "https://www.atlasobscura.com/places/waw-an-namus",
+        "title": "Waw an Namus",
+        "publisher": "Atlas Obscura",
         "accessedAt": "2026-12-28",
-        "quote": "Tadrart Acacus is a desert mountain range in southwestern Libya inscribed as a UNESCO World Heritage Site in 1985 for its prehistoric rock art."
+        "quote": "Deep in the Sahara of south-central Libya, Waw an Namus is a volcanic caldera ringed by dark basaltic tephra and three small colored lakes."
       }
     ],
     "status": "pending_review",
-    "createdBy": "gemini-4-helium",
-    "createdAt": "2026-12-28T20:45:00Z"
+    "createdBy": "gemini-4-carbon",
+    "createdAt": "2026-12-28T21:15:00Z"
   },
   {
     "id": "landmarks-pictures-0012",
@@ -449,7 +449,7 @@
     "tier": 600,
     "type": "open",
     "prompt": {
-      "text": "ما اسم المعبد الإغريقي الضخم على الطراز الدوري في مدينة قورينا (شحات) الأثرية شرق ليبيا؟"
+      "text": "ما اسم المعبد الإغريقي الضخم المشيّد على الطراز الدوري في مدينة قورينا الأثرية شرق ليبيا؟"
     },
     "answer": {
       "text": "معبد زيوس",
