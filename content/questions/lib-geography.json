@@ -1,0 +1,668 @@
+[
+  {
+    "id": "lib-geography-0001",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي عاصمة ليبيا وأكبر مدنها من حيث عدد السكان؟"
+    },
+    "answer": {
+      "text": "طرابلس",
+      "acceptable": ["طرابلس الغرب", "Tripoli"],
+      "explanation": "تقع طرابلس في شمال غرب ليبيا على ساحل البحر الأبيض المتوسط، وهي العاصمة السياسية وأكبر ميناء ومدينة في البلاد."
+    },
+    "language": "msa",
+    "difficultyRationale": "حقيقة جغرافية أساسية يعرفها معظم البالغين فوراً.",
+    "tags": ["إقليم طرابلس", "مدن", "عواصم"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Tripoli",
+        "title": "Tripoli | Libya, Map, History, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Tripoli is the capital, largest city, and chief seaport of Libya, located in the northwestern part of the country along the Mediterranean coast."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tripoli",
+        "title": "Tripoli - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Tripoli is the capital and largest city of Libya, situated in the northwest of the country on the edge of the desert, on a point of rocky land projecting into the Mediterranean Sea."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0002",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو البحر الذي تطل عليه ليبيا من جهة الشمال؟"
+    },
+    "answer": {
+      "text": "البحر الأبيض المتوسط",
+      "acceptable": ["البحر المتوسط", "المتوسط", "Mediterranean Sea"],
+      "explanation": "تمتد حدود ليبيا الشمالية بالكامل على ساحل البحر الأبيض المتوسط."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية بديهية عن موقع ليبيا على الخريطة.",
+    "tags": ["ساحل", "بحار", "موقع جغرافي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.worldatlas.com/maps/libya",
+        "title": "Libya Maps & Facts",
+        "publisher": "WorldAtlas",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya is located in North Africa along the southern coast of the Mediterranean Sea, with a coastline of 1,770 km."
+      },
+      {
+        "url": "https://www.britannica.com/place/Libya",
+        "title": "Libya | History, People, Map, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya is bounded by the Mediterranean Sea to the north and shares land borders with six countries."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0003",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي واحة ليبية عريقة تُلقّب بـ «لؤلؤة الصحراء» وتقع قرب الحدود مع تونس والجزائر؟"
+    },
+    "answer": {
+      "text": "غدامس",
+      "acceptable": ["مدينة غدامس", "غدامس القديمة", "Ghadames"],
+      "explanation": "أُدرجت مدينة غدامس القديمة على قائمة التراث العالمي لليونسكو عام 1986، وتشتهر بممراتها المسقوفة التي تقي السكان من حرارة الصحراء."
+    },
+    "language": "msa",
+    "difficultyRationale": "لقب «لؤلؤة الصحراء» مرتبط مباشرة بمدينة غدامس ومعروف لدى معظم الليبيين.",
+    "tags": ["إقليم طرابلس", "واحات", "تراث عالمي", "حدود"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/362/",
+        "title": "Old Town of Ghadamès",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Ghadamès, known as 'the pearl of the desert', stands in an oasis. It is one of the oldest pre-Saharan cities and an outstanding example of a traditional settlement."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2018/10/14/ghadames-the-pearl-of-the-desert",
+        "title": "Ghadames: The pearl of the desert",
+        "publisher": "Al Jazeera",
+        "accessedAt": "2026-12-28",
+        "quote": "Located in western Libya near the borders of Algeria and Tunisia, the oasis town of Ghadames is renowned for its mud-brick architecture."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0004",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي ثاني أكبر مدينة في ليبيا من حيث عدد السكان وتقع في إقليم برقة؟"
+    },
+    "answer": {
+      "text": "بنغازي",
+      "acceptable": ["مدينة بنغازي", "Benghazi"],
+      "explanation": "تقع بنغازي في شمال شرق ليبيا على ساحل خليج سرت في إقليم برقة، وهي ثاني أكبر مدينة وميناء رئيسي في البلاد."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية شائعة جداً يعرفها كل مواطن ليبي.",
+    "tags": ["برقة", "مدن", "ساحل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Benghazi",
+        "title": "Benghazi | Libya, History, Map, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Benghazi is the second largest city and a major seaport of Libya, situated in northeastern Libya along the Gulf of Sidra in the historic region of Cyrenaica."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Benghazi",
+        "title": "Benghazi - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Benghazi is the second most populous city in Libya as well as the largest city in Cyrenaica."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0005",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم السلسلة الجبلية الواقعة في شمال شرق ليبيا بين المرج ودرنة؟"
+    },
+    "answer": {
+      "text": "الجبل الأخضر",
+      "acceptable": ["جبل الأخضر", "Al-Jabal al-Akhdar"],
+      "explanation": "الجبل الأخضر سلسلة جبلية جيرية في إقليم برقة تتميز بأعلى معدل أمطار في ليبيا وغطاء نباتي متوسطي كثيف."
+    },
+    "language": "msa",
+    "difficultyRationale": "من أشهر المعالم الطبيعية في شرق ليبيا ويعرفه جميع السكان.",
+    "tags": ["برقة", "جبال", "طبيعة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Al-Jabal-al-Akhdar",
+        "title": "Al-Jabal al-Akhdar | plateau, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Akhdar Mountains are a limestone mountain range in northeastern Libya running parallel to the Mediterranean coast between al-Marj and Darnah."
+      },
+      {
+        "url": "https://www.tourslibya.com/jebel-akhdar",
+        "title": "Jebel Akhdar (Green Mountain) - Libya",
+        "publisher": "ToursLibya",
+        "accessedAt": "2026-12-28",
+        "quote": "Located in northeastern Libya within the historic region of Cyrenaica, Jebel Akhdar is Libya's wettest and greenest highland region."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0006",
+    "categoryId": "lib-geography",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي أكبر مدينة في إقليم فزان بجنوب ليبيا ومركزه الإداري الرئيسي؟"
+    },
+    "answer": {
+      "text": "سبها",
+      "acceptable": ["مدينة سبها", "Sabha", "Sebha"],
+      "explanation": "تقع سبها على بعد نحو 640 كم جنوب طرابلس، وتُعد العاصمة التاريخية وأكبر مدينة في إقليم فزان."
+    },
+    "language": "msa",
+    "difficultyRationale": "أكبر مدن الجنوب الليبي ومعروفة للجميع في ليبيا.",
+    "tags": ["فزان", "مدن", "واحات"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Sabha",
+        "title": "Sabha | oasis town, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Sabha is an oasis city situated roughly 640 kilometers south of Tripoli, serving as a vital desert transit and trade hub in southwestern Libya."
+      },
+      {
+        "url": "https://unhabitat.org/libya-city-profiles",
+        "title": "Libya City Profiles - Sabha",
+        "publisher": "UN-Habitat",
+        "accessedAt": "2026-12-28",
+        "quote": "Sabha serves as the historic administrative center and largest urban city of the Fezzan region in southern Libya."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0007",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "كم عدد الدول التي تشترك مع ليبيا في حدود برية؟"
+    },
+    "answer": {
+      "text": "6",
+      "acceptable": ["ست", "ستة", "6 دول", "ست دول"],
+      "explanation": "تشترك ليبيا في حدود برية طولها نحو 4,348 كم مع 6 دول هي: مصر، السودان، تشاد، النيجر، الجزائر، وتونس."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب من اللاعب تذكّر جميع دول الجوار الست دون إسقاط إحداها في الجنوب.",
+    "tags": ["حدود", "دول الجوار", "موقع جغرافي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://pure.iiasa.ac.at/libya-land-boundaries",
+        "title": "Libya Geography & Land Boundaries",
+        "publisher": "IIASA",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya has land boundaries totaling 4,348 km shared with 6 neighboring countries: Egypt, Chad, Algeria, Tunisia, Sudan, and Niger."
+      },
+      {
+        "url": "https://countrystudies.us/libya/35.htm",
+        "title": "Libya: Geography and Borders",
+        "publisher": "U.S. Library of Congress Country Studies",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya borders six nations: Tunisia and Algeria on the west, Niger and Chad on the south, and Sudan and Egypt on the east."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0008",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي منطقة رملية جنوب غرب ليبيا تقع البحيرات المالحة الشهيرة مثل بحيرة أم الماء وقبر عون؟"
+    },
+    "answer": {
+      "text": "أوباري",
+      "acceptable": ["بحر رمال أوباري", "صحراء أوباري", "إدهان أوباري", "Ubari"],
+      "explanation": "تضم رمال أوباري (إدهان أوباري) في إقليم فزان نحو 20 بحيرة مالحة محاطة بالكثبان الرملية والنخيل، أبرزها قبر عون وأم الماء."
+    },
+    "language": "msa",
+    "difficultyRationale": "معرفة متوسطة بالجغرافيا السياحية والصحراوية لإقليم فزان.",
+    "tags": ["فزان", "بحيرات", "صحراء"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.tourslibya.com/ubari-lakes",
+        "title": "The Ubari Lakes - Libya",
+        "publisher": "ToursLibya",
+        "accessedAt": "2026-12-28",
+        "quote": "The Ubari Lakes are a group of hyper-saline desert lakes located in the Ubari Sand Sea in southwestern Libya, including the famous Gaberoun and Umm al-Maa lakes."
+      },
+      {
+        "url": "https://www.amusingplanet.com/2014/04/the-oasis-lakes-of-ubari-sand-sea-libya.html",
+        "title": "The Oasis Lakes of Ubari Sand Sea, Libya",
+        "publisher": "Amusing Planet",
+        "accessedAt": "2026-12-28",
+        "quote": "Nestled in the Idehan Ubari Sand Sea in Libya's Fezzan region are around 20 saltwater lakes, including Umm al-Maa ('Mother of Water') and Gaberoun."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0009",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الواحة الواقعة في شرق ليبيا قرب الحدود المصرية والتي اتخذتها السنوسية مقراً رئيسياً عام 1856؟"
+    },
+    "answer": {
+      "text": "الجغبوب",
+      "acceptable": ["واحة الجغبوب", "Al-Jaghbub", "Jaghbub"],
+      "explanation": "تقع واحة الجغبوب في شمال شرق ليبيا قرب الحدود المصرية، وكانت مركزاً علمياً ودينياً بارزاً للسنوسية بين عامي 1856 و1895."
+    },
+    "language": "msa",
+    "difficultyRationale": "تربط بين الجغرافيا والتاريخ الليبي وتناسب مستوى الثقافة العامة المتوسطة.",
+    "tags": ["برقة", "واحات", "حدود"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Al-Jaghbub",
+        "title": "Al-Jaghbub | oasis, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Jaghbub is an oasis in northeastern Libya near the Egyptian border that served as the core center for the Sanusi religious order from 1856 to 1895."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Al_Jaghbub",
+        "title": "Al Jaghbub - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Al Jaghbub is a remote desert oasis town in the eastern part of Libya, near the border with Egypt."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0010",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم السلسلة الجبلية المرتفعة التي تحد سهل الجفارة من الجنوب في شمال غرب ليبيا؟"
+    },
+    "answer": {
+      "text": "جبل نفوسة",
+      "acceptable": ["الجبل الغربي", "هضبة نفوسة", "Jebel Nafusa"],
+      "explanation": "يمتد جبل نفوسة (الجبل الغربي) في شمال غرب ليبيا فوق سهل الجفارة الساحلي، ويضم مدناً وقرى تاريخية مثل غريان ويفرن ونالوت."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تمييز الجبال الواقعة جنوب سهل الجفارة عن الجبل الأخضر في الشرق.",
+    "tags": ["إقليم طرابلس", "جبال", "تضاريس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Libya/Relief",
+        "title": "Libya - Relief & Physical Geography",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Nafusah Plateau rises abruptly above the coastal al-Jifarah plain south of Tripoli in northwestern Libya."
+      },
+      {
+        "url": "https://www.tourslibya.com/jebel-nafusa",
+        "title": "Jebel Nafusa (Western Mountains) - Libya",
+        "publisher": "ToursLibya",
+        "accessedAt": "2026-12-28",
+        "quote": "Jebel Nafusa is an escarpment in northwestern Libya within Tripolitania, known for its historic cliffside villages and traditional Berber granaries."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0011",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما هي ثالث أكبر مدينة في ليبيا من حيث عدد السكان وتقع على الساحل الغربي قرب مدخل خليج سرت؟"
+    },
+    "answer": {
+      "text": "مصراتة",
+      "acceptable": ["مدينة مصراتة", "Misrata", "Misurata"],
+      "explanation": "تقع مصراتة على ساحل المتوسط شرق طرابلس بنحو 187 كم، وتُعد مركزاً تجارياً وصناعياً كبيراً في ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب معرفة ترتيب المدن الليبية بعد طرابلس وبنغازي وموقعها على خليج سرت.",
+    "tags": ["إقليم طرابلس", "مدن", "ساحل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Misratah",
+        "title": "Misratah | Libya, History, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Misratah is a major coastal city in northwestern Libya situated near the western approach to the Gulf of Sidra, historically known as a caravan supply post."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Misrata",
+        "title": "Misrata - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Misrata is the third-largest city in Libya after Tripoli and Benghazi, located in the historical region of Tripolitania about 187 km east of Tripoli."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0012",
+    "categoryId": "lib-geography",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم مجموعة الواحات الواقعة في أقصى جنوب شرق ليبيا والتي اتخذتها السنوسية مقراً لها عام 1895؟"
+    },
+    "answer": {
+      "text": "الكفرة",
+      "acceptable": ["واحات الكفرة", "Al-Kufrah", "Kufra"],
+      "explanation": "تقع الكفرة في منخفض صحراوي في أقصى جنوب شرق ليبيا، وتشتهر اليوم بمشاريعها الزراعية الدائرية المعتمدة على الخزان الجوفي النوبي."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب معرفة موقع الواحات الرئيسية في أقصى جنوب شرق البلاد وتاريخها.",
+    "tags": ["برقة", "واحات", "صحراء"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Al-Kufrah",
+        "title": "Al-Kufrah | oasis group, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Kufrah is an oasis group in southeastern Libya that became a headquarters and stronghold for the Sanusi order in 1895."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kufra",
+        "title": "Kufra - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Kufra is a basin and oasis group in southeastern Libya within the Libyan Desert, historically significant along trans-Saharan caravan routes."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0013",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أعلى قمة جبلية في ليبيا والواقعة ضمن سلسلة جبال تيبستي قرب الحدود مع تشاد؟"
+    },
+    "answer": {
+      "text": "بتة",
+      "acceptable": ["قمة بتة", "بيكو بتي", "جبل بتة", "Bikku Bitti", "Bette Peak"],
+      "explanation": "تقع قمة بتة (بيكو بتي) في جنوب ليبيا على حدود تشاد، ويبلغ ارتفاعها نحو 2,267 متراً فوق مستوى سطح البحر."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة جغرافية متخصصة عن أعلى نقطة في البلاد قد يخلط البعض بينها وبين الجبل الأخضر.",
+    "tags": ["فزان", "جبال", "تضاريس", "حدود"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Bikku-Bitti",
+        "title": "Bikku Bitti | peak, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Bikku Bitti (Picco Bette) is the highest point in Libya, rising to an elevation of 2,267 metres (7,436 feet) above sea level."
+      },
+      {
+        "url": "https://peakvisor.com/peak/bikku-bitti.html",
+        "title": "Bikku Bitti - PeakVisor",
+        "publisher": "PeakVisor",
+        "accessedAt": "2026-12-28",
+        "quote": "Bikku Bitti is located on the Dohone spur of the Tibesti Mountains in southern Libya near the border with northern Chad."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0014",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "كم يبلغ طول الساحل الليبي على البحر الأبيض المتوسط بالكيلومترات تقريباً؟"
+    },
+    "answer": {
+      "text": "1770 كم",
+      "acceptable": ["1770", "1,770", "1770 كيلومتر", "1770 كم تقريباً", "حوالي 1770 كم", "1750-1800"],
+      "explanation": "تملك ليبيا أطول ساحل متوسطي في شمال أفريقيا بطول رسمي يبلغ 1,770 كيلومتراً وفق كتاب حقائق العالم لوكالة الاستخبارات الأمريكية."
+    },
+    "language": "msa",
+    "difficultyRationale": "سؤال رقمي دقيق يحتاج إلى معرفة موثقة بطول الساحل الليبي.",
+    "tags": ["ساحل", "أرقام", "بحر متوسط"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.worldatlas.com/maps/libya",
+        "title": "Libya Maps & Facts",
+        "publisher": "WorldAtlas",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya has a coastline stretching 1,770 km (1,100 miles) along the Mediterranean Sea."
+      },
+      {
+        "url": "https://en.wikisource.org/wiki/CIA_World_Factbook,_2004/Libya",
+        "title": "CIA World Factbook - Libya (Coastline)",
+        "publisher": "Wikisource / CIA World Factbook",
+        "accessedAt": "2026-12-28",
+        "quote": "Coastline: 1,770 km."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0015",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "كم تبلغ مساحة ليبيا الإجمالية تقريباً بالكيلومتر المربع؟"
+    },
+    "answer": {
+      "text": "1,759,540 كم²",
+      "acceptable": ["1759540", "1,759,540", "1.76 مليون كم²", "1,760,000"],
+      "explanation": "تُعد ليبيا رابع أكبر دولة في أفريقيا بمساحة إجمالية تبلغ نحو 1,759,540 كيلومتراً مربعاً."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب دقة رقمية أعلى من مجرد معرفة أن ليبيا من أكبر دول أفريقيا.",
+    "tags": ["مساحة", "أرقام", "جغرافيا عامة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.encyclopedia.com/places/africa/libya-political-geography/libya",
+        "title": "Libya | Encyclopedia.com",
+        "publisher": "Encyclopedia.com",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya covers a total area of 1,759,540 square kilometers (679,362 square miles)."
+      },
+      {
+        "url": "https://pure.iiasa.ac.at/libya-land-boundaries",
+        "title": "Libya Geography & Area Data",
+        "publisher": "IIASA",
+        "accessedAt": "2026-12-28",
+        "quote": "Total area of Libya is recorded as 1,759,540 sq km."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0016",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم أدنى نقطة جغرافية في ليبيا والتي تقع على عمق 47 متراً تحت مستوى سطح البحر؟"
+    },
+    "answer": {
+      "text": "سبخة غزيل",
+      "acceptable": ["سبخة الغزيل", "Sabkhat Ghuzayyil", "Sabkhat Ghayzal"],
+      "explanation": "تقع سبخة غزيل في منطقة الواحات بشرق ليبيا جنوب شرق خليج سرت، وهي منخفض ملحي يبلغ عمقه 47 متراً تحت سطح البحر."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة طبوغرافية دقيقة نادراً ما يعرفها غير المهتمين بالجغرافيا الليبية.",
+    "tags": ["برقة", "تضاريس", "أرقام"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.mindat.org/loc-309567.html",
+        "title": "Sabkhat Ghuzayyil, Al Wahat District, Libya",
+        "publisher": "Mindat.org",
+        "accessedAt": "2026-12-28",
+        "quote": "Sabkhat Ghuzayyil is a coastal salt flat depression recognized as the lowest point in Libya at 47 meters below sea level."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sabkhat_Ghuzayyil",
+        "title": "Sabkhat Ghuzayyil - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Sabkhat Ghuzayyil is Libya's lowest point, lying at 47 meters (154 feet) below sea level in the Al Wahat District of Cyrenaica."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0017",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الجزيرة الرملية غير المأهولة في أقصى شمال غرب ليبيا قرب زوارة والحدود التونسية؟"
+    },
+    "answer": {
+      "text": "جزيرة فروة",
+      "acceptable": ["فروة", "شبه جزيرة فروة", "Farwa Island"],
+      "explanation": "تُعد جزيرة فروة (طولها نحو 13 كم قبالة أبو كماش قرب زوارة) من أهم المحميات الطبيعية الساحلية في ليبيا للطيور المهاجرة والسلاحف البحرية."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلم بيئي وجغرافي مهم في أقصى الغرب لكنه أقل شهرة من المدن الكبرى.",
+    "tags": ["إقليم طرابلس", "جزر", "بيئة", "ساحل"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.newarab.com/features/farwa-island-libyas-forgotten-ecological-gem",
+        "title": "Farwa Island: Libya's ecological gem",
+        "publisher": "The New Arab",
+        "accessedAt": "2026-12-28",
+        "quote": "Farwa Island is an uninhabited sandbar in far western Libya near the border with Tunisia, home to sand dunes, salt marshes, and migratory birds."
+      },
+      {
+        "url": "https://www.middleeasteye.net/discover/libya-farwa-island-biodiversity-threat",
+        "title": "Libya's Farwa Island and its threatened biodiversity",
+        "publisher": "Middle East Eye",
+        "accessedAt": "2026-12-28",
+        "quote": "Located off Abu Kammash northwest of Zuwarah, Farwa Island serves as nesting grounds for sea turtles and features an old Italian-era lighthouse."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-geography-0018",
+    "categoryId": "lib-geography",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم السلسلة الجبلية الصحراوية قرب غات في أقصى جنوب غرب ليبيا والشهيرة بفنونها الصخرية؟"
+    },
+    "answer": {
+      "text": "جبال تادرارت أكاكوس",
+      "acceptable": ["تادرارت أكاكوس", "أكاكوس", "جبال أكاكوس", "Tadrart Acacus"],
+      "explanation": "تقع جبال تادرارت أكاكوس شرق غات قرب الحدود الجزائرية، وتضم آلاف النقوش والرسوم الصخرية التي تعود لما بين 12,000 ق.م و100 م."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب معرفة الاسم الدقيق للسلسلة الجبلية المدرجة في التراث العالمي بأقصى الجنوب الغربي.",
+    "tags": ["فزان", "جبال", "تراث عالمي", "صحراء"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/287/",
+        "title": "Rock-Art Sites of Tadrart Acacus",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "On the borders of Tassili N'Ajjer in Algeria, this rocky massif has thousands of cave paintings in very different styles, dating from 12,000 B.C. to A.D. 100."
+      },
+      {
+        "url": "https://medomed.org/cultural_landscape/rock-art-sites-of-tadrart-acacus-libya/",
+        "title": "Rock-Art Sites of Tadrart Acacus (Libya)",
+        "publisher": "Med-O-Med",
+        "accessedAt": "2026-12-28",
+        "quote": "Tadrart Acacus is a desert mountain range just east of Ghat in southwestern Libya, celebrated for its dramatic landscapes and prehistoric rock art."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  }
+]

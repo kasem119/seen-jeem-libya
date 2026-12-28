@@ -1,0 +1,668 @@
+[
+  {
+    "id": "lib-history-0001",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أُعلن استقلال المملكة الليبية المتحدة؟"
+    },
+    "answer": {
+      "text": "1951",
+      "acceptable": ["عام 1951", "24 ديسمبر 1951"],
+      "explanation": "أُعلن استقلال المملكة الليبية المتحدة في 24 ديسمبر 1951 بعد قرار الجمعية العامة للأمم المتحدة."
+    },
+    "language": "msa",
+    "difficultyRationale": "تاريخ استقلال ليبيا معلومة وطنية أساسية يعرفها معظم الليبيين فوراً.",
+    "tags": ["تاريخ ليبيا", "الاستقلال", "المملكة الليبية المتحدة", "1951"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Libya/History",
+        "title": "Libya - History",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "On December 24, 1951, King Idris I formally declared the birth of the United Kingdom of Libya."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Kingdom_of_Libya",
+        "title": "United Kingdom of Libya",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya gained independence as the United Kingdom of Libya on 24 December 1951 following a UN General Assembly resolution."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0002",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "من هو أول ملك حكم المملكة الليبية المتحدة بعد استقلالها عام 1951؟"
+    },
+    "answer": {
+      "text": "الملك إدريس الأول",
+      "acceptable": ["إدريس الأول", "إدريس السنوسي", "محمد إدريس السنوسي", "الملك إدريس السنوسي"],
+      "explanation": "تولى الملك محمد إدريس المهدي السنوسي عرش المملكة الليبية المتحدة منذ إعلان الاستقلال عام 1951 حتى 1969."
+    },
+    "language": "msa",
+    "difficultyRationale": "أول ملك لليبيا المستقلة شخصية تاريخية معروفة على نطاق واسع.",
+    "tags": ["تاريخ ليبيا", "الملك إدريس", "الاستقلال", "السنوسية"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Idris-I",
+        "title": "Idris I | King of Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Idris I was the leader of the Sanusiyyah order and reigned as the first king of Libya from 1951 to 1969."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Idris_of_Libya",
+        "title": "Idris of Libya",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Muhammad Idris bin Muhammad al-Mahdi as-Senussi was King of Libya from 1951 to 1969."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0003",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما هو اللقب الأشهر لقائد المقاومة الليبية ضد الاستعمار الإيطالي عمر المختار؟"
+    },
+    "answer": {
+      "text": "أسد الصحراء",
+      "acceptable": ["شيخ الشهداء", "شيخ المجاهدين"],
+      "explanation": "عُرف عمر المختار بلقب أسد الصحراء وشيخ الشهداء لقيادته المقاومة الليبية ضد الاستعمار الإيطالي في الجبل الأخضر."
+    },
+    "language": "msa",
+    "difficultyRationale": "لقب عمر المختار من أشهر الحقائق في الذاكرة التاريخية الليبية والعربية.",
+    "tags": ["تاريخ ليبيا", "عمر المختار", "المقاومة الليبية", "برقة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Umar-al-Mukhtar",
+        "title": "Umar al-Mukhtar | Libyan resistance leader",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Omar al-Mukhtar led native anti-colonial resistance against Italian colonization in Cyrenaica."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Omar_al-Mukhtar",
+        "title": "Omar al-Mukhtar",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Omar al-Mukhtar, widely known as the Lion of the Desert, was a leader of the Libyan resistance against Italian colonization."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0004",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم المدينة الليبية التي كانت تُعرف قديماً باسم «أويا»؟"
+    },
+    "answer": {
+      "text": "طرابلس",
+      "acceptable": ["مدينة طرابلس", "طرابلس الغرب"],
+      "explanation": "أُطلق اسم أويا على طرابلس في العهد الفينيقي، وشكلت مع لبدة الكبرى وصبراتة إقليم المدن الثلاث."
+    },
+    "language": "msa",
+    "difficultyRationale": "الاسم القديم للعاصمة طرابلس معلومة ثقافية شائعة ومباشرة.",
+    "tags": ["تاريخ ليبيا", "طرابلس", "أويا", "الفينيقيون"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Tripoli",
+        "title": "Tripoli | Capital, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Ancient Tripoli was founded by the Phoenicians as Oea and together with Sabratha and Leptis Magna formed Tripolis."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oea_(city)",
+        "title": "Oea (city)",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Oea was an ancient city located in what is now Tripoli, Libya, founded by the Phoenicians in the 7th century BC."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0005",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام بدأ الغزو الإيطالي لليبيا واندلعت الحرب العثمانية الإيطالية؟"
+    },
+    "answer": {
+      "text": "1911",
+      "acceptable": ["عام 1911", "سنة 1911"],
+      "explanation": "أعلنت إيطاليا الحرب على الدولة العثمانية في سبتمبر 1911 وبدأت غزو السواحل الليبية."
+    },
+    "language": "msa",
+    "difficultyRationale": "بداية الغزو الإيطالي لليبيا عام 1911 تاريخ مفصلي يعرفه معظم الليبيين.",
+    "tags": ["تاريخ ليبيا", "الغزو الإيطالي", "العهد العثماني", "1911"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/event/Italo-Turkish-War",
+        "title": "Italo-Turkish War",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "After issuing an ultimatum on September 28, 1911, Italy declared war on the Ottoman Empire on September 29, 1911."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War",
+        "title": "Italo-Turkish War",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Italo-Turkish War was fought between the Kingdom of Italy and the Ottoman Empire from September 1911 to October 1912."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0006",
+    "categoryId": "lib-history",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما الاسم الإغريقي القديم لمدينة شحات الأثرية في الجبل الأخضر شرق ليبيا؟"
+    },
+    "answer": {
+      "text": "قورينا",
+      "acceptable": ["سيرين", "كيريني", "مدينة قورينا"],
+      "explanation": "كانت قورينا من أعظم المدن الإغريقية في العالم القديم وأعطت اسمها لإقليم قورينائية (برقة)."
+    },
+    "language": "msa",
+    "difficultyRationale": "الاسم التاريخي لمدينة شحات من أشهر المعالم الأثرية في شرق ليبيا.",
+    "tags": ["تاريخ ليبيا", "شحات", "قورينا", "الجبل الأخضر", "آثار"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/190/",
+        "title": "Archaeological Site of Cyrene",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "A colony of the Greeks of Thera, Cyrene was one of the principal cities in the Hellenic world."
+      },
+      {
+        "url": "https://www.britannica.com/place/Cyrene-ancient-Greek-colony-Libya",
+        "title": "Cyrene | Ancient Greek colony, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Cyrene was an ancient Greek colony in North Africa located near present-day Shahhat, Libya."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0007",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الإمبراطور الروماني الذي وُلد في مدينة لبدة الكبرى بليبيا؟"
+    },
+    "answer": {
+      "text": "سيبتيموس سيفيروس",
+      "acceptable": ["سبتيموس سيفيروس", "سيبتيميوس سيفيروس", "لوسيوس سيبتيموس سيفيروس"],
+      "explanation": "وُلد سيبتيموس سيفيروس في لبدة الكبرى عام 145م وحكم الإمبراطورية الرومانية بين 193 و211م وشيّد معالمها الكبرى."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة متوسطة المستوى معروفة لمحبي التاريخ القديم والآثار الرومانية في ليبيا.",
+    "tags": ["تاريخ ليبيا", "لبدة الكبرى", "الرومان", "سيبتيموس سيفيروس"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Septimius-Severus",
+        "title": "Septimius Severus | Roman Emperor",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Septimius Severus was born at Leptis Magna and reigned as Roman emperor from 193 to 211 CE."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/183/",
+        "title": "Archaeological Site of Leptis Magna",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Leptis Magna was enlarged and embellished by Septimius Severus, who was born there and later became emperor."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0008",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "ما اسم الحضارة الصحراوية القديمة التي ازدهرت في إقليم فزان وكانت عاصمتها جرمة؟"
+    },
+    "answer": {
+      "text": "الجرمنت",
+      "acceptable": ["حضارة الجرمنت", "مملكة الجرمنت", "الغرامنت"],
+      "explanation": "ازدهرت حضارة الجرمنت في فزان جنوب ليبيا وابتكرت أنظمة ري جوفية تُعرف بالفقارات."
+    },
+    "language": "msa",
+    "difficultyRationale": "حضارة الجرمنت جزء مهم من تاريخ فزان وليبيا القديمة ويتطلب معرفة ثقافية متوسطة.",
+    "tags": ["تاريخ ليبيا", "فزان", "الجرمنت", "جرمة"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Fezzan",
+        "title": "Fezzan | Region, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The Fezzan region was the heartland of the ancient Garamantes, who controlled trans-Saharan trade routes."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Garamantes",
+        "title": "Garamantes",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Garamantes were a Berber civilization that flourished in the Fezzan region of Libya with their capital at Garama (Germa)."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0009",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أُعدم المجاهد عمر المختار في بلدة سلوق جنوب بنغازي؟"
+    },
+    "answer": {
+      "text": "1931",
+      "acceptable": ["عام 1931", "16 سبتمبر 1931"],
+      "explanation": "أعدمت السلطات الاستعمارية الإيطالية عمر المختار شنقاً في سلوق يوم 16 سبتمبر 1931."
+    },
+    "language": "msa",
+    "difficultyRationale": "تذكر السنة الدقيقة لاستشهاد عمر المختار يقع في مستوى الصعوبة المتوسط.",
+    "tags": ["تاريخ ليبيا", "عمر المختار", "سلوق", "المقاومة الليبية", "1931"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Omar_al-Mukhtar",
+        "title": "Omar al-Mukhtar",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Omar al-Mukhtar was captured and publicly hanged on September 16, 1931, in the town of Soluch."
+      },
+      {
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/umar-al-mukhtar",
+        "title": "Umar al-Mukhtar",
+        "publisher": "Encyclopedia.com",
+        "accessedAt": "2026-12-28",
+        "quote": "After leading guerrilla resistance from 1923 to 1931, Umar al-Mukhtar was executed by Italian colonial authorities in September 1931."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0010",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو القائد المسلم الذي قاد الفتح الإسلامي لبرقة وطرابلس عام 642–643 ميلادية؟"
+    },
+    "answer": {
+      "text": "عمرو بن العاص",
+      "acceptable": ["الصحابي عمرو بن العاص"],
+      "explanation": "بعد فتح مصر عام 642م تقدم عمرو بن العاص غرباً لفتح برقة ثم طرابلس."
+    },
+    "language": "msa",
+    "difficultyRationale": "معرفة قائد الفتح الإسلامي لليبيا سؤال تاريخي متوسط يربط بين تاريخ مصر وليبيا.",
+    "tags": ["تاريخ ليبيا", "الفتح الإسلامي", "برقة", "طرابلس", "عمرو بن العاص"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/place/Cyrenaica",
+        "title": "Cyrenaica | Historical region, Libya",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Following the Muslim conquest of Egypt in 642 CE, Arab forces under Amr ibn al-As advanced into Cyrenaica and captured Barqa."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb",
+        "title": "Muslim conquest of the Maghreb",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "In 642–643 CE, Amr ibn al-As marched westward from Egypt, capturing Barqa and besieging and taking Tripoli."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0011",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من هو مؤسس الأسرة القرمانلية التي حكمت ولاية طرابلس حكماً شبه مستقل عام 1711؟"
+    },
+    "answer": {
+      "text": "أحمد القره مانلي",
+      "acceptable": ["أحمد باشا القره مانلي", "أحمد القرمانلي", "أحمد باشا القرمانلي"],
+      "explanation": "تولى أحمد القره مانلي الحكم في طرابلس عام 1711 وأسس سلالة حكمت البلاد حتى عام 1835."
+    },
+    "language": "msa",
+    "difficultyRationale": "الفترة القرمانلية معروفة في التاريخ الليبي وتسمية مؤسسها تمثل مستوى متوسطاً جيداً.",
+    "tags": ["تاريخ ليبيا", "القرمانليون", "طرابلس", "العهد العثماني"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Ahmad-Karamanli",
+        "title": "Ahmad Karamanli | Ottoman pasha of Tripoli",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Ahmad Karamanli founded the Karamanli dynasty in Tripoli in 1711, establishing hereditary autonomous rule."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Karamanli_dynasty",
+        "title": "Karamanli dynasty",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Karamanli dynasty ruled Ottoman Tripolitania autonomously from 1711 to 1835, beginning with Ahmad Karamanli."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0012",
+    "categoryId": "lib-history",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أُدرجت مدينة لبدة الكبرى الأثرية على قائمة التراث العالمي لليونسكو؟"
+    },
+    "answer": {
+      "text": "1982",
+      "acceptable": ["عام 1982", "سنة 1982"],
+      "explanation": "أُدرجت لبدة الكبرى على قائمة التراث العالمي لليونسكو عام 1982 تقديراً لقيمتها المعمارية الرومانية الفريدة."
+    },
+    "language": "msa",
+    "difficultyRationale": "سنة إدراج لبدة الكبرى في اليونسكو تتطلب إلماماً ثقافياً وتراثياً متوسطاً.",
+    "tags": ["تاريخ ليبيا", "لبدة الكبرى", "اليونسكو", "التراث العالمي"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/183/",
+        "title": "Archaeological Site of Leptis Magna",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "The Archaeological Site of Leptis Magna was inscribed on the World Heritage List in 1982."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Leptis_Magna",
+        "title": "Leptis Magna",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Leptis Magna was designated a UNESCO World Heritage Site in 1982 during the 6th session of the World Heritage Committee."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0013",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام وقعت معركة القرضابية (قصر بو هادي) جنوب سرت ضد القوات الإيطالية؟"
+    },
+    "answer": {
+      "text": "1915",
+      "acceptable": ["عام 1915", "29 أبريل 1915"],
+      "explanation": "وقعت معركة القرضابية في 29 أبريل 1915 ومثلت هزيمة كبرى للقوات الإيطالية في ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "معرفة سنة معركة القرضابية بدقة سؤال تخصصي صعب نسبياً من تاريخ المقاومة الليبية.",
+    "tags": ["تاريخ ليبيا", "القرضابية", "سرت", "المقاومة الليبية", "1915"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gasr_Bu_Hadi",
+        "title": "Battle of Gasr Bu Hadi",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Battle of Gasr Bu Hadi (Qardabiyah) was fought on 29 April 1915 near Sirte, resulting in a major defeat for Italy."
+      },
+      {
+        "url": "https://english.aawsat.com/home/article/battle-of-qardabiyah",
+        "title": "Battle of Qardabiyah in Libyan History",
+        "publisher": "Asharq Al-Awsat",
+        "accessedAt": "2026-12-28",
+        "quote": "The 1915 Battle of Qardabiyah south of Sirte dealt a heavy blow to Italian expansion into the Libyan interior."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0014",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام وُقّعت معاهدة أوشي (لوزان الأولى) التي أنهت الحرب العثمانية الإيطالية؟"
+    },
+    "answer": {
+      "text": "1912",
+      "acceptable": ["عام 1912", "18 أكتوبر 1912"],
+      "explanation": "وُقّعت معاهدة أوشي في سويسرا يوم 18 أكتوبر 1912 وأنهت رسمياً الحرب بين الدولة العثمانية وإيطاليا."
+    },
+    "language": "msa",
+    "difficultyRationale": "تحديد سنة معاهدة أوشي يجمع بين التاريخ العثماني والليبي ويتطلب معرفة دقيقة.",
+    "tags": ["تاريخ ليبيا", "معاهدة أوشي", "العهد العثماني", "1912"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/event/Treaty-of-Ouchy",
+        "title": "Treaty of Ouchy",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Signed on October 18, 1912, in Ouchy, a suburb of Lausanne, the treaty formally concluded the Italo-Turkish War."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Ouchy",
+        "title": "Treaty of Ouchy",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Treaty of Ouchy, also known as the First Treaty of Lausanne, ended the Italo-Turkish War on 18 October 1912."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0015",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو الملك الإغريقي القادم من جزيرة ثيرا الذي أسس مدينة قورينا (شحات) في ليبيا؟"
+    },
+    "answer": {
+      "text": "باتوس الأول",
+      "acceptable": ["باتوس", "أرسطوتاليس", "باتوس ملك قورينا"],
+      "explanation": "أسس باتوس الأول مدينة قورينا نحو عام 631–630 ق.م وبدأ حكم سلالة الباتيين في شرق ليبيا."
+    },
+    "language": "msa",
+    "difficultyRationale": "اسم مؤسس قورينا من تفاصيل التاريخ الإغريقي القديم التي تتطلب ثقافة متخصصة.",
+    "tags": ["تاريخ ليبيا", "قورينا", "شحات", "باتوس الأول", "الإغريق"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Battus-I",
+        "title": "Battus I | King of Cyrene",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Battus I led Greek emigrants from Thera and founded Cyrene around 630–631 BC, establishing the Battiad dynasty."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Battus_I_of_Cyrene",
+        "title": "Battus I of Cyrene",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Battus I, originally known as Aristoteles, was the founder and first king of the Greek colony of Cyrene in Libya."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0016",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام انضمت المملكة الليبية المتحدة رسمياً إلى جامعة الدول العربية؟"
+    },
+    "answer": {
+      "text": "1953",
+      "acceptable": ["عام 1953", "28 مارس 1953"],
+      "explanation": "انضمت ليبيا إلى جامعة الدول العربية في 28 مارس 1953 لتصبح العضو الثامن فيها وأول دولة تنضم بعد التأسيس."
+    },
+    "language": "msa",
+    "difficultyRationale": "تذكر سنة انضمام ليبيا إلى الجامعة العربية بعد الاستقلال سؤال دقيق من الفئة الصعبة.",
+    "tags": ["تاريخ ليبيا", "جامعة الدول العربية", "المملكة الليبية المتحدة", "1953"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Arab_League",
+        "title": "Arab League",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya officially joined the Arab League on March 28, 1953, becoming its eighth member state."
+      },
+      {
+        "url": "https://www.britannica.com/topic/Arab-League",
+        "title": "Arab League",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "After the original seven founding members in 1945, Libya was the first newly independent state admitted to the Arab League."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0017",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام انضمت ليبيا رسمياً إلى عضوية منظمة الأمم المتحدة؟"
+    },
+    "answer": {
+      "text": "1955",
+      "acceptable": ["عام 1955", "14 ديسمبر 1955"],
+      "explanation": "قُبلت ليبيا عضواً في الأمم المتحدة يوم 14 ديسمبر 1955 بموجب قرار الجمعية العامة رقم 995."
+    },
+    "language": "msa",
+    "difficultyRationale": "التمييز بين عام الاستقلال 1951 وعام الانضمام للأمم المتحدة 1955 يتطلب دقة تاريخية.",
+    "tags": ["تاريخ ليبيا", "الأمم المتحدة", "المملكة الليبية المتحدة", "1955"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.un.org/en/about-us/member-states/libya",
+        "title": "Member States: Libya",
+        "publisher": "United Nations",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya was admitted to membership in the United Nations on December 14, 1955, under General Assembly Resolution 995 (X)."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_995",
+        "title": "United Nations General Assembly Resolution 995",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Adopted on 14 December 1955, Resolution 995 admitted 16 countries including Libya to the United Nations."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "lib-history-0018",
+    "categoryId": "lib-history",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام أُدرجت المدينة القديمة في غدامس («لؤلؤة الصحراء») على قائمة التراث العالمي لليونسكو؟"
+    },
+    "answer": {
+      "text": "1986",
+      "acceptable": ["عام 1986", "سنة 1986"],
+      "explanation": "أُدرجت مدينة غدامس القديمة على قائمة التراث العالمي لليونسكو عام 1986 بفضل عمارتها الصحراوية الفريدة."
+    },
+    "language": "msa",
+    "difficultyRationale": "تذكر السنة الدقيقة لإدراج غدامس وتمييزها عن مواقع لبدة وشحات (1982) وأكاكوس (1985) سؤال صعب وممتاز.",
+    "tags": ["تاريخ ليبيا", "غدامس", "اليونسكو", "التراث العالمي", "1986"],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/362/",
+        "title": "Old Town of Ghadamès",
+        "publisher": "UNESCO World Heritage Centre",
+        "accessedAt": "2026-12-28",
+        "quote": "Known as the pearl of the desert, the Old Town of Ghadamès was inscribed on the World Heritage List in 1986."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ghadames",
+        "title": "Ghadames",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The old town of Ghadames was declared a UNESCO World Heritage site in 1986 for its distinctive Saharan architecture."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  }
+]

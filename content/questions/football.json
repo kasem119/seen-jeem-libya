@@ -1,0 +1,813 @@
+[
+  {
+    "id": "football-0001",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "ما اللقب الشهير لمنتخب ليبيا لكرة القدم؟"
+    },
+    "answer": {
+      "text": "فرسان المتوسط",
+      "acceptable": [
+        "الفرسان",
+        "فرسان المتوسط"
+      ],
+      "explanation": "يُعرف المنتخب الليبي لكرة القدم بلقب «فرسان المتوسط» نسبةً إلى موقعه على ساحل البحر الأبيض المتوسط."
+    },
+    "language": "msa",
+    "difficultyRationale": "لقب المنتخب الوطني معلومة رياضية أساسية يعرفها معظم الليبيين مباشرة.",
+    "tags": [
+      "كرة القدم الليبية",
+      "المنتخب الليبي",
+      "ألقاب المنتخبات"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Libya_national_football_team",
+        "title": "Libya national football team",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The Libya national football team represents Libya in men's international football and is nicknamed The Mediterranean Knights."
+      },
+      {
+        "url": "https://www.the-sports.org/football-soccer-libya-equ627.html",
+        "title": "Libya - Football",
+        "publisher": "The-Sports.org",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya national football team, known internationally by the nickname The Mediterranean Knights (Fursan al-Mutawasit)."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0002",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي منتخب تُوِّج بلقب بطولة كأس العالم لكرة القدم الأولى عام 1930؟"
+    },
+    "answer": {
+      "text": "أوروغواي",
+      "acceptable": [
+        "الأوروغواي",
+        "منتخب أوروغواي",
+        "اوروغواي"
+      ],
+      "explanation": "استضافت أوروغواي النسخة الأولى من كأس العالم عام 1930 وفازت باللقب بعد تغلبها على الأرجنتين 4–2 في النهائي."
+    },
+    "language": "msa",
+    "difficultyRationale": "بطل أول كأس عالم معلومة تاريخية مشهورة جداً لدى جمهور كرة القدم.",
+    "tags": [
+      "كأس العالم",
+      "1930",
+      "أوروغواي",
+      "تاريخ كرة القدم"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/sports/World-Cup-football/1930-Uruguay",
+        "title": "1930 World Cup | Football",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Host nation Uruguay won the inaugural 1930 FIFA World Cup, defeating Argentina 4–2 in the final."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+        "title": "1930 FIFA World Cup",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The 1930 FIFA World Cup was the inaugural FIFA World Cup, held in Uruguay from 13 to 30 July 1930, and won by Uruguay."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0003",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي دولة عربية استضافت بطولة كأس العالم لكرة القدم عام 2022؟"
+    },
+    "answer": {
+      "text": "قطر",
+      "acceptable": [
+        "دولة قطر"
+      ],
+      "explanation": "أصبحت قطر عام 2022 أول دولة في الشرق الأوسط والعالم العربي تستضيف بطولة كأس العالم لكرة القدم."
+    },
+    "language": "msa",
+    "difficultyRationale": "استضافة قطر لمونديال 2022 حدث رياضي عالمي حديث ومعروف للجميع.",
+    "tags": [
+      "كأس العالم",
+      "2022",
+      "قطر",
+      "كرة القدم العربية"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/event/2022-FIFA-World-Cup",
+        "title": "2022 FIFA World Cup",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The 2022 FIFA World Cup in Qatar was the first World Cup ever hosted in the Middle East."
+      },
+      {
+        "url": "https://www.fifa.com/tournaments/mens/worldcup/qatar2022",
+        "title": "FIFA World Cup Qatar 2022",
+        "publisher": "FIFA",
+        "accessedAt": "2026-12-28",
+        "quote": "Qatar hosted the 2022 FIFA World Cup, the first tournament held in the Arab world."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0004",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي منتخب تُوِّج بلقب بطولة أمم إفريقيا للاعبين المحليين (الشان) عام 2014؟"
+    },
+    "answer": {
+      "text": "ليبيا",
+      "acceptable": [
+        "منتخب ليبيا",
+        "المنتخب الليبي",
+        "فرسان المتوسط"
+      ],
+      "explanation": "فاز المنتخب الليبي بلقب الشان 2014 في جنوب إفريقيا بعد تغلبه على غانا بركلات الترجيح 4–3 إثر التعادل السلبي."
+    },
+    "language": "msa",
+    "difficultyRationale": "التتويج ببطولة الشان 2014 هو أبرز إنجاز قاري للمنتخب الليبي ويعرفه معظم المشجعين.",
+    "tags": [
+      "كرة القدم الليبية",
+      "الشان",
+      "2014",
+      "كأس إفريقيا للمحليين"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/2014_African_Nations_Championship_final",
+        "title": "2014 African Nations Championship final",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya defeated Ghana 4–3 on penalties after a 0–0 draw to win the 2014 African Nations Championship in Cape Town."
+      },
+      {
+        "url": "https://www.insidethegames.biz/articles/1018150/libya-beat-ghana-on-penalties-to-win-african-nations-championship",
+        "title": "Libya beat Ghana on penalties to win African Nations Championship",
+        "publisher": "insidethegames.biz",
+        "accessedAt": "2026-12-28",
+        "quote": "Libya won the 2014 African Nations Championship final against Ghana on penalties after a goalless draw."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0005",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي دولة استضافت بطولة كأس الأمم الإفريقية لكرة القدم عام 1982؟"
+    },
+    "answer": {
+      "text": "ليبيا",
+      "acceptable": [
+        "دولة ليبيا"
+      ],
+      "explanation": "استضافت ليبيا النسخة الثالثة عشرة من كأس الأمم الإفريقية عام 1982 في مدينتي طرابلس وبنغازي، وحلّ منتخبها وصيفاً."
+    },
+    "language": "msa",
+    "difficultyRationale": "استضافة ليبيا لكأس الأمم الإفريقية 1982 محطة تاريخية مشهورة في الذاكرة الرياضية الليبية.",
+    "tags": [
+      "كرة القدم الليبية",
+      "كأس الأمم الإفريقية",
+      "1982",
+      "طرابلس",
+      "بنغازي"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.rsssf.org/tables/82a.html",
+        "title": "African Nations Cup 1982",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-28",
+        "quote": "The 1982 African Nations Cup was hosted by Libya, with matches played in Tripoli and Benghazi."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1982_African_Cup_of_Nations",
+        "title": "1982 African Cup of Nations",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "The 1982 African Cup of Nations was the 13th edition of the tournament, hosted by Libya."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0006",
+    "categoryId": "football",
+    "tier": 200,
+    "type": "open",
+    "prompt": {
+      "text": "أي منتخب تُوِّج بلقب كأس العالم 1998 بعد فوزه على البرازيل 3–0 في النهائي؟"
+    },
+    "answer": {
+      "text": "فرنسا",
+      "acceptable": [
+        "منتخب فرنسا",
+        "الديوك"
+      ],
+      "explanation": "فازت فرنسا بأول ألقابها في كأس العالم عام 1998 على أرضها في ملعب ستاد دو فرانس بفضل هدفي زيدان وهدف بيتي."
+    },
+    "language": "msa",
+    "difficultyRationale": "فوز فرنسا بمونديال 1998 على البرازيل من أشهر النهائيات في تاريخ كرة القدم الحديثة.",
+    "tags": [
+      "كأس العالم",
+      "1998",
+      "فرنسا",
+      "زيدان"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.fifa.com/tournaments/mens/worldcup/1998france",
+        "title": "1998 FIFA World Cup France",
+        "publisher": "FIFA",
+        "accessedAt": "2026-12-28",
+        "quote": "France defeated defending champions Brazil 3–0 at the Stade de France to win their first FIFA World Cup title."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Zinedine-Zidane",
+        "title": "Zinedine Zidane",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Zidane led France to its first World Cup title in 1998 with two goals in the 3–0 final victory over Brazil."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0007",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أي منتخب تغلّب على ليبيا بركلات الترجيح 7–6 في نهائي كأس الأمم الإفريقية 1982؟"
+    },
+    "answer": {
+      "text": "غانا",
+      "acceptable": [
+        "منتخب غانا",
+        "النجوم السوداء"
+      ],
+      "explanation": "بعد تعادل المنتخبين 1–1 في الوقتين الأصلي والإضافي بطرابلس، فازت غانا على ليبيا 7–6 بركلات الترجيح محققةً لقبها الرابع."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تذكّر تفاصيل نهائي 1982 وهوية المنتخب الذي حسم اللقب ضد ليبيا.",
+    "tags": [
+      "كرة القدم الليبية",
+      "كأس الأمم الإفريقية",
+      "1982",
+      "غانا"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/1982_African_Cup_of_Nations_final",
+        "title": "1982 African Cup of Nations final",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Ghana defeated hosts Libya 7–6 on penalties after a 1–1 draw to win their fourth Africa Cup of Nations title."
+      },
+      {
+        "url": "https://www.rsssf.org/tables/82a.html",
+        "title": "African Nations Cup 1982",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-28",
+        "quote": "Final (Tripoli, 19 Mar 1982): Ghana 1–1 Libya (a.e.t.); Ghana won 7–6 on penalties."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0008",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "في أي عام تأسس نادي الاتحاد الليبي في العاصمة طرابلس؟"
+    },
+    "answer": {
+      "text": "1944",
+      "acceptable": [
+        "عام 1944",
+        "سنة 1944",
+        "29 يوليو 1944"
+      ],
+      "explanation": "تأسس نادي الاتحاد الرياضي الثقافي الاجتماعي بطرابلس في 29 يوليو 1944 إثر اندماج ثلاثة أندية محلية."
+    },
+    "language": "msa",
+    "difficultyRationale": "تاريخ تأسيس الأندية الليبية العريقة معلومة متوسطة يعرفها متابعو الكرة المحلية.",
+    "tags": [
+      "كرة القدم الليبية",
+      "نادي الاتحاد",
+      "طرابلس",
+      "1944"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://ittihadclub.ly/",
+        "title": "الموقع الرسمي لنادي الاتحاد الليبي",
+        "publisher": "Al-Ittihad Club Tripoli",
+        "accessedAt": "2026-12-28",
+        "quote": "تأسس نادي الاتحاد في 29 يوليو 1944 في العاصمة طرابلس ليكون أحد أعرق الأندية الليبية."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Tripoli)",
+        "title": "Al-Ittihad Club (Tripoli)",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Ittihad Sport, Cultural & Social Club was founded on 29 July 1944 in Tripoli, Libya."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0009",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أي دولة استضافت النسخة الأولى من بطولة كأس الأمم الإفريقية عام 1957؟"
+    },
+    "answer": {
+      "text": "السودان",
+      "acceptable": [
+        "جمهورية السودان",
+        "الخرطوم"
+      ],
+      "explanation": "استضاف السودان أول نسخة من كأس الأمم الإفريقية في فبراير 1957 بالخرطوم وتُوجت مصر باللقب."
+    },
+    "language": "msa",
+    "difficultyRationale": "الدولة المضيفة لأول كأس أمم إفريقية معلومة متوسطة يعرفها المهتمون بالكرة الإفريقية.",
+    "tags": [
+      "كأس الأمم الإفريقية",
+      "1957",
+      "السودان",
+      "تاريخ الكرة الإفريقية"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/sports/Africa-Cup-of-Nations",
+        "title": "Africa Cup of Nations",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "The first Africa Cup of Nations tournament was held in Khartoum, Sudan, in February 1957."
+      },
+      {
+        "url": "https://www.rsssf.org/tables/57a.html",
+        "title": "African Nations Cup 1957",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-28",
+        "quote": "The inaugural African Nations Cup took place in Sudan in February 1957 with Egypt winning the title."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0010",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أي منتخب أصبح أول منتخب إفريقي وعربي يبلغ نصف نهائي كأس العالم عام 2022؟"
+    },
+    "answer": {
+      "text": "المغرب",
+      "acceptable": [
+        "منتخب المغرب",
+        "أسود الأطلس"
+      ],
+      "explanation": "تأهل منتخب المغرب إلى نصف نهائي مونديال قطر 2022 بعد فوزه على البرتغال 1–0، واختتم البطولة في المركز الرابع."
+    },
+    "language": "msa",
+    "difficultyRationale": "إنجاز المغرب التاريخي في مونديال 2022 معروف للمتابعين، ويتطلب تحديد أول دولة إفريقية وعربية بلغت المربع الذهبي.",
+    "tags": [
+      "كأس العالم",
+      "2022",
+      "المغرب",
+      "كرة القدم الإفريقية"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.aljazeera.com/sports/2022/12/10/morocco-beat-portugal-world-cup-quarterfinal",
+        "title": "Morocco beat Portugal to make World Cup history",
+        "publisher": "Al Jazeera",
+        "accessedAt": "2026-12-28",
+        "quote": "Morocco became the first African and Arab nation to reach the semi-finals of a FIFA World Cup."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Morocco_at_the_2022_FIFA_World_Cup",
+        "title": "Morocco at the 2022 FIFA World Cup",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Morocco made history by becoming the first African and Arab team to reach the World Cup semi-finals."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0011",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "أي نادٍ إنجليزي تُوِّج بدوري أبطال أوروبا 1999 بهدفين في الوقت بدل الضائع ضد بايرن ميونخ؟"
+    },
+    "answer": {
+      "text": "مانشستر يونايتد",
+      "acceptable": [
+        "نادي مانشستر يونايتد",
+        "اليونايتد"
+      ],
+      "explanation": "قلب مانشستر يونايتد تأخره بهدف إلى فوز 2–1 في نهائي برشلونة 1999 بهدفَي تيدي شيرينغهام وأولي غونار سولشار."
+    },
+    "language": "msa",
+    "difficultyRationale": "ريمونتادا نهائي دوري أبطال أوروبا 1999 من أشهر المباريات التاريخية التي يعرفها عشاق الكرة الأوروبية.",
+    "tags": [
+      "دوري أبطال أوروبا",
+      "1999",
+      "مانشستر يونايتد",
+      "بايرن ميونخ"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+        "title": "1999 UEFA Champions League final",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Manchester United scored twice in stoppage time through Sheringham and Solskjær to defeat Bayern Munich 2–1."
+      },
+      {
+        "url": "https://www.theguardian.com/football/1999/may/27/championsleague.sport",
+        "title": "1999 UEFA Champions League final report",
+        "publisher": "The Guardian",
+        "accessedAt": "2026-12-28",
+        "quote": "Two stoppage-time goals earned Manchester United a dramatic 2–1 victory over Bayern Munich and a historic treble."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0012",
+    "categoryId": "football",
+    "tier": 400,
+    "type": "open",
+    "prompt": {
+      "text": "من اللاعب الذي سجّل هدف الفوز الوحيد لإسبانيا في نهائي كأس العالم 2010؟"
+    },
+    "answer": {
+      "text": "أندريس إنييستا",
+      "acceptable": [
+        "إنييستا",
+        "انييستا",
+        "اندريس انييستا"
+      ],
+      "explanation": "سجّل أندريس إنييستا هدف الفوز لإسبانيا في الدقيقة 116 من الشوط الإضافي الثاني أمام هولندا في جوهانسبرغ."
+    },
+    "language": "msa",
+    "difficultyRationale": "اسم مسجّل هدف نهائي مونديال 2010 معلومة متوسطة يتذكرها معظم متابعي كرة القدم.",
+    "tags": [
+      "كأس العالم",
+      "2010",
+      "إسبانيا",
+      "إنييستا"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/event/2010-FIFA-World-Cup",
+        "title": "2010 FIFA World Cup",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Spain defeated the Netherlands 1–0 in extra time on a late winning goal by Andrés Iniesta to claim their first World Cup."
+      },
+      {
+        "url": "https://www.theguardian.com/football/2010/jul/11/world-cup-final-holland-spain-report",
+        "title": "World Cup final: Netherlands 0–1 Spain",
+        "publisher": "The Guardian",
+        "accessedAt": "2026-12-28",
+        "quote": "Andrés Iniesta scored in the 116th minute of extra time to give Spain a 1–0 victory over the Netherlands."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0013",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من اللاعب الذي سجّل هدف التعادل لليبيا في نهائي كأس الأمم الإفريقية 1982 ضد غانا؟"
+    },
+    "answer": {
+      "text": "علي البشاري",
+      "acceptable": [
+        "البشاري"
+      ],
+      "explanation": "أحرز علي البشاري هدف التعادل لليبيا في الدقيقة 70 من النهائي في طرابلس، كما سجّل ركلته في ركلات الترجيح."
+    },
+    "language": "msa",
+    "difficultyRationale": "تذكّر اسم مسجّل هدف ليبيا في نهائي 1982 يتطلب معرفة تخصصية بتاريخ الكرة الليبية.",
+    "tags": [
+      "كرة القدم الليبية",
+      "كأس الأمم الإفريقية",
+      "1982",
+      "علي البشاري"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/1982_African_Cup_of_Nations_final",
+        "title": "1982 African Cup of Nations final",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "George Alhassan scored for Ghana in the 35th minute before Ali Al-Beshari equalized for Libya in the 70th minute."
+      },
+      {
+        "url": "https://www.rsssf.org/tables/82a.html",
+        "title": "African Nations Cup 1982",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-28",
+        "quote": "Final: Ghana 1–1 Libya (Alhassan 35'; Al-Beshari 70'). Ghana won 7–6 on penalties."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0014",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "أي نادٍ ليبي تُوِّج بأول نسخة وطنية من الدوري الليبي الممتاز موسم 1963–1964؟"
+    },
+    "answer": {
+      "text": "الأهلي طرابلس",
+      "acceptable": [
+        "نادي الأهلي طرابلس",
+        "اهلي طرابلس",
+        "الأهلي بطرابلس"
+      ],
+      "explanation": "فاز الأهلي طرابلس على الأهلي بنغازي بمجموع المباراتين 2–0 في نهائي أول موسم وطني للدوري الليبي عام 1964."
+    },
+    "language": "msa",
+    "difficultyRationale": "كثيرون يخلطون بين بطل النسخة الأولى (الأهلي طرابلس) وبطل النسخة الثانية (الاتحاد)، ما يجعله سؤالاً صعباً وعادلاً.",
+    "tags": [
+      "كرة القدم الليبية",
+      "الدوري الليبي",
+      "الأهلي طرابلس",
+      "1963-1964"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.rsssf.org/tablesl/libchamp.html",
+        "title": "Libya - List of Champions",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-28",
+        "quote": "1963/64: Al-Ahly (Tripoli) won the inaugural national championship, defeating Al-Ahly (Benghazi) 2–0 on aggregate."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Libyan_Premier_League",
+        "title": "1963–64 Libyan Premier League",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "Al-Ahly Tripoli won the inaugural 1963–64 Libyan Premier League title by beating Al-Ahly Benghazi 1–0 in both legs."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0015",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو المدرب الإسباني الذي قاد منتخب ليبيا للتتويج ببطولة الشان 2014؟"
+    },
+    "answer": {
+      "text": "خافيير كليمنتي",
+      "acceptable": [
+        "كليمنتي",
+        "خافيير كليمنت"
+      ],
+      "explanation": "تولى المدرب الإسباني المخضرم خافيير كليمنتي تدريب المنتخب الليبي وقاده لإحراز أول لقب قاري في تاريخه عام 2014."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب تذكّر اسم المدير الفني الأجنبي لمنتخب ليبيا خلال إنجاز الشان 2014.",
+    "tags": [
+      "كرة القدم الليبية",
+      "الشان",
+      "2014",
+      "خافيير كليمنتي"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Javier_Clemente",
+        "title": "Javier Clemente",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-28",
+        "quote": "In 2014, Javier Clemente coached the Libya national football team to victory in the African Nations Championship."
+      },
+      {
+        "url": "https://allafrica.com/stories/201402020105.html",
+        "title": "Libya Win 2014 African Nations Championship",
+        "publisher": "allAfrica",
+        "accessedAt": "2026-12-28",
+        "quote": "Spanish coach Javier Clemente guided Libya to their first major international trophy at CHAN 2014 in South Africa."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0016",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو أول لاعب إفريقي يفوز بجائزة الكرة الذهبية (البالون دور) عام 1995؟"
+    },
+    "answer": {
+      "text": "جورج وياه",
+      "acceptable": [
+        "وياه",
+        "جورج ويا"
+      ],
+      "explanation": "فاز الليبيري جورج وياه بالكرة الذهبية عام 1995 بعد تعديل قواعد الجائزة لتشمل اللاعبين غير الأوروبيين، وجمعها بجائزة أفضل لاعب في العالم."
+    },
+    "language": "msa",
+    "difficultyRationale": "معلومة تاريخية دقيقة عن جائزة الكرة الذهبية وتاريخ كرة القدم الإفريقية.",
+    "tags": [
+      "الكرة الذهبية",
+      "1995",
+      "جورج وياه",
+      "كرة القدم الإفريقية"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/George-Weah",
+        "title": "George Weah",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "In 1995 George Weah became the first African player to win the Ballon d'Or and FIFA World Player of the Year."
+      },
+      {
+        "url": "https://ballondor.com/1995",
+        "title": "Ballon d'Or 1995",
+        "publisher": "Ballon d'Or",
+        "accessedAt": "2026-12-28",
+        "quote": "George Weah won the 1995 Ballon d'Or, becoming the first player from Africa to receive the award."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0017",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو حارس المرمى الوحيد في تاريخ كرة القدم الذي فاز بجائزة الكرة الذهبية عام 1963؟"
+    },
+    "answer": {
+      "text": "ليف ياشين",
+      "acceptable": [
+        "ياشين"
+      ],
+      "explanation": "فاز الحارس السوفيتي ليف ياشين الملقّب بـ«العنكبوت الأسود» بالكرة الذهبية عام 1963 ولم يحققها أي حارس آخر بعده."
+    },
+    "language": "msa",
+    "difficultyRationale": "معرفة الحارس التاريخي الفائز بالكرة الذهبية قبل أكثر من ستة عقود تناسب المستوى الصعب.",
+    "tags": [
+      "الكرة الذهبية",
+      "1963",
+      "ليف ياشين",
+      "حراس المرمى"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Lev-Yashin",
+        "title": "Lev Yashin",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Lev Yashin remains the only goalkeeper in football history to have won the Ballon d'Or, claiming the prize in 1963."
+      },
+      {
+        "url": "https://ballondor.com/1963",
+        "title": "Ballon d'Or 1963",
+        "publisher": "Ballon d'Or",
+        "accessedAt": "2026-12-28",
+        "quote": "Soviet goalkeeper Lev Yashin won the 1963 Ballon d'Or, earning the nickname the Black Spider."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  },
+  {
+    "id": "football-0018",
+    "categoryId": "football",
+    "tier": 600,
+    "type": "open",
+    "prompt": {
+      "text": "من هو أول لاعب يسجّل ثلاثية (هاتريك) في نهائي كأس العالم وذلك في نسخة 1966؟"
+    },
+    "answer": {
+      "text": "جيف هيرست",
+      "acceptable": [
+        "هيرست",
+        "السير جيف هيرست"
+      ],
+      "explanation": "سجّل الإنجليزي جيف هيرست ثلاثة أهداف في فوز إنجلترا 4–2 على ألمانيا الغربية بعد الوقت الإضافي في ملعب ويمبلي."
+    },
+    "language": "msa",
+    "difficultyRationale": "يتطلب معرفة دقيقة بتاريخ نهائيات كأس العالم القديمة وتحديد صاحب أول هاتريك فيها.",
+    "tags": [
+      "كأس العالم",
+      "1966",
+      "جيف هيرست",
+      "إنجلترا"
+    ],
+    "timeSensitive": false,
+    "sources": [
+      {
+        "url": "https://www.fifa.com/tournaments/mens/worldcup/1966england",
+        "title": "1966 FIFA World Cup England",
+        "publisher": "FIFA",
+        "accessedAt": "2026-12-28",
+        "quote": "Geoff Hurst scored the first hat-trick in a World Cup final as England defeated West Germany 4–2 after extra time."
+      },
+      {
+        "url": "https://www.britannica.com/biography/Geoff-Hurst",
+        "title": "Geoff Hurst",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-28",
+        "quote": "Geoff Hurst scored three goals in England's 4–2 victory over West Germany in the 1966 World Cup final at Wembley."
+      }
+    ],
+    "status": "pending_review",
+    "createdBy": "gemini-4-helium",
+    "createdAt": "2026-12-28T20:15:00Z"
+  }
+]

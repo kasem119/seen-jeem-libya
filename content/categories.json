@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lib-history",
+    "nameAr": "تاريخ ليبيا",
+    "descriptionAr": "من المدن الأثرية العريقة إلى الاستقلال وتاريخ ليبيا العريق",
+    "sortOrder": 1
+  },
+  {
+    "id": "lib-geography",
+    "nameAr": "جغرافيا ومدن ليبيا",
+    "descriptionAr": "المدن، الواحات، الجبال، الصحراء، والساحل الليبي",
+    "sortOrder": 2
+  },
+  {
+    "id": "football",
+    "nameAr": "الكورة الليبية والعالمية",
+    "descriptionAr": "الأندية الليبية، المنتخب، كأس العالم، ودوري الأبطال",
+    "sortOrder": 3
+  },
+  {
+    "id": "lib-proverbs",
+    "nameAr": "أمثال وكلمات ليبية",
+    "descriptionAr": "الأمثال الشعبية والمفردات التراثية من كل ربوع ليبيا",
+    "sortOrder": 4
+  },
+  {
+    "id": "lib-cuisine",
+    "nameAr": "أكلاتنا الليبية",
+    "descriptionAr": "البازين، العصيدة، العصبان، الشاهي، وتراث المطبخ الليبي",
+    "sortOrder": 5
+  },
+  {
+    "id": "art-nostalgia",
+    "nameAr": "فن ودراما وزمن الطيبين",
+    "descriptionAr": "الدراما الليبية والعربية، المسرح، وذكريات زمن الطيبين",
+    "sortOrder": 6
+  },
+  {
+    "id": "general",
+    "nameAr": "ثقافة عامة",
+    "descriptionAr": "معارف عالمية متنوعة في التاريخ، الأدب، والجغرافيا",
+    "sortOrder": 7
+  },
+  {
+    "id": "islamic",
+    "nameAr": "دين وإسلاميات",
+    "descriptionAr": "القرآن الكريم، السيرة النبوية، وتاريخ الحضارة الإسلامية",
+    "sortOrder": 8
+  },
+  {
+    "id": "science-tech",
+    "nameAr": "علوم وتقنية",
+    "descriptionAr": "الفيزياء، الفضاء، الطب، وتاريخ الحوسبة والتقنية",
+    "sortOrder": 9
+  },
+  {
+    "id": "landmarks-pictures",
+    "nameAr": "معالم وصور",
+    "descriptionAr": "معالم ليبيا والعالم الأثرية والطبيعية في صور",
+    "sortOrder": 10
+  }
+]
