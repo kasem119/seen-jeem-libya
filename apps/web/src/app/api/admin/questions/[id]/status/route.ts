@@ -5,14 +5,20 @@ import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 const updateStatusSchema = z.object({
-  status: z.enum(["draft", "pending_review", "approved", "rejected", "retired"]),
+  status: z.enum([
+    "draft",
+    "pending_review",
+    "approved",
+    "rejected",
+    "retired",
+  ]),
 });
 
 export async function PATCH(
   request: Request,
   context: { params: Promise<{ id: string }> },
 ) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 

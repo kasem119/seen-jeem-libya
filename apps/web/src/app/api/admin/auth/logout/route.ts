@@ -6,9 +6,7 @@ export async function POST(request: Request) {
   if (!verifyCsrfOrigin(request)) {
     return jsonError("CSRF_FORBIDDEN", "Invalid request origin.", 403);
   }
-  return jsonOk(
-    { loggedOut: true },
-    200,
-    { "Set-Cookie": buildClearSessionCookieHeader(request.url) },
-  );
+  return jsonOk({ loggedOut: true }, 200, {
+    "Set-Cookie": buildClearSessionCookieHeader(request.url),
+  });
 }

@@ -4,8 +4,13 @@ import {
   normalizeDomain,
   questionSourceSchema,
 } from "@sjl/content-schema";
-import { appendAuditLog, updateAdminQuestion } from "@sjl/db";
-import type { PointTier } from "@sjl/shared";
+import {
+  appendAuditLog,
+  categoryExists,
+  findQuestionStatusById,
+  updateAdminQuestion,
+} from "@sjl/db";
+import type { PointTier, QuestionReviewStatus } from "@sjl/shared";
 import { requireAdmin } from "@/server/auth/guard";
 import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
@@ -41,7 +46,7 @@ export async function PATCH(
   request: Request,
   context: { params: Promise<{ id: string }> },
 ) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -54,13 +59,43 @@ export async function PATCH(
 
   const parsed = editQuestionSchema.safeParse(rawBody);
   if (!parsed.success) {
-    return jsonError("VALIDATION_ERROR", "Invalid question edit payload.", 400, {
-      issues: parsed.error.issues,
-    });
+    return jsonError(
+      "VALIDATION_ERROR",
+      "Invalid question edit payload.",
+      400,
+      {
+        issues: parsed.error.issues,
+      },
+    );
   }
 
   const { id } = await context.params;
   const data = parsed.data;
+
+  if (data.categoryId !== undefined) {
+    const hasCategory = await categoryExists(db, data.categoryId);
+    if (!hasCategory) {
+      return jsonError(
+        "UNKNOWN_CATEGORY",
+        `Category ${data.categoryId} does not exist.`,
+        400,
+      );
+    }
+  }
+
+  const existing = await findQuestionStatusById(db, id);
+  if (!existing) {
+    return jsonError("NOT_FOUND", `Question ${id} not found.`, 404);
+  }
+
+  // Human publishing gate (H-02): if an editor modifies an already approved question,
+  // automatically transition its status back to pending_review so an owner must re-approve.
+  const autoDemoted =
+    guard.session.role !== "owner" && existing.status === "approved";
+  const nextStatus: QuestionReviewStatus = autoDemoted
+    ? "pending_review"
+    : existing.status;
+
   const acceptableAnswers = data.acceptableAnswers ?? data.altAnswers;
 
   const patch: Parameters<typeof updateAdminQuestion>[2] = {
@@ -74,6 +109,7 @@ export async function PATCH(
       : {}),
     ...(data.tags !== undefined ? { tags: data.tags } : {}),
     ...(data.mediaId !== undefined ? { mediaId: data.mediaId } : {}),
+    ...(autoDemoted ? { status: "pending_review", reviewedBy: null } : {}),
     ...(data.sources !== undefined
       ? {
           sources: data.sources.map((s, idx) => ({
@@ -94,14 +130,19 @@ export async function PATCH(
     return jsonError("NOT_FOUND", `Question ${id} not found.`, 404);
   }
 
+  const updatedFields = Object.keys(patch);
+  const demotionNote = autoDemoted
+    ? "; auto-demoted status approved -> pending_review for editor edit"
+    : "";
+
   await appendAuditLog(db, {
     id: crypto.randomUUID(),
     adminUserId: guard.session.sub,
-    action: "edit_question",
+    action: autoDemoted ? "edit_question_demoted" : "edit_question",
     entityType: "question",
     entityId: id,
-    diffSummary: `Edited question ${id} (${Object.keys(patch).join(", ")})`,
+    diffSummary: `Edited question ${id} (${updatedFields.join(", ")})${demotionNote}`,
   });
 
-  return jsonOk({ id, updatedFields: Object.keys(patch) });
+  return jsonOk({ id, status: nextStatus, updatedFields });
 }

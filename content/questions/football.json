@@ -9,19 +9,12 @@
     },
     "answer": {
       "text": "فرسان المتوسط",
-      "acceptable": [
-        "الفرسان",
-        "فرسان المتوسط"
-      ],
+      "acceptable": ["الفرسان", "فرسان المتوسط"],
       "explanation": "يُعرف المنتخب الليبي لكرة القدم بلقب «فرسان المتوسط» نسبةً إلى موقعه على ساحل البحر الأبيض المتوسط."
     },
     "language": "msa",
     "difficultyRationale": "لقب المنتخب الوطني معلومة رياضية أساسية يعرفها معظم الليبيين مباشرة.",
-    "tags": [
-      "كرة القدم الليبية",
-      "المنتخب الليبي",
-      "ألقاب المنتخبات"
-    ],
+    "tags": ["كرة القدم الليبية", "المنتخب الليبي", "ألقاب المنتخبات"],
     "timeSensitive": false,
     "sources": [
       {
@@ -32,11 +25,11 @@
         "quote": "The Libya national football team represents Libya in men's international football and is nicknamed The Mediterranean Knights."
       },
       {
-        "url": "https://www.the-sports.org/football-soccer-libya-equ627.html",
-        "title": "Libya - Football",
-        "publisher": "The-Sports.org",
-        "accessedAt": "2026-12-28",
-        "quote": "Libya national football team, known internationally by the nickname The Mediterranean Knights (Fursan al-Mutawasit)."
+        "url": "https://www.youm7.com/story/2022/9/2/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D8%B3%D8%B1-%D8%AA%D8%B3%D9%85%D9%8A%D8%A9-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A8%D9%81%D8%B1%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7/5891698",
+        "title": "معلومة رياضية.. سر تسمية منتخب ليبيا بفرسان المتوسط",
+        "publisher": "اليوم السابع",
+        "accessedAt": "2026-12-29",
+        "quote": "يُلقّب منتخب ليبيا لكرة القدم بفرسان المتوسط نسبةً إلى موقعه على ساحل البحر الأبيض المتوسط."
       }
     ],
     "status": "pending_review",
@@ -53,21 +46,12 @@
     },
     "answer": {
       "text": "أوروغواي",
-      "acceptable": [
-        "الأوروغواي",
-        "منتخب أوروغواي",
-        "اوروغواي"
-      ],
+      "acceptable": ["الأوروغواي", "منتخب أوروغواي", "اوروغواي"],
       "explanation": "استضافت أوروغواي النسخة الأولى من كأس العالم عام 1930 وفازت باللقب بعد تغلبها على الأرجنتين 4–2 في النهائي."
     },
     "language": "msa",
     "difficultyRationale": "بطل أول كأس عالم معلومة تاريخية مشهورة جداً لدى جمهور كرة القدم.",
-    "tags": [
-      "كأس العالم",
-      "1930",
-      "أوروغواي",
-      "تاريخ كرة القدم"
-    ],
+    "tags": ["كأس العالم", "1930", "أوروغواي", "تاريخ كرة القدم"],
     "timeSensitive": false,
     "sources": [
       {
@@ -99,19 +83,12 @@
     },
     "answer": {
       "text": "قطر",
-      "acceptable": [
-        "دولة قطر"
-      ],
+      "acceptable": ["دولة قطر"],
       "explanation": "أصبحت قطر عام 2022 أول دولة في الشرق الأوسط والعالم العربي تستضيف بطولة كأس العالم لكرة القدم."
     },
     "language": "msa",
     "difficultyRationale": "استضافة قطر لمونديال 2022 حدث رياضي عالمي حديث ومعروف للجميع.",
-    "tags": [
-      "كأس العالم",
-      "2022",
-      "قطر",
-      "كرة القدم العربية"
-    ],
+    "tags": ["كأس العالم", "2022", "قطر", "كرة القدم العربية"],
     "timeSensitive": false,
     "sources": [
       {
@@ -143,21 +120,12 @@
     },
     "answer": {
       "text": "ليبيا",
-      "acceptable": [
-        "منتخب ليبيا",
-        "المنتخب الليبي",
-        "فرسان المتوسط"
-      ],
+      "acceptable": ["منتخب ليبيا", "المنتخب الليبي", "فرسان المتوسط"],
       "explanation": "فاز المنتخب الليبي بلقب الشان 2014 في جنوب إفريقيا بعد تغلبه على غانا بركلات الترجيح 4–3 إثر التعادل السلبي."
     },
     "language": "msa",
     "difficultyRationale": "التتويج ببطولة الشان 2014 هو أبرز إنجاز قاري للمنتخب الليبي ويعرفه معظم المشجعين.",
-    "tags": [
-      "كرة القدم الليبية",
-      "الشان",
-      "2014",
-      "كأس إفريقيا للمحليين"
-    ],
+    "tags": ["كرة القدم الليبية", "الشان", "2014", "كأس إفريقيا للمحليين"],
     "timeSensitive": false,
     "sources": [
       {
@@ -189,9 +157,7 @@
     },
     "answer": {
       "text": "ليبيا",
-      "acceptable": [
-        "دولة ليبيا"
-      ],
+      "acceptable": ["دولة ليبيا"],
       "explanation": "استضافت ليبيا النسخة الثالثة عشرة من كأس الأمم الإفريقية عام 1982 في مدينتي طرابلس وبنغازي، وحلّ منتخبها وصيفاً."
     },
     "language": "msa",
@@ -234,20 +200,12 @@
     },
     "answer": {
       "text": "فرنسا",
-      "acceptable": [
-        "منتخب فرنسا",
-        "الديوك"
-      ],
+      "acceptable": ["منتخب فرنسا", "الديوك"],
       "explanation": "فازت فرنسا بأول ألقابها في كأس العالم عام 1998 على أرضها في ملعب ستاد دو فرانس بفضل هدفي زيدان وهدف بيتي."
     },
     "language": "msa",
     "difficultyRationale": "فوز فرنسا بمونديال 1998 على البرازيل من أشهر النهائيات في تاريخ كرة القدم الحديثة.",
-    "tags": [
-      "كأس العالم",
-      "1998",
-      "فرنسا",
-      "زيدان"
-    ],
+    "tags": ["كأس العالم", "1998", "فرنسا", "زيدان"],
     "timeSensitive": false,
     "sources": [
       {
@@ -279,20 +237,12 @@
     },
     "answer": {
       "text": "غانا",
-      "acceptable": [
-        "منتخب غانا",
-        "النجوم السوداء"
-      ],
+      "acceptable": ["منتخب غانا", "النجوم السوداء"],
       "explanation": "بعد تعادل المنتخبين 1–1 في الوقتين الأصلي والإضافي بطرابلس، فازت غانا على ليبيا 7–6 بركلات الترجيح محققةً لقبها الرابع."
     },
     "language": "msa",
     "difficultyRationale": "يتطلب تذكّر تفاصيل نهائي 1982 وهوية المنتخب الذي حسم اللقب ضد ليبيا.",
-    "tags": [
-      "كرة القدم الليبية",
-      "كأس الأمم الإفريقية",
-      "1982",
-      "غانا"
-    ],
+    "tags": ["كرة القدم الليبية", "كأس الأمم الإفريقية", "1982", "غانا"],
     "timeSensitive": false,
     "sources": [
       {
@@ -324,29 +274,20 @@
     },
     "answer": {
       "text": "1944",
-      "acceptable": [
-        "عام 1944",
-        "سنة 1944",
-        "29 يوليو 1944"
-      ],
+      "acceptable": ["عام 1944", "سنة 1944", "29 يوليو 1944"],
       "explanation": "تأسس نادي الاتحاد الرياضي الثقافي الاجتماعي بطرابلس في 29 يوليو 1944 إثر اندماج ثلاثة أندية محلية."
     },
     "language": "msa",
     "difficultyRationale": "تاريخ تأسيس الأندية الليبية العريقة معلومة متوسطة يعرفها متابعو الكرة المحلية.",
-    "tags": [
-      "كرة القدم الليبية",
-      "نادي الاتحاد",
-      "طرابلس",
-      "1944"
-    ],
+    "tags": ["كرة القدم الليبية", "نادي الاتحاد", "طرابلس", "1944"],
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://ittihadclub.ly/",
-        "title": "الموقع الرسمي لنادي الاتحاد الليبي",
-        "publisher": "Al-Ittihad Club Tripoli",
-        "accessedAt": "2026-12-28",
-        "quote": "تأسس نادي الاتحاد في 29 يوليو 1944 في العاصمة طرابلس ليكون أحد أعرق الأندية الليبية."
+        "url": "https://www.rsssf.org/tablesl/libfound.html",
+        "title": "Libya - List of Foundation Dates",
+        "publisher": "RSSSF",
+        "accessedAt": "2026-12-29",
+        "quote": "Al-Ittihad (Tripoli) was founded on 29 July 1944 in Tripoli, Libya."
       },
       {
         "url": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Tripoli)",
@@ -370,20 +311,12 @@
     },
     "answer": {
       "text": "السودان",
-      "acceptable": [
-        "جمهورية السودان",
-        "الخرطوم"
-      ],
+      "acceptable": ["جمهورية السودان", "الخرطوم"],
       "explanation": "استضاف السودان أول نسخة من كأس الأمم الإفريقية في فبراير 1957 بالخرطوم وتُوجت مصر باللقب."
     },
     "language": "msa",
     "difficultyRationale": "الدولة المضيفة لأول كأس أمم إفريقية معلومة متوسطة يعرفها المهتمون بالكرة الإفريقية.",
-    "tags": [
-      "كأس الأمم الإفريقية",
-      "1957",
-      "السودان",
-      "تاريخ الكرة الإفريقية"
-    ],
+    "tags": ["كأس الأمم الإفريقية", "1957", "السودان", "تاريخ الكرة الإفريقية"],
     "timeSensitive": false,
     "sources": [
       {
@@ -415,35 +348,27 @@
     },
     "answer": {
       "text": "المغرب",
-      "acceptable": [
-        "منتخب المغرب",
-        "أسود الأطلس"
-      ],
+      "acceptable": ["منتخب المغرب", "أسود الأطلس"],
       "explanation": "تأهل منتخب المغرب إلى نصف نهائي مونديال قطر 2022 بعد فوزه على البرتغال 1–0، واختتم البطولة في المركز الرابع."
     },
     "language": "msa",
     "difficultyRationale": "إنجاز المغرب التاريخي في مونديال 2022 معروف للمتابعين، ويتطلب تحديد أول دولة إفريقية وعربية بلغت المربع الذهبي.",
-    "tags": [
-      "كأس العالم",
-      "2022",
-      "المغرب",
-      "كرة القدم الإفريقية"
-    ],
+    "tags": ["كأس العالم", "2022", "المغرب", "كرة القدم الإفريقية"],
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.aljazeera.com/sports/2022/12/10/morocco-beat-portugal-world-cup-quarterfinal",
-        "title": "Morocco beat Portugal to make World Cup history",
-        "publisher": "Al Jazeera",
-        "accessedAt": "2026-12-28",
+        "url": "https://edition.cnn.com/2022/12/10/football/morocco-portugal-quarterfinals-world-cup-2022-spt-intl",
+        "title": "Morocco becomes first ever African team to reach the World Cup semifinals",
+        "publisher": "CNN",
+        "accessedAt": "2026-12-29",
         "quote": "Morocco became the first African and Arab nation to reach the semi-finals of a FIFA World Cup."
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Morocco_at_the_2022_FIFA_World_Cup",
-        "title": "Morocco at the 2022 FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/Morocco_at_the_FIFA_World_Cup",
+        "title": "Morocco at the FIFA World Cup - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Morocco made history by becoming the first African and Arab team to reach the World Cup semi-finals."
+        "accessedAt": "2026-12-29",
+        "quote": "At the 2022 FIFA World Cup in Qatar, Morocco became the first African and Arab team to reach the World Cup semi-finals."
       }
     ],
     "status": "pending_review",
@@ -460,20 +385,12 @@
     },
     "answer": {
       "text": "مانشستر يونايتد",
-      "acceptable": [
-        "نادي مانشستر يونايتد",
-        "اليونايتد"
-      ],
+      "acceptable": ["نادي مانشستر يونايتد", "اليونايتد"],
       "explanation": "قلب مانشستر يونايتد تأخره بهدف إلى فوز 2–1 في نهائي برشلونة 1999 بهدفَي تيدي شيرينغهام وأولي غونار سولشار."
     },
     "language": "msa",
     "difficultyRationale": "ريمونتادا نهائي دوري أبطال أوروبا 1999 من أشهر المباريات التاريخية التي يعرفها عشاق الكرة الأوروبية.",
-    "tags": [
-      "دوري أبطال أوروبا",
-      "1999",
-      "مانشستر يونايتد",
-      "بايرن ميونخ"
-    ],
+    "tags": ["دوري أبطال أوروبا", "1999", "مانشستر يونايتد", "بايرن ميونخ"],
     "timeSensitive": false,
     "sources": [
       {
@@ -505,21 +422,12 @@
     },
     "answer": {
       "text": "أندريس إنييستا",
-      "acceptable": [
-        "إنييستا",
-        "انييستا",
-        "اندريس انييستا"
-      ],
+      "acceptable": ["إنييستا", "انييستا", "اندريس انييستا"],
       "explanation": "سجّل أندريس إنييستا هدف الفوز لإسبانيا في الدقيقة 116 من الشوط الإضافي الثاني أمام هولندا في جوهانسبرغ."
     },
     "language": "msa",
     "difficultyRationale": "اسم مسجّل هدف نهائي مونديال 2010 معلومة متوسطة يتذكرها معظم متابعي كرة القدم.",
-    "tags": [
-      "كأس العالم",
-      "2010",
-      "إسبانيا",
-      "إنييستا"
-    ],
+    "tags": ["كأس العالم", "2010", "إسبانيا", "إنييستا"],
     "timeSensitive": false,
     "sources": [
       {
@@ -551,19 +459,12 @@
     },
     "answer": {
       "text": "علي البشاري",
-      "acceptable": [
-        "البشاري"
-      ],
+      "acceptable": ["البشاري"],
       "explanation": "أحرز علي البشاري هدف التعادل لليبيا في الدقيقة 70 من النهائي في طرابلس، كما سجّل ركلته في ركلات الترجيح."
     },
     "language": "msa",
     "difficultyRationale": "تذكّر اسم مسجّل هدف ليبيا في نهائي 1982 يتطلب معرفة تخصصية بتاريخ الكرة الليبية.",
-    "tags": [
-      "كرة القدم الليبية",
-      "كأس الأمم الإفريقية",
-      "1982",
-      "علي البشاري"
-    ],
+    "tags": ["كرة القدم الليبية", "كأس الأمم الإفريقية", "1982", "علي البشاري"],
     "timeSensitive": false,
     "sources": [
       {
@@ -595,11 +496,7 @@
     },
     "answer": {
       "text": "الأهلي طرابلس",
-      "acceptable": [
-        "نادي الأهلي طرابلس",
-        "اهلي طرابلس",
-        "الأهلي بطرابلس"
-      ],
+      "acceptable": ["نادي الأهلي طرابلس", "اهلي طرابلس", "الأهلي بطرابلس"],
       "explanation": "فاز الأهلي طرابلس على الأهلي بنغازي بمجموع المباراتين 2–0 في نهائي أول موسم وطني للدوري الليبي عام 1964."
     },
     "language": "msa",
@@ -641,20 +538,12 @@
     },
     "answer": {
       "text": "خافيير كليمنتي",
-      "acceptable": [
-        "كليمنتي",
-        "خافيير كليمنت"
-      ],
+      "acceptable": ["كليمنتي", "خافيير كليمنت"],
       "explanation": "تولى المدرب الإسباني المخضرم خافيير كليمنتي تدريب المنتخب الليبي وقاده لإحراز أول لقب قاري في تاريخه عام 2014."
     },
     "language": "msa",
     "difficultyRationale": "يتطلب تذكّر اسم المدير الفني الأجنبي لمنتخب ليبيا خلال إنجاز الشان 2014.",
-    "tags": [
-      "كرة القدم الليبية",
-      "الشان",
-      "2014",
-      "خافيير كليمنتي"
-    ],
+    "tags": ["كرة القدم الليبية", "الشان", "2014", "خافيير كليمنتي"],
     "timeSensitive": false,
     "sources": [
       {
@@ -665,11 +554,11 @@
         "quote": "In 2014, Javier Clemente coached the Libya national football team to victory in the African Nations Championship."
       },
       {
-        "url": "https://allafrica.com/stories/201402020105.html",
-        "title": "Libya Win 2014 African Nations Championship",
-        "publisher": "allAfrica",
-        "accessedAt": "2026-12-28",
-        "quote": "Spanish coach Javier Clemente guided Libya to their first major international trophy at CHAN 2014 in South Africa."
+        "url": "https://libyaherald.com/2014/02/the-man-behind-the-match-a-libya-herald-exclusive-with-football-coach-javier-clemente",
+        "title": "Javier Clemente Reflects on Libya's 2014 African Nations Championship Victory",
+        "publisher": "Libya Herald",
+        "accessedAt": "2026-12-29",
+        "quote": "Spanish coach Javier Clemente guided Libya to their first major international trophy at the 2014 African Nations Championship in South Africa."
       }
     ],
     "status": "pending_review",
@@ -686,20 +575,12 @@
     },
     "answer": {
       "text": "جورج وياه",
-      "acceptable": [
-        "وياه",
-        "جورج ويا"
-      ],
+      "acceptable": ["وياه", "جورج ويا"],
       "explanation": "فاز الليبيري جورج وياه بالكرة الذهبية عام 1995 بعد تعديل قواعد الجائزة لتشمل اللاعبين غير الأوروبيين، وجمعها بجائزة أفضل لاعب في العالم."
     },
     "language": "msa",
     "difficultyRationale": "معلومة تاريخية دقيقة عن جائزة الكرة الذهبية وتاريخ كرة القدم الإفريقية.",
-    "tags": [
-      "الكرة الذهبية",
-      "1995",
-      "جورج وياه",
-      "كرة القدم الإفريقية"
-    ],
+    "tags": ["الكرة الذهبية", "1995", "جورج وياه", "كرة القدم الإفريقية"],
     "timeSensitive": false,
     "sources": [
       {
@@ -710,10 +591,10 @@
         "quote": "In 1995 George Weah became the first African player to win the Ballon d'Or and FIFA World Player of the Year."
       },
       {
-        "url": "https://ballondor.com/1995",
-        "title": "Ballon d'Or 1995",
-        "publisher": "Ballon d'Or",
-        "accessedAt": "2026-12-28",
+        "url": "https://en.wikipedia.org/wiki/1995_Ballon_d%27Or",
+        "title": "1995 Ballon d'Or - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
         "quote": "George Weah won the 1995 Ballon d'Or, becoming the first player from Africa to receive the award."
       }
     ],
@@ -731,19 +612,12 @@
     },
     "answer": {
       "text": "ليف ياشين",
-      "acceptable": [
-        "ياشين"
-      ],
+      "acceptable": ["ياشين"],
       "explanation": "فاز الحارس السوفيتي ليف ياشين الملقّب بـ«العنكبوت الأسود» بالكرة الذهبية عام 1963 ولم يحققها أي حارس آخر بعده."
     },
     "language": "msa",
     "difficultyRationale": "معرفة الحارس التاريخي الفائز بالكرة الذهبية قبل أكثر من ستة عقود تناسب المستوى الصعب.",
-    "tags": [
-      "الكرة الذهبية",
-      "1963",
-      "ليف ياشين",
-      "حراس المرمى"
-    ],
+    "tags": ["الكرة الذهبية", "1963", "ليف ياشين", "حراس المرمى"],
     "timeSensitive": false,
     "sources": [
       {
@@ -754,11 +628,11 @@
         "quote": "Lev Yashin remains the only goalkeeper in football history to have won the Ballon d'Or, claiming the prize in 1963."
       },
       {
-        "url": "https://ballondor.com/1963",
-        "title": "Ballon d'Or 1963",
-        "publisher": "Ballon d'Or",
-        "accessedAt": "2026-12-28",
-        "quote": "Soviet goalkeeper Lev Yashin won the 1963 Ballon d'Or, earning the nickname the Black Spider."
+        "url": "https://en.wikipedia.org/wiki/1963_Ballon_d%27Or",
+        "title": "1963 Ballon d'Or - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Soviet goalkeeper Lev Yashin won the 1963 Ballon d'Or, remaining the only goalkeeper in history to win the award."
       }
     ],
     "status": "pending_review",
@@ -775,20 +649,12 @@
     },
     "answer": {
       "text": "جيف هيرست",
-      "acceptable": [
-        "هيرست",
-        "السير جيف هيرست"
-      ],
+      "acceptable": ["هيرست", "السير جيف هيرست"],
       "explanation": "سجّل الإنجليزي جيف هيرست ثلاثة أهداف في فوز إنجلترا 4–2 على ألمانيا الغربية بعد الوقت الإضافي في ملعب ويمبلي."
     },
     "language": "msa",
     "difficultyRationale": "يتطلب معرفة دقيقة بتاريخ نهائيات كأس العالم القديمة وتحديد صاحب أول هاتريك فيها.",
-    "tags": [
-      "كأس العالم",
-      "1966",
-      "جيف هيرست",
-      "إنجلترا"
-    ],
+    "tags": ["كأس العالم", "1966", "جيف هيرست", "إنجلترا"],
     "timeSensitive": false,
     "sources": [
       {

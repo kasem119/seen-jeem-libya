@@ -3,13 +3,17 @@ import {
   questionBatchSchema,
   validateQuestionBatch,
 } from "@sjl/content-schema";
-import { appendAuditLog, insertQuestionWithSources } from "@sjl/db";
+import {
+  appendAuditLog,
+  categoryExists,
+  insertQuestionWithSources,
+} from "@sjl/db";
 import { requireAdmin } from "@/server/auth/guard";
 import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 export async function POST(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -43,6 +47,18 @@ export async function POST(request: Request) {
     return jsonError("EMPTY_BATCH", "Import batch cannot be empty.", 400);
   }
 
+  const distinctCategoryIds = new Set(parsed.map((q) => q.categoryId));
+  for (const catId of distinctCategoryIds) {
+    const exists = await categoryExists(db, catId);
+    if (!exists) {
+      return jsonError(
+        "UNKNOWN_CATEGORY",
+        `Category ${catId} does not exist.`,
+        400,
+      );
+    }
+  }
+
   // Human publishing gate: all bulk-imported questions ALWAYS land in pending_review.
   let importedCount = 0;
   for (const q of parsed) {
@@ -54,7 +70,7 @@ export async function POST(request: Request) {
       promptText: q.prompt.text,
       answerText: q.answer.text,
       acceptableAnswers: q.answer.acceptable ?? [],
-      explanation: q.answer.explanation ?? null,
+      explanation: q.answer.explanation || null,
       language: q.language === "ly-dialect" ? "ar-LY" : "ar-MSA",
       difficultyRationale: q.difficultyRationale,
       tags: q.tags ?? [],

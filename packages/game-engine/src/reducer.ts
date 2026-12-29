@@ -411,6 +411,17 @@ export function reduceMatchState(
         });
       }
 
+      if (
+        !state.settings.stealEnabled &&
+        action.to !== "none" &&
+        action.to !== state.activeTeam
+      ) {
+        return err({
+          code: "STEAL_DISABLED",
+          message: "Steal award is disabled in match settings.",
+        });
+      }
+
       const activeCell = state.activeCell;
       const snapshot: MatchHistorySnapshot = {
         teams: restoreLifelineForSnapshot(

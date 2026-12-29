@@ -120,7 +120,12 @@
     },
     "answer": {
       "text": "نيل أرمسترونغ",
-      "acceptable": ["أرمسترونغ", "ارمسترونغ", "نيل ارمسترونج", "نيل أرمسترونج"],
+      "acceptable": [
+        "أرمسترونغ",
+        "ارمسترونغ",
+        "نيل ارمسترونج",
+        "نيل أرمسترونج"
+      ],
       "explanation": "سار رائد الفضاء الأمريكي نيل أرمسترونغ على سطح القمر في 20 يوليو 1969 خلال مهمة أبولو 11."
     },
     "language": "msa",
@@ -268,7 +273,13 @@
     },
     "answer": {
       "text": "يوهانس غوتنبرغ",
-      "acceptable": ["غوتنبرغ", "غوتنبرج", "جوتنبرج", "جوتنبرغ", "يوهانس جوتنبرج"],
+      "acceptable": [
+        "غوتنبرغ",
+        "غوتنبرج",
+        "جوتنبرج",
+        "جوتنبرغ",
+        "يوهانس جوتنبرج"
+      ],
       "explanation": "أحدثت مطبعة غوتنبرغ في منتصف القرن الخامس عشر ثورة في نشر الكتب والمعرفة في أوروبا، وكان الكتاب المقدس عام 1455 أبرز مطبوعاتها."
     },
     "language": "msa",
@@ -358,11 +369,11 @@
         "quote": "Soviet cosmonaut Valentina Tereshkova became the first woman to travel into space on June 16, 1963, aboard Vostok 6."
       },
       {
-        "url": "https://www.nasa.gov/image-article/valentina-tereshkova-first-woman-in-space/",
-        "title": "Valentina Tereshkova: First Woman in Space",
-        "publisher": "NASA",
-        "accessedAt": "2026-12-28",
-        "quote": "On June 16, 1963, Valentina Tereshkova launched aboard the Vostok 6 spacecraft and orbited Earth 48 times over nearly three days."
+        "url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+        "title": "Valentina Tereshkova - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Valentina Vladimirovna Tereshkova is a Russian engineer and former Soviet cosmonaut who became the first woman in space on 16 June 1963 aboard Vostok 6."
       }
     ],
     "status": "pending_review",
@@ -432,11 +443,11 @@
         "quote": "Louis Braille was a French educator and inventor who developed the six-dot tactile system of reading and writing for the blind in 1824."
       },
       {
-        "url": "https://www.wipo.int/ip-outreach/en/ipday/archive/ipday_2005_braille.html",
-        "title": "Louis Braille",
-        "publisher": "World Intellectual Property Organization (WIPO)",
-        "accessedAt": "2026-12-28",
-        "quote": "Frenchman Louis Braille created a compact six-dot raised tactile writing system inspired by military night writing."
+        "url": "https://en.wikipedia.org/wiki/Louis_Braille",
+        "title": "Louis Braille - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Louis Braille was a French educator and inventor of a tactile reading and writing system using six raised dots for visually impaired people."
       }
     ],
     "status": "pending_review",
@@ -654,11 +665,11 @@
         "quote": "The Volga River is the longest river in Europe, spanning approximately 2,193 miles (3,530 kilometers) and emptying into the Caspian Sea."
       },
       {
-        "url": "https://education.nationalgeographic.org/resource/volga-river/",
-        "title": "Volga River",
-        "publisher": "National Geographic",
-        "accessedAt": "2026-12-28",
-        "quote": "The Volga River is recognized as the longest river in Europe, flowing through western Russia into the Caspian Sea."
+        "url": "https://en.wikipedia.org/wiki/Volga",
+        "title": "Volga - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "The Volga is the longest river in Europe, flowing through Central Russia to Southern Russia and into the Caspian Sea with a length of 3,531 km."
       }
     ],
     "status": "pending_review",

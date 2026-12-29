@@ -375,15 +375,20 @@
     "tier": 400,
     "type": "open",
     "prompt": {
-      "text": "ما اسم الفوهة البركانية الخامدة في صحراء فزان الليبية المحاطة برماد أسود وثلاث بحيرات ملونة؟"
+      "text": "ما اسم الفوهة البركانية الخامدة في صحراء فزان الليبية التي تضم ثلاث بحيرات ويحيط بها رماد أسود؟"
     },
     "answer": {
       "text": "واو الناموس",
-      "acceptable": ["فوهة واو الناموس", "بركان واو الناموس", "واحة واو الناموس", "Waw an Namus"],
-      "explanation": "تقع فوهة واو الناموس في صحراء فزان بجنوب ليبيا، وتتميز بهالة واسعة من الرماد البازلتي الأسود وثلاث بحيرات صغيرة وسط الكالديرا."
+      "acceptable": [
+        "فوهة واو الناموس",
+        "بركان واو الناموس",
+        "واحة واو الناموس",
+        "Waw an Namus"
+      ],
+      "explanation": "تقع فوهة واو الناموس في صحراء فزان بجنوب ليبيا، وتضم ثلاث بحيرات صغيرة داخل الكالديرا ويحيط بها وشاح واسع من الرماد البازلتي الأسود."
     },
     "language": "msa",
-    "difficultyRationale": "معلم طبيعي وجيولوجي ليبي شهير في فزان يسهل تمييزه من وصف فوهته السوداء وبحيراته الملونة لمستوى 400 نقطة.",
+    "difficultyRationale": "معلم طبيعي وجيولوجي ليبي شهير في فزان يسهل تمييزه من وصف فوهته السوداء وبحيراته الثلاث لمستوى 400 نقطة.",
     "tags": ["معالم ليبيا", "واو الناموس", "فزان", "براكين", "معالم طبيعية"],
     "timeSensitive": false,
     "sources": [
@@ -391,15 +396,15 @@
         "url": "https://earthobservatory.nasa.gov/images/86054/desert-contrast",
         "title": "Desert Contrast (Waw an Namus)",
         "publisher": "NASA Earth Observatory",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "Waw an Namus in the Fezzan region of Libya features a caldera surrounded by a dark apron of black basaltic ash and small lakes."
       },
       {
-        "url": "https://www.atlasobscura.com/places/waw-an-namus",
-        "title": "Waw an Namus",
-        "publisher": "Atlas Obscura",
-        "accessedAt": "2026-12-28",
-        "quote": "Deep in the Sahara of south-central Libya, Waw an Namus is a volcanic caldera ringed by dark basaltic tephra and three small colored lakes."
+        "url": "https://volcano.si.edu/gallery/ShowImage.cfm?photo=GVP-11684",
+        "title": "Waw an Namus Caldera and Lakes",
+        "publisher": "Smithsonian Institution Global Volcanism Program",
+        "accessedAt": "2026-12-29",
+        "quote": "Waw an Namus caldera in south-central Libya contains three small lakes on the caldera floor surrounded by dark basaltic tephra."
       }
     ],
     "status": "pending_review",
@@ -536,18 +541,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Qasr_al-Hajj",
-        "title": "Qasr al-Hajj",
-        "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Qasr al-Hajj is a large circular fortified granary in the Nafusa Mountains of Libya, constructed in the 13th century with 114 storage rooms."
+        "url": "https://iwh.icesco.org/gasr-al-hajj/",
+        "title": "Gasr Al-Hajj – Islamic World Heritage Portal",
+        "publisher": "ICESCO",
+        "accessedAt": "2026-12-29",
+        "quote": "Gasr Al-Hajj is a historic circular fortified communal granary in northwestern Libya built in the 13th century with 114 storage chambers."
       },
       {
-        "url": "https://www.atlasobscura.com/places/qasr-al-hajj",
-        "title": "Qasr al-Hajj",
-        "publisher": "Atlas Obscura",
-        "accessedAt": "2026-12-28",
-        "quote": "Built as a circular communal granary, Qasr al-Hajj contains 114 cave-like chambers historically used to store grain and olive oil."
+        "url": "https://tidwa.com/destinations/gaser-alhaj/",
+        "title": "Gaser Alhaj – Historic Granary of Libya",
+        "publisher": "Tidwa",
+        "accessedAt": "2026-12-29",
+        "quote": "Built by Sheikh Abdallah Abu Jatla, Gasr Al-Hajj features 114 vaulted chambers used by local families to store grain and olive oil."
       }
     ],
     "status": "pending_review",
@@ -601,7 +606,12 @@
     },
     "answer": {
       "text": "جامع قرطبة الكبير",
-      "acceptable": ["مسجد قرطبة", "جامع قرطبة", "مسجد قرطبة الجامع", "مسجد-كاتدرائية قرطبة"],
+      "acceptable": [
+        "مسجد قرطبة",
+        "جامع قرطبة",
+        "مسجد قرطبة الجامع",
+        "مسجد-كاتدرائية قرطبة"
+      ],
       "explanation": "يشتهر جامع قرطبة الكبير بغابة الأعمدة والأقواس المزدوجة المخططة بالأحمر والأبيض، وأُدرج مركز قرطبة التاريخي باليونسكو عام 1984."
     },
     "language": "msa",

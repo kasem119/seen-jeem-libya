@@ -28,10 +28,24 @@ interface RateLimitBucket {
 const loginBuckets = new Map<string, RateLimitBucket>();
 const WINDOW_MS = 15 * 60 * 1000;
 const MAX_ATTEMPTS = 10;
+const MAX_TRACKED_KEYS = 5_000;
 
 export function checkLoginRateLimit(key: string, now = Date.now()): boolean {
   const existing = loginBuckets.get(key);
   if (!existing || now > existing.resetAt) {
+    if (loginBuckets.size >= MAX_TRACKED_KEYS) {
+      for (const [k, bucket] of loginBuckets) {
+        if (now > bucket.resetAt) {
+          loginBuckets.delete(k);
+        }
+      }
+      if (loginBuckets.size >= MAX_TRACKED_KEYS) {
+        const oldestKey = loginBuckets.keys().next().value;
+        if (oldestKey !== undefined) {
+          loginBuckets.delete(oldestKey);
+        }
+      }
+    }
     loginBuckets.set(key, { count: 1, resetAt: now + WINDOW_MS });
     return true;
   }

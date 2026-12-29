@@ -5,7 +5,7 @@ import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 export async function GET(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 

@@ -15,7 +15,16 @@ export const CATEGORY_IDS = [
 
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
-export const categoryIdSchema = z.enum(CATEGORY_IDS);
+export const launchCategoryIdSchema = z.enum(CATEGORY_IDS);
+
+export const categoryIdSchema = z
+  .string()
+  .min(2)
+  .max(48)
+  .regex(
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
+    "Category ID must be a lowercase kebab-case slug (2-48 characters).",
+  );
 
 export const questionMediaSchema = z
   .object({
@@ -81,10 +90,19 @@ export const questionSchema = z
     difficultyRationale: z.string().min(10).max(300),
     tags: z.array(z.string().min(1)).optional(),
     timeSensitive: z.boolean().default(false),
-    asOf: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    asOf: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .optional(),
     sources: z.array(questionSourceSchema).min(2),
     verification: questionVerificationSchema.optional(),
-    status: z.enum(["draft", "pending_review", "approved", "rejected", "retired"]),
+    status: z.enum([
+      "draft",
+      "pending_review",
+      "approved",
+      "rejected",
+      "retired",
+    ]),
     createdBy: z.string().min(2),
     reviewedBy: z.string().min(2).optional(),
     createdAt: z.string().datetime(),

@@ -99,11 +99,11 @@
         "quote": "During photosynthesis, plants absorb carbon dioxide from the air through stomata and convert it with water into glucose and oxygen."
       },
       {
-        "url": "https://www.nationalgeographic.com/environment/article/photosynthesis",
-        "title": "Photosynthesis",
-        "publisher": "National Geographic",
-        "accessedAt": "2026-12-28",
-        "quote": "Plants pull carbon dioxide out of the atmosphere during photosynthesis, acting as vital natural carbon sinks."
+        "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+        "title": "Photosynthesis - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Photosynthesis is a system of biological processes by which photosynthetic organisms convert light energy, carbon dioxide, and water into organic compounds and oxygen."
       }
     ],
     "status": "pending_review",
@@ -129,10 +129,10 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.bipm.org/en/measurement-units/si-derived-units",
-        "title": "SI derived units - BIPM",
-        "publisher": "International Bureau of Weights and Measures (BIPM)",
-        "accessedAt": "2026-12-28",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "title": "SI Units - NIST",
+        "publisher": "National Institute of Standards and Technology (NIST)",
+        "accessedAt": "2026-12-29",
         "quote": "The newton (symbol N) is the coherent derived unit of force in the International System of Units (SI)."
       },
       {
@@ -157,7 +157,12 @@
     },
     "answer": {
       "text": "ألكسندر فليمنغ",
-      "acceptable": ["ألكسندر فلمنج", "ألكساندر فليمنغ", "فليمنغ", "Alexander Fleming"],
+      "acceptable": [
+        "ألكسندر فلمنج",
+        "ألكساندر فليمنغ",
+        "فليمنغ",
+        "Alexander Fleming"
+      ],
       "explanation": "لاحظ فليمنغ بالمصادفة أن عفنًا أزرق مخضرًا منع نمو البكتيريا في طبق مختبره، مما قاد إلى أول مضاد حيوي فعال."
     },
     "language": "msa",
@@ -203,10 +208,10 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://home.cern/science/computing/birth-web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
         "title": "The birth of the Web - CERN",
         "publisher": "CERN",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "Tim Berners-Lee, a British scientist, invented the World Wide Web in 1989 while working at CERN."
       },
       {
@@ -305,7 +310,13 @@
     },
     "answer": {
       "text": "الميتوكوندريا",
-      "acceptable": ["ميتوكوندريا", "الميتوكندريا", "ميتوكندريا", "المتقدرات", "Mitochondria"],
+      "acceptable": [
+        "ميتوكوندريا",
+        "الميتوكندريا",
+        "ميتوكندريا",
+        "المتقدرات",
+        "Mitochondria"
+      ],
       "explanation": "تمتلك الميتوكوندريا غشاءً مزدوجًا وحمضًا نوويًا خاصًا بها، وتحوّل الغذاء إلى طاقة كيميائية قابلة للاستخدام."
     },
     "language": "msa",
@@ -490,7 +501,14 @@
     },
     "answer": {
       "text": "التنغستن",
-      "acceptable": ["التنجستن", "الوولفرام", "تنغستن", "تنجستن", "Tungsten", "W"],
+      "acceptable": [
+        "التنجستن",
+        "الوولفرام",
+        "تنغستن",
+        "تنجستن",
+        "Tungsten",
+        "W"
+      ],
       "explanation": "يبلغ عدد التنغستن الذري 74 ورمزه W، وتصل درجة انصهاره إلى نحو 3422 درجة مئوية."
     },
     "language": "msa",
@@ -617,11 +635,11 @@
         "quote": "On December 3, 1967, South African surgeon Christiaan Barnard performed the world's first successful human heart transplant."
       },
       {
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270981/",
-        "title": "The first human-to-human heart transplant",
-        "publisher": "National Institutes of Health (NIH)",
-        "accessedAt": "2026-12-28",
-        "quote": "Barnard's 1967 heart transplant at Groote Schuur Hospital in Cape Town marked a monumental leap forward in cardiac surgery."
+        "url": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+        "title": "Christiaan Barnard - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "On 3 December 1967, South African cardiac surgeon Christiaan Barnard performed the world's first successful human-to-human heart transplant at Groote Schuur Hospital in Cape Town."
       }
     ],
     "status": "pending_review",

@@ -38,19 +38,28 @@ describe("Admin Auth & RBAC", () => {
       role: "owner",
     });
 
-    expect(await verifyAdminSession(token, "wrong-secret-key-000000")).toBeNull();
+    expect(
+      await verifyAdminSession(token, "wrong-secret-key-000000"),
+    ).toBeNull();
 
-    const cookie = buildSessionCookieHeader(token, "https://seenjeem.ly/api/admin/auth/login");
+    const cookie = buildSessionCookieHeader(
+      token,
+      "https://seenjeem.ly/api/admin/auth/login",
+    );
     expect(cookie).toContain("HttpOnly");
     expect(cookie).toContain("SameSite=Strict");
     expect(cookie).toContain("Secure");
 
     const req = new Request("https://seenjeem.ly/api/admin/auth/me", {
-      headers: { cookie: `${ADMIN_SESSION_COOKIE}=${encodeURIComponent(token)}` },
+      headers: {
+        cookie: `${ADMIN_SESSION_COOKIE}=${encodeURIComponent(token)}`,
+      },
     });
     expect(extractSessionToken(req)).toBe(token);
 
-    const cleared = buildClearSessionCookieHeader("http://localhost:3000/api/admin/auth/logout");
+    const cleared = buildClearSessionCookieHeader(
+      "http://localhost:3000/api/admin/auth/logout",
+    );
     expect(cleared).toContain("Max-Age=0");
     expect(cleared).not.toContain("Secure");
   });
@@ -67,7 +76,10 @@ describe("Admin Auth & RBAC", () => {
       headers: { cookie: `${ADMIN_SESSION_COOKIE}=${editorToken}` },
     });
     expect(verifyCsrfOrigin(noOriginReq)).toBe(false);
-    const csrfGuard = await requireAdmin(noOriginReq, TEST_SECRET, ["owner", "editor"]);
+    const csrfGuard = await requireAdmin(noOriginReq, TEST_SECRET, [
+      "owner",
+      "editor",
+    ]);
     expect(csrfGuard.ok).toBe(false);
     if (!csrfGuard.ok) {
       expect(csrfGuard.response.status).toBe(403);
@@ -91,7 +103,10 @@ describe("Admin Auth & RBAC", () => {
     }
 
     // Valid Origin and allowed role -> ok
-    const allowedGuard = await requireAdmin(ownerOnlyReq, TEST_SECRET, ["owner", "editor"]);
+    const allowedGuard = await requireAdmin(ownerOnlyReq, TEST_SECRET, [
+      "owner",
+      "editor",
+    ]);
     expect(allowedGuard.ok).toBe(true);
   });
 

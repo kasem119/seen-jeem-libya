@@ -1,8 +1,4 @@
-import {
-  appendAuditLog,
-  insertMediaRecord,
-  listMediaRecords,
-} from "@sjl/db";
+import { appendAuditLog, insertMediaRecord, listMediaRecords } from "@sjl/db";
 import type { AdminMediaUploadData } from "@sjl/shared";
 import { requireAdmin } from "@/server/auth/guard";
 import { getServerRuntime } from "@/server/db";
@@ -14,7 +10,7 @@ import {
 } from "@/server/media";
 
 export async function GET(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -34,7 +30,7 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  const { db, mediaBucket, jwtSecret } = await getServerRuntime();
+  const { db, mediaBucket, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 

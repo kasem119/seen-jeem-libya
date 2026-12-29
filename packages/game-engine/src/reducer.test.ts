@@ -82,7 +82,9 @@ function unwrapErr<T>(result: Result<T, EngineError>): EngineError {
   return result.error;
 }
 
-function buildStandardBoard(seed: string | number = 42): readonly BoardColumn[] {
+function buildStandardBoard(
+  seed: string | number = 42,
+): readonly BoardColumn[] {
   return unwrapOk(
     buildBoardFromPool({
       categories: makePools(3),
@@ -555,9 +557,8 @@ describe("reduceMatchState — SHOW_QUESTION, TIMER_EXPIRED, START_STEAL, REVEAL
       activeCell: null,
     };
     expect(
-      unwrapErr(
-        reduceMatchState(brokenCellSelected, { type: "SHOW_QUESTION" }),
-      ).code,
+      unwrapErr(reduceMatchState(brokenCellSelected, { type: "SHOW_QUESTION" }))
+        .code,
     ).toBe("INVALID_PHASE");
   });
 
@@ -651,9 +652,8 @@ describe("reduceMatchState — SHOW_QUESTION, TIMER_EXPIRED, START_STEAL, REVEAL
     );
     expect(emptyTieBreaker.phase).toBe("tieBreaker");
     expect(
-      unwrapErr(
-        reduceMatchState(emptyTieBreaker, { type: "REVEAL_ANSWER" }),
-      ).code,
+      unwrapErr(reduceMatchState(emptyTieBreaker, { type: "REVEAL_ANSWER" }))
+        .code,
     ).toBe("INVALID_PHASE");
 
     // tieBreaker with loaded question marks isAnswerRevealed = true
@@ -712,6 +712,32 @@ describe("reduceMatchState — AWARD & UNDO edge cases", () => {
       unwrapErr(reduceMatchState(brokenReveal, { type: "AWARD", to: "A" }))
         .code,
     ).toBe("INVALID_PHASE");
+
+    // M-01: When stealEnabled is false, awarding points to the opposing team in reveal must be rejected with STEAL_DISABLED
+    const boardStealOff = setupBoardMatch({
+      settings: { stealEnabled: false },
+    });
+    let revealStealOff = unwrapOk(
+      reduceMatchState(boardStealOff, {
+        type: "SELECT_CELL",
+        cellId: "lib-history:200:0",
+      }),
+    );
+    revealStealOff = unwrapOk(
+      reduceMatchState(revealStealOff, { type: "SHOW_QUESTION" }),
+    );
+    revealStealOff = unwrapOk(
+      reduceMatchState(revealStealOff, { type: "REVEAL_ANSWER" }),
+    );
+    expect(
+      unwrapErr(reduceMatchState(revealStealOff, { type: "AWARD", to: "B" }))
+        .code,
+    ).toBe("STEAL_DISABLED");
+    // Awarding active team ('A') or 'none' remains valid when stealEnabled is false
+    expect(
+      unwrapOk(reduceMatchState(revealStealOff, { type: "AWARD", to: "A" }))
+        .teams.A.score,
+    ).toBe(200);
   });
 
   it("awards tier*2 to active team with double, ONLY base tier on opposing steal even when double is active, and 0 on none while always alternating turns", () => {
