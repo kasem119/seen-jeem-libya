@@ -1,85 +1,141 @@
-import { GAME_DEFAULTS } from "@sjl/game-engine";
+import Link from "next/link";
 import { BRAND } from "@/config/brand";
-import { getBindingsHealth } from "@/lib/cloudflare/health";
-import { ar } from "@/lib/i18n/ar";
-import { formatNumber } from "@/lib/i18n/format";
+import { LaunchArt } from "@/components/game/launch-art";
+import { Rules } from "@/components/game/rules";
+import { LaunchCover } from "@/components/game/launch-cover";
+import { ar } from "@/components/game/copy-ar";
+import "@/styles/launch.css";
 
-export const dynamic = "force-dynamic";
+export const metadata = {
+  description:
+    "تحدّى أصحابك في اللمة مع سين جيم ليبيا. فريقين و36 سؤال على شاشة وحدة، بدون تحميل.",
+  icons: {
+    icon:
+      "data:image/svg+xml," +
+      encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#ffcb60"/><path d="M16 20c0-5-6-4-6-9s12-6 12 0" stroke="#102340" stroke-width="4" fill="none"/><circle cx="16" cy="25" r="2.3" fill="#102340"/></svg>',
+      ),
+  },
+};
 
-export default async function HomePage() {
-  const health = await getBindingsHealth();
-
+const categories = [
+  ["lib-history.jpg", "تاريخ ليبيا"],
+  ["lib-geography.jpg", "جغرافيا ومدن ليبيا"],
+  ["football.jpg", "الكورة الليبية والعالمية"],
+  ["lib-proverbs.svg", "أمثال وكلمات ليبية"],
+  ["lib-cuisine.jpg", "أكلاتنا الليبية"],
+  ["art-nostalgia.jpg", "فن ودراما وزمن الطيبين"],
+  ["general.svg", "ثقافة عامة"],
+  ["islamic.jpg", "دين وإسلاميات"],
+  ["science-tech.jpg", "علوم وتقنية"],
+  ["landmarks-pictures.jpg", "معالم وصور"],
+] as const;
+const aids = [
+  ["×2", ar.double, "قبل ما يطلع السؤال، ضاعف نقاط فريقك لو جاوبت صح."],
+  ["☎", ar.callFriend, "رنّ على صاحبك وخذ 30 ثانية زيادة للتشاور."],
+  ["✓✓", ar.twoAnswers, "محتار بين إجابتين؟ جرّب الزوز في نفس الدور."],
+] as const;
+export default function HomePage() {
   return (
-    <main className="mx-auto flex min-h-screen max-w-3xl flex-col items-center justify-center px-6 py-12 text-center">
-      <div className="w-full rounded-card border border-gold/25 bg-surface p-8 shadow-2xl sm:p-12">
-        <p className="mb-4 text-base text-muted sm:text-lg">
-          {ar.home.statusBanner}
-        </p>
-
-        <h1 className="mb-3 font-display text-[clamp(2.25rem,5vw,4rem)] font-bold text-gold">
+    <main className="launch-home">
+      <nav aria-label="التنقل الرئيسي">
+        <strong>
+          <span aria-hidden="true">؟</span>
           {BRAND.nameAr}
-        </h1>
-
-        <p className="mb-8 text-[clamp(1.125rem,2vw,1.5rem)] text-sand">
-          {BRAND.taglineAr}
-        </p>
-
-        <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
-          <span className="text-sm text-muted">{ar.home.tiersLabel}:</span>
-          {GAME_DEFAULTS.tierPoints.map((points) => (
-            <span
-              key={points}
-              className="rounded-cell border border-sand/15 bg-surface-2 px-4 py-1.5 text-lg font-bold text-gold-soft tabular-nums"
-            >
-              <bdi dir="ltr">{formatNumber(points)}</bdi>
-            </span>
-          ))}
+        </strong>
+        <div>
+          <a href="#categories">الفئات</a>
+          <a href="#aids">وسائل المساعدة</a>
         </div>
-
-        <section
-          aria-labelledby="system-status-heading"
-          className="mx-auto max-w-md rounded-cell border border-sand/10 bg-bg/60 p-5 text-start"
-        >
-          <h2
-            id="system-status-heading"
-            className="mb-3 text-sm font-bold text-sand"
-          >
-            {ar.home.systemStatusHeading}
-          </h2>
-          <ul className="space-y-2 text-base">
-            <li
-              data-testid="d1-status"
-              data-status={health.d1}
-              className="flex items-center gap-3"
-            >
-              <span
+        <Link href="/setup">
+          العب الآن <span aria-hidden="true">←</span>
+        </Link>
+      </nav>
+      <section className="opening">
+        <div>
+          <p className="kicker">
+            فريقين <i /> 6 فئات <i /> 36 سؤال
+          </p>
+          <h1>
+            تحدّى أصحابك في اللمة..{" "}
+            <em>
+              من أكثر واحد
+              <br />
+              يفهم في ليبيا؟
+            </em>
+          </h1>
+          <div className="launch-actions">
+            <Link href="/setup">
+              <svg
+                width="22"
+                height="24"
+                viewBox="0 0 24 24"
                 aria-hidden="true"
-                className={
-                  health.d1 === "ok"
-                    ? "inline-block h-2.5 w-2.5 rounded-full bg-success"
-                    : "inline-block h-2.5 w-2.5 rounded-full bg-danger"
-                }
-              />
-              <span>{health.d1 === "ok" ? ar.home.dbOk : ar.home.dbError}</span>
-            </li>
-            <li
-              data-testid="r2-status"
-              data-status={health.r2}
-              className="flex items-center gap-3"
+              >
+                <path
+                  d="M20 10Q23 12 20 14L6 22Q3 23 3 20V4Q3 1 6 2Z"
+                  fill="currentColor"
+                />
+              </svg>
+              ابدأ اللعب مجاناً الآن
+            </Link>
+            <Rules />
+          </div>
+          <p className="devices">
+            <svg
+              viewBox="0 0 32 26"
+              width="29"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
             >
-              <span
-                aria-hidden="true"
-                className={
-                  health.r2 === "ok"
-                    ? "inline-block h-2.5 w-2.5 rounded-full bg-success"
-                    : "inline-block h-2.5 w-2.5 rounded-full bg-danger"
-                }
-              />
-              <span>{health.r2 === "ok" ? ar.home.r2Ok : ar.home.r2Error}</span>
+              <rect x="1" y="2" width="24" height="17" rx="3" />
+              <path d="M13 19v4m-7 0h13" />
+              <rect x="21" y="9" width="10" height="16" fill="#0a192e" rx="2" />
+            </svg>
+            تشتغل مباشرة على التلفزيون والآيباد والموبايل بدون تحميل
+          </p>
+        </div>
+        <LaunchArt />
+      </section>
+      <section id="categories">
+        <h2>
+          اختاروا من <b>10 فئات</b>
+        </h2>
+        <ul>
+          {categories.map(([file, title]) => (
+            <li key={file}>
+              <LaunchCover file={file} />
+              <h3>{title}</h3>
             </li>
-          </ul>
-        </section>
-      </div>
+          ))}
+        </ul>
+      </section>
+      <section id="aids">
+        <h2>
+          لكل فريق <b>3 وسائل مساعدة</b>
+        </h2>
+        <ul>
+          {aids.map(([icon, title, text]) => (
+            <li key={title}>
+              <span dir="ltr" aria-hidden="true">
+                {icon}
+              </span>
+              <div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <footer>
+        <strong>{BRAND.nameAr}</strong>
+        <Link href="/admin/login" prefetch={false}>
+          دخول الإدارة
+        </Link>
+      </footer>
     </main>
   );
 }

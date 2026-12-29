@@ -14,6 +14,11 @@ export const actions = {
   draft: "إرجاع لمسودة",
 };
 export const labels = {
+  reapproval:
+    "لو عدّلت السؤال المعتمد، بيرجع لانتظار المراجعة ويتوقف عرضه لين يعتمده المالك من جديد.",
+  chooseCategory: "اختار الفئة",
+  categoryError: "تعذّر تحميل الفئات. عاود المحاولة بتحديث الصفحة.",
+  currentCover: "الغلاف الحالي",
   saveChanges: "حفظ التعديلات",
   edit: "تعديل",
   bulk: "استيراد JSON",

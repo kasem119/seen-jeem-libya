@@ -86,7 +86,7 @@ export default function Media() {
         </label>
         <label>
           {l.category}
-          <select name="categoryId">
+          <select required name="categoryId" defaultValue="">
             <CategoryOptions />
           </select>
         </label>

@@ -29,21 +29,23 @@ export function AwardSheet({ s, send }: Controls) {
             )
           </span>
         </Button>
-        <Button
-          style={{
-            borderColor: colors[rival.color],
-            color: colors[rival.color],
-          }}
-          onClick={() => send({ type: "AWARD", to: opponent })}
-        >
-          <span>
-            {ar.stolen} — <bdi>{rival.name}</bdi> (
-            <bdi dir="ltr">
-              +<Num n={c.tier} />
-            </bdi>
-            ){doubled && <small className="block">{ar.base}</small>}
-          </span>
-        </Button>
+        {s.settings.stealEnabled && (
+          <Button
+            style={{
+              borderColor: colors[rival.color],
+              color: colors[rival.color],
+            }}
+            onClick={() => send({ type: "AWARD", to: opponent })}
+          >
+            <span>
+              {ar.stolen} — <bdi>{rival.name}</bdi> (
+              <bdi dir="ltr">
+                +<Num n={c.tier} />
+              </bdi>
+              ){doubled && <small className="block">{ar.base}</small>}
+            </span>
+          </Button>
+        )}
         <Button
           variant="ghost"
           onClick={() => send({ type: "AWARD", to: "none" })}
