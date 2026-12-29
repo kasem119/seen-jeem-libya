@@ -17,9 +17,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "seen-jeem-libya",
-      // Placeholder ID for local Miniflare dev; replace with the real D1 database ID in P7.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_name": "seen-jeem-libya-db",
+      "database_id": "d91e1cb6-7c28-4301-a014-0246b4976391",
       "migrations_dir": "../../packages/db/migrations",
     },
   ],

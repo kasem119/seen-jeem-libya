@@ -60,6 +60,9 @@ const adminHeaders = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  images: {
+    unoptimized: true,
+  },
   transpilePackages: [
     "@sjl/shared",
     "@sjl/game-engine",
