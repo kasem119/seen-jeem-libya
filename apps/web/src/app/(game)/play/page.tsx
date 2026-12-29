@@ -1,4 +1,5 @@
 "use client";
+import { Rules } from "@/components/game/rules";
 import { useState } from "react";
 import Link from "next/link";
 import { useMatch } from "@/hooks/use-match";
@@ -21,9 +22,12 @@ export default function Play() {
     [panel, open] = useState("");
   if (!s)
     return (
-      <Link href="/setup" className="btn primary">
-        {ar.start}
-      </Link>
+      <>
+        <Rules />
+        <Link href="/setup" className="btn primary">
+          {ar.start}
+        </Link>
+      </>
     );
   const close = () => open("");
   function send(a: GameAction) {
@@ -51,6 +55,7 @@ export default function Play() {
     done = s.phase === "finished";
   return (
     <>
+      {!s.activeCell && !s.tieBreaker && <Rules settings={s.settings} />}
       {error && <p role="alert">{error}</p>}
       {demo && <p>{ar.demo}</p>}
       {done ? (

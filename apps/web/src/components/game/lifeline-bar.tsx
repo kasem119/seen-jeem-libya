@@ -6,6 +6,27 @@ import { Badge, Num } from "../ui/badge";
 import { ar } from "./copy-ar";
 export function LifelineBar({ s, send }: Controls) {
   const l = s.activeCell?.activeLifeline;
+  if (s.phase === "cellSelected" && s.activeCell) {
+    const selected = l === "double",
+      available = canUseLifeline(s, "double"),
+      points = s.activeCell.tier;
+    return (
+      <div className="my-4">
+        <Button
+          className="boost"
+          aria-pressed={selected}
+          disabled={selected || !available}
+          onClick={() => send({ type: "USE_LIFELINE", lifeline: "double" })}
+        >
+          <span>
+            {ar.double} (<Num n={points} /> ← <Num n={points * 2} /> {ar.points}
+            ) {selected ? "✓ " + ar.activated : !available ? ar.spent : ""}
+          </span>
+        </Button>
+        <p className="mt-2">{ar.doubleHint}</p>
+      </div>
+    );
+  }
   return (
     <div className="row">
       {l ? (

@@ -1,13 +1,19 @@
 import { useEffect, useState, useRef } from "react";
-export function useCountdown(key: string, total: number, onExpire: () => void) {
+export function useCountdown(
+  key: string,
+  total: number,
+  onExpire: () => void,
+  suspended = false,
+) {
   const [remaining, setRemaining] = useState(total),
-    [paused, setPaused] = useState(() => {
+    [manual, setPaused] = useState(() => {
       const saved = JSON.parse(localStorage.getItem("sjl-clock") ?? "null") as {
         key: string;
         rest: number | null;
       } | null;
       return saved?.key === key && saved.rest !== null;
     });
+  const paused = manual || suspended;
   const callback = useRef(onExpire);
   useEffect(() => {
     callback.current = onExpire;

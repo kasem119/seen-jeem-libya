@@ -610,3 +610,60 @@
     display: none;
   }
 }
+
+.arena {
+  & .rules-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-block-end: 0.4em;
+  }
+  & .rules-bar .btn {
+    color: #f2d28b;
+    border-color: #d9a44199;
+    padding: 0.25em 0.8em;
+  }
+  & .rules-content h3 {
+    color: #f2d28b;
+    margin-block-start: 0.65em;
+  }
+  & .rules-content li {
+    margin-block-start: 0.35em;
+    border-inline-start: 3px solid #2ec4b6;
+    padding-inline-start: 0.7em;
+  }
+  & .ownership {
+    font-size: 1.35em;
+    margin-block-end: 0.35em;
+  }
+  & .ownership .pill {
+    white-space: normal;
+    max-width: 100%;
+  }
+  & h2.prompt {
+    font-family: var(--font-ibm-plex-arabic), sans-serif;
+    font-weight: 700;
+  }
+  & .boost[aria-pressed="true"] {
+    opacity: 1;
+    color: #0a1628;
+    background: #f2d28b;
+    box-shadow: 0 0 22px #d9a44177;
+  }
+  & .awards {
+    display: grid;
+    gap: 0.65em;
+    margin-block-start: 0.8em;
+  }
+  & .awards .ghost {
+    color: #d4deeb;
+  }
+  @media (min-width: 640px) {
+    & .awards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    & .awards .ghost {
+      grid-column: 1/-1;
+      justify-self: center;
+    }
+  }
+}

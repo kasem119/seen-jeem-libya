@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { Rules } from "./rules";
 import { getEffectiveQuestionSeconds } from "@sjl/game-engine";
 import { useMatch } from "@/hooks/use-match";
 import Image from "next/image";
@@ -16,6 +18,7 @@ export function QuestionModal({ s, send }: Controls) {
     q = t?.question ?? c?.question;
   const localTie = useMatch((state) => state.localTie);
   const error = useMatch((state) => state.error);
+  const [reading, setReading] = useState(false);
   if (!q) return null;
   const steal = p === "stealActive",
     team =
@@ -32,13 +35,21 @@ export function QuestionModal({ s, send }: Controls) {
       <TripoliArchFrame />
       {localTie && t && <p>{ar.localTie}</p>}
       {error && <p role="alert">{error}</p>}
-      <div className="row">
-        <Badge color={colors[team.color]}>{team.name}</Badge>
-        <h3>{title}</h3>
-        <Badge>
-          <Num n={q.tier} /> {ar.points}
+      <Rules settings={x} onChange={setReading} />
+      <div className="ownership" aria-live="polite">
+        <Badge color={colors[team.color]}>
+          {pre ? ar.role : steal ? ar.stealing : ar.owner}{" "}
+          <bdi>{team.name}</bdi>{" "}
+          {steal && (
+            <>
+              (<Num n={x.stealSeconds} /> {ar.seconds})
+            </>
+          )}
         </Badge>
       </div>
+      <h3>
+        {title} • <Num n={q.tier} /> {ar.points}
+      </h3>
       {!pre && (
         <>
           <h2 className="prompt">{q.promptText}</h2>
@@ -78,6 +89,7 @@ export function QuestionModal({ s, send }: Controls) {
         <>
           {!pre && (
             <TimerRing
+              suspended={reading}
               key={clock}
               clock={clock}
               total={
@@ -110,6 +122,7 @@ export function QuestionModal({ s, send }: Controls) {
           )}
         </>
       )}
+      {pre && <p>{ar.flow(x.answerSeconds, x.stealSeconds, x.stealEnabled)}</p>}
     </Modal>
   );
 }

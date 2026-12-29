@@ -1,4 +1,5 @@
 "use client";
+import { Rules } from "@/components/game/rules";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -46,6 +47,7 @@ export default function Setup() {
   return (
     <div className="setup" data-reduced-motion={settings.reducedMotion}>
       <header>
+        <Rules settings={settings} />
         <Crest />
         <h1>{BRAND.nameAr}</h1>
         <p>{BRAND.taglineAr}</p>

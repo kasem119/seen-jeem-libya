@@ -4,10 +4,12 @@ import { cue } from "@/hooks/use-sfx";
 import { Num } from "../ui/badge";
 import { ar } from "./copy-ar";
 export function TimerRing({
+  suspended = false,
   clock,
   total,
   expire,
 }: {
+  suspended?: boolean;
   clock: string;
   total: number;
   expire: () => void;
@@ -16,6 +18,7 @@ export function TimerRing({
     clock,
     total,
     expire,
+    suspended,
   );
   useEffect(() => {
     if (urgent && !paused && remaining) cue("tick");
