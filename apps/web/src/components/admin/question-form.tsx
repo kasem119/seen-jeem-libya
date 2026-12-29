@@ -2,21 +2,26 @@ import { useState, type FormEvent } from "react";
 import {
   POINT_TIERS,
   type AdminQuestionRecord,
-  type QuestionStatus,
+  type QuestionReviewStatus,
 } from "@sjl/shared";
 import { questionSchema } from "@sjl/content-schema";
 import { Modal } from "../ui/modal";
 import { adminRequest, useAdmin } from "./session";
 import { labels as l, statusLabels } from "./labels";
 import { CategoryOptions } from "./category-options";
+export type Row = Omit<AdminQuestionRecord, "status"> & {
+  status: QuestionReviewStatus;
+  altAnswers?: readonly string[];
+  mediaId?: string | null;
+};
 export function QuestionForm({
   original,
   close,
   saved,
 }: {
-  original: AdminQuestionRecord | null;
+  original: Row | null;
   close: () => void;
-  saved: (status: QuestionStatus) => void;
+  saved: (status: QuestionReviewStatus) => void;
 }) {
   const count = Math.max(2, original?.sources?.length ?? 0);
   const indices = Array.from({ length: count }, (_, i) => i + 1);
@@ -40,36 +45,57 @@ export function QuestionForm({
       quote: field("quote" + n),
     }));
     const parsed = questionSchema.safeParse({
-      id: field("id"),
+      id: original?.id ?? field("id"),
       categoryId: field("category"),
       tier: Number(field("tier")),
       type: "open",
-      language: field("language"),
+      language:
+        original?.language === "ar-LY"
+          ? "ly-dialect"
+          : original
+            ? "msa"
+            : field("language"),
       prompt: { text: field("prompt") },
       answer: {
         text: field("answer"),
         acceptable: split("acceptable"),
         explanation: field("explanation"),
       },
-      difficultyRationale: field("reason"),
+      difficultyRationale: original?.difficultyRationale ?? field("reason"),
       tags: split("tags"),
       sources,
-      status: field("status"),
+      status: original?.status ?? field("status"),
       createdBy: user.email,
       createdAt: new Date().toISOString(),
     });
-    if (
-      field("id") === original?.id ||
-      !parsed.success ||
-      sources.some((s) => !/^https?:\/\//i.test(s.url))
-    ) {
+    if (!parsed.success || sources.some((s) => !/^https?:\/\//i.test(s.url))) {
       fail(l.validation);
       return;
     }
     wait(true);
     fail("");
     try {
-      const result = await adminRequest<{ status: QuestionStatus }>(
+      if (original) {
+        const q = parsed.data;
+        await adminRequest(
+          "questions/" + encodeURIComponent(original.id),
+          "PATCH",
+          {
+            categoryId: q.categoryId,
+            tier: q.tier,
+            promptText: q.prompt.text,
+            answerText: q.answer.text,
+            altAnswers: q.answer.acceptable,
+            explanation: q.answer.explanation || null,
+            tags: q.tags,
+            mediaId: field("mediaId") || null,
+            sources: q.sources,
+          },
+        );
+        saved(original.status);
+        return;
+      }
+      const result = await adminRequest<{ status: QuestionReviewStatus }>(
         "questions",
         "POST",
         parsed.data,
@@ -91,7 +117,7 @@ export function QuestionForm({
         <h2>{original ? l.edit : l.new}</h2>
         {original && (
           <p>
-            {l.revision} <bdi dir="ltr">{original.id}</bdi>
+            {l.id} <bdi dir="ltr">{original.id}</bdi>
           </p>
         )}
         <div className="filters">
@@ -113,6 +139,7 @@ export function QuestionForm({
             {l.language}
             <select
               name="language"
+              disabled={!!original}
               defaultValue={
                 original?.language === "ar-LY" ? "ly-dialect" : "msa"
               }
@@ -122,16 +149,27 @@ export function QuestionForm({
             </select>
           </label>
         </div>
-        <label>
-          {l.id}
-          <input
-            required
-            dir="ltr"
-            name="id"
-            pattern={"[a-z0-9\\-]+-[0-9]{4}"}
-            placeholder="lib-history-0001"
-          />
-        </label>
+        {original ? (
+          <label>
+            {l.mediaId}
+            <input
+              name="mediaId"
+              dir="ltr"
+              defaultValue={original.mediaId ?? ""}
+            />
+          </label>
+        ) : (
+          <label>
+            {l.id}
+            <input
+              required
+              dir="ltr"
+              name="id"
+              pattern={"[a-z0-9\\-]+-[0-9]{4}"}
+              placeholder="lib-history-0001"
+            />
+          </label>
+        )}
         <label>
           {l.prompt}
           <textarea
@@ -155,7 +193,9 @@ export function QuestionForm({
           {l.acceptable}
           <input
             name="acceptable"
-            defaultValue={original?.acceptableAnswers?.join(", ")}
+            defaultValue={(
+              original?.altAnswers ?? original?.acceptableAnswers
+            )?.join(", ")}
             placeholder={l.split}
           />
         </label>
@@ -167,16 +207,18 @@ export function QuestionForm({
             maxLength={300}
           />
         </label>
-        <label>
-          {l.reason}
-          <textarea
-            required
-            name="reason"
-            defaultValue={original?.difficultyRationale ?? ""}
-            minLength={10}
-            maxLength={300}
-          />
-        </label>
+        {!original && (
+          <label>
+            {l.reason}
+            <textarea
+              required
+              name="reason"
+
+              minLength={10}
+              maxLength={300}
+            />
+          </label>
+        )}
         <label>
           {l.tags}
           <input
@@ -242,18 +284,20 @@ export function QuestionForm({
             </label>
           </fieldset>
         ))}
-        <label>
-          {l.status}
-          <select name="status" defaultValue="pending_review">
-            <option value="pending_review">
-              {statusLabels.pending_review}
-            </option>
-            <option value="draft">{statusLabels.draft}</option>
-            {!original && user.role === "owner" && (
-              <option value="approved">{statusLabels.approved}</option>
-            )}
-          </select>
-        </label>
+        {!original && (
+          <label>
+            {l.status}
+            <select name="status" defaultValue="pending_review">
+              <option value="pending_review">
+                {statusLabels.pending_review}
+              </option>
+              <option value="draft">{statusLabels.draft}</option>
+              {!original && user.role === "owner" && (
+                <option value="approved">{statusLabels.approved}</option>
+              )}
+            </select>
+          </label>
+        )}
         {error && <p role="alert">{error}</p>}
         <div className="tools">
           <button disabled={busy} className="gold">

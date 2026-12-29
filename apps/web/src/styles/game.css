@@ -494,3 +494,119 @@
 .arena .timer:focus-visible {
   border-radius: 50%;
 }
+.arena .art {
+  display: grid;
+  position: relative;
+  place-items: center;
+  overflow: hidden;
+  background: #102341;
+}
+.arena .art img {
+  object-fit: cover;
+}
+.arena .category {
+  padding: 0 0 0.55em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1em;
+}
+.arena .category .art {
+  width: 100%;
+  height: clamp(80px, 13vh, 180px);
+  margin-block-end: 0.25em;
+  border-block-end: 2px solid #d9a44199;
+}
+.arena .art .crest {
+  width: 80%;
+}
+.arena .category p {
+  font-size: 0.92em;
+  padding-inline: 0.65em;
+  margin-block-end: auto;
+  text-wrap: balance;
+}
+.arena .category h3 {
+  padding-inline: 0.3em;
+}
+.arena .category[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--color-gold);
+}
+.arena .board h3 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.6em 0.6em 0 0;
+  isolation: isolate;
+}
+.arena .board h3 .art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.arena .board h3 .art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#05122369, #061226eb);
+}
+.arena .board h3 span:last-child {
+  color: white;
+  text-shadow: 0 1px 4px #000;
+  line-height: 1.6;
+}
+@media (min-width: 961px) and (max-height: 850px) {
+  .arena .category .art {
+    height: 11vh;
+  }
+  .arena .draft {
+    margin-block: 0.45em;
+  }
+  .arena .category p {
+    font-size: 0.88em;
+  }
+}
+@media (max-width: 960px) {
+  .arena .board h3 {
+    font-size: 14px;
+  }
+  .arena .draft .category {
+    padding: 0 0 0.5em;
+  }
+}
+.arena .category .art {
+  background: radial-gradient(ellipse, #1b3656, #09192d);
+}
+.arena .category .art img {
+  object-fit: contain;
+}
+.arena .board h3 .art img {
+  object-fit: contain;
+  object-position: center;
+}
+.arena .board h3 .art::after {
+  background: linear-gradient(#05122350, #061226cc);
+}
+@media (min-width: 961px) and (max-height: 850px) {
+  .arena .category .art {
+    height: 13.5vh;
+  }
+}
+@media (min-width: 1080px) {
+  .arena .board h3 {
+    display: flex;
+    gap: 0.3em;
+    justify-content: center;
+    background: #102341;
+    font-size: clamp(16px, 1.25vw, 28px);
+  }
+  .arena .board h3 .art {
+    position: relative;
+    flex: 0 0 2.5em;
+    height: 2.5em;
+    z-index: 0;
+    border-radius: 0.4em;
+  }
+  .arena .board h3 .art::after {
+    display: none;
+  }
+}

@@ -19,10 +19,12 @@ export async function api<T>(
       : AbortSignal.timeout(15000),
     ...(body === undefined
       ? {}
-      : {
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(body),
-        }),
+      : body instanceof FormData
+        ? { body }
+        : {
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+          }),
   });
   if (!response.ok) throw new ApiError(response.status);
   const result = (await response.json()) as ApiResponse<T>;
