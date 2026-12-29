@@ -50,7 +50,7 @@ export function ReviewQueue() {
           {l.category}
           <select value={category} onChange={(e) => filter(e.target.value)}>
             <option value="">{l.all}</option>
-            <CategoryOptions />
+            <CategoryOptions selected={category} filter />
           </select>
         </label>
         <label>
@@ -223,6 +223,9 @@ function Rows({
                 )}
                 {role !== "owner" && <p>{l.only}</p>}
                 <div className="tools">
+                  {role === "editor" && q.status === "approved" && (
+                    <p>{l.reapproval}</p>
+                  )}
                   <button onClick={() => edit(q)}>{l.edit}</button>
                   {(Object.keys(actions) as QuestionReviewStatus[]).map(
                     (status) => {

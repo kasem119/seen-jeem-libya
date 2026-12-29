@@ -28,6 +28,7 @@ export function QuestionForm({
   const user = useAdmin(),
     [error, fail] = useState(""),
     [busy, wait] = useState(false);
+  const needsReview = user.role === "editor" && original?.status === "approved";
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
@@ -92,7 +93,7 @@ export function QuestionForm({
             sources: q.sources,
           },
         );
-        saved(original.status);
+        saved(needsReview ? "pending_review" : original.status);
         return;
       }
       const result = await adminRequest<{ status: QuestionReviewStatus }>(
@@ -115,6 +116,7 @@ export function QuestionForm({
     >
       <form onSubmit={submit}>
         <h2>{original ? l.edit : l.new}</h2>
+        {needsReview && <p role="note">{l.reapproval}</p>}
         {original && (
           <p>
             {l.id} <bdi dir="ltr">{original.id}</bdi>
@@ -123,8 +125,12 @@ export function QuestionForm({
         <div className="filters">
           <label>
             {l.category}
-            <select name="category" defaultValue={original?.categoryId}>
-              <CategoryOptions />
+            <select
+              required
+              name="category"
+              defaultValue={original?.categoryId ?? ""}
+            >
+              <CategoryOptions selected={original?.categoryId ?? ""} />
             </select>
           </label>
           <label>

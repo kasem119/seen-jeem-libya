@@ -1,9 +1,11 @@
+"use client";
 import { useState } from "react";
 import type { MatchState } from "@sjl/shared";
 import { Button } from "../ui/button";
 import { Modal } from "../ui/modal";
 import { ar } from "./copy-ar";
-import { defaults } from "@/hooks/use-match";
+import { createDefaultSettings } from "@sjl/game-engine";
+const defaults = createDefaultSettings();
 export function Rules({
   settings: x = defaults,
   onChange,

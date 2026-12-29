@@ -8,7 +8,7 @@ import { Cover } from "@/components/game/cover";
 type Category = Pick<
   CategorySummary,
   "id" | "nameAr" | "descriptionAr" | "sortOrder" | "isActive"
-> & { coverMediaId: string | null };
+> & { coverMediaId: string | null; coverMediaUrl?: string | null };
 export default function Categories() {
   const owner = useAdmin().role === "owner";
   const [rows, set] = useState<Category[] | null>(null),
@@ -79,7 +79,11 @@ export default function Categories() {
         {rows?.map((c) => (
           <article key={c.id}>
             <Cover
-              url={media.find((m) => m.id === c.coverMediaId)?.url ?? null}
+              url={
+                c.coverMediaUrl ??
+                media.find((m) => m.id === c.coverMediaId)?.url ??
+                null
+              }
               alt={c.nameAr}
             />
             <div>
@@ -172,6 +176,12 @@ export default function Categories() {
               {l.cover}
               <select name="cover" defaultValue={current?.coverMediaId ?? ""}>
                 <option value="">—</option>
+                {current?.coverMediaId &&
+                  !media.some((m) => m.id === current.coverMediaId) && (
+                    <option value={current.coverMediaId}>
+                      {l.currentCover} · {current.coverMediaId}
+                    </option>
+                  )}
                 {media.map((m) => (
                   <option key={m.id} value={m.id}>
                     {m.altAr} · {m.id}
