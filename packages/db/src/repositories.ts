@@ -1,4 +1,4 @@
-import { and, desc, eq, sql } from "drizzle-orm";
+import { and, desc, eq, inArray, sql } from "drizzle-orm";
 import type {
   AdminAuditEntry,
   AdminRole,
@@ -151,25 +151,27 @@ export async function getApprovedQuestionsByCategories(
     })
     .from(questions)
     .leftJoin(media, eq(questions.mediaId, media.id))
-    .where(eq(questions.status, "approved"));
+    .where(
+      and(
+        eq(questions.status, "approved"),
+        inArray(questions.categoryId, [...categoryIds]),
+      ),
+    );
 
-  const allowed = new Set(categoryIds);
-  return rows
-    .filter((row) => allowed.has(row.categoryId))
-    .map((row) => ({
-      id: row.id,
-      categoryId: row.categoryId,
-      tier: toPointTier(row.tier),
-      type: toQuestionType(row.type),
-      promptText: row.promptText,
-      mediaUrl: row.mediaR2Key ? `/api/media/${row.mediaR2Key}` : null,
-      mediaAltAr: row.mediaAltAr ?? null,
-      answerText: row.answerText,
-      acceptableAnswers: safeParseStringArray(row.acceptableJson),
-      explanation: row.explanation ?? null,
-      options: row.optionsJson ? safeParseStringArray(row.optionsJson) : null,
-      language: toLanguage(row.language),
-    }));
+  return rows.map((row) => ({
+    id: row.id,
+    categoryId: row.categoryId,
+    tier: toPointTier(row.tier),
+    type: toQuestionType(row.type),
+    promptText: row.promptText,
+    mediaUrl: row.mediaR2Key ? `/api/media/${row.mediaR2Key}` : null,
+    mediaAltAr: row.mediaAltAr ?? null,
+    answerText: row.answerText,
+    acceptableAnswers: safeParseStringArray(row.acceptableJson),
+    explanation: row.explanation ?? null,
+    options: row.optionsJson ? safeParseStringArray(row.optionsJson) : null,
+    language: toLanguage(row.language),
+  }));
 }
 
 export async function findAdminUserByEmail(
@@ -345,9 +347,23 @@ export async function listAdminQuestions(
     .orderBy(desc(questions.createdAt));
 
   const rows =
-    conditions.length > 0 ? await baseQuery.where(and(...conditions)) : await baseQuery;
+    conditions.length > 0
+      ? await baseQuery.where(and(...conditions))
+      : await baseQuery;
 
-  const allSources = await db.select().from(questionSources);
+  if (rows.length === 0) {
+    return [];
+  }
+
+  const allSources = await db
+    .select()
+    .from(questionSources)
+    .where(
+      inArray(
+        questionSources.questionId,
+        rows.map((r) => r.id),
+      ),
+    );
   const sourcesByQuestion = new Map<
     string,
     {
@@ -378,7 +394,9 @@ export async function listAdminQuestions(
   return rows.map((row) => {
     const acceptableAnswers = safeParseStringArray(row.acceptableJson);
     const tags = safeParseStringArray(row.tagsJson);
-    const options = row.optionsJson ? safeParseStringArray(row.optionsJson) : null;
+    const options = row.optionsJson
+      ? safeParseStringArray(row.optionsJson)
+      : null;
     return {
       ...row,
       acceptableAnswers,
@@ -388,6 +406,44 @@ export async function listAdminQuestions(
       sources: sourcesByQuestion.get(row.id) ?? [],
     };
   });
+}
+
+export async function categoryExists(
+  db: SjlDatabase,
+  categoryId: string,
+): Promise<boolean> {
+  const rows = await db
+    .select({ id: categories.id })
+    .from(categories)
+    .where(eq(categories.id, categoryId))
+    .limit(1);
+  return rows.length > 0;
+}
+
+export async function findQuestionStatusById(
+  db: SjlDatabase,
+  questionId: string,
+): Promise<{
+  readonly id: string;
+  readonly status: QuestionReviewStatus;
+} | null> {
+  const rows = await db
+    .select({ id: questions.id, status: questions.status })
+    .from(questions)
+    .where(eq(questions.id, questionId))
+    .limit(1);
+  const row = rows[0];
+  if (!row) return null;
+  const raw = row.status;
+  const status: QuestionReviewStatus =
+    raw === "draft" ||
+    raw === "pending_review" ||
+    raw === "approved" ||
+    raw === "rejected" ||
+    raw === "retired"
+      ? raw
+      : "pending_review";
+  return { id: row.id, status };
 }
 
 export async function updateAdminQuestion(
@@ -402,6 +458,8 @@ export async function updateAdminQuestion(
     readonly explanation?: string | null;
     readonly tags?: readonly string[];
     readonly mediaId?: string | null;
+    readonly status?: QuestionReviewStatus;
+    readonly reviewedBy?: string | null;
     readonly sources?: readonly {
       readonly id: string;
       readonly url: string;
@@ -432,12 +490,11 @@ export async function updateAdminQuestion(
   if (patch.explanation !== undefined) updates.explanation = patch.explanation;
   if (patch.tags !== undefined) updates.tagsJson = JSON.stringify(patch.tags);
   if (patch.mediaId !== undefined) updates.mediaId = patch.mediaId;
+  if (patch.status !== undefined) updates.status = patch.status;
+  if (patch.reviewedBy !== undefined) updates.reviewedBy = patch.reviewedBy;
 
   if (Object.keys(updates).length > 0) {
-    await db
-      .update(questions)
-      .set(updates)
-      .where(eq(questions.id, questionId));
+    await db.update(questions).set(updates).where(eq(questions.id, questionId));
   }
 
   if (patch.sources !== undefined) {
@@ -531,18 +588,31 @@ export async function insertQuestionWithSources(
 }
 
 export async function listAllAdminCategories(db: SjlDatabase) {
-  return db
+  const rows = await db
     .select({
       id: categories.id,
       packId: categories.packId,
       nameAr: categories.nameAr,
       descriptionAr: categories.descriptionAr,
       coverMediaId: categories.coverMediaId,
+      coverR2Key: media.r2Key,
       sortOrder: categories.sortOrder,
       isActive: categories.isActive,
     })
     .from(categories)
+    .leftJoin(media, eq(categories.coverMediaId, media.id))
     .orderBy(categories.sortOrder);
+
+  return rows.map((row) => ({
+    id: row.id,
+    packId: row.packId,
+    nameAr: row.nameAr,
+    descriptionAr: row.descriptionAr,
+    coverMediaId: row.coverMediaId,
+    coverMediaUrl: row.coverR2Key ? `/api/media/${row.coverR2Key}` : null,
+    sortOrder: row.sortOrder,
+    isActive: row.isActive,
+  }));
 }
 
 export async function upsertAdminCategory(
@@ -629,9 +699,5 @@ export async function insertMediaRecord(
 }
 
 export async function listMediaRecords(db: SjlDatabase, limit = 100) {
-  return db
-    .select()
-    .from(media)
-    .orderBy(desc(media.createdAt))
-    .limit(limit);
+  return db.select().from(media).orderBy(desc(media.createdAt)).limit(limit);
 }

@@ -6,7 +6,10 @@ export function jsonOk<T>(
   status = 200,
   headers?: HeadersInit,
 ): NextResponse<ApiResponse<T>> {
-  return NextResponse.json({ ok: true, data }, { status, ...(headers ? { headers } : {}) });
+  return NextResponse.json(
+    { ok: true, data },
+    { status, ...(headers ? { headers } : {}) },
+  );
 }
 
 export function jsonError(

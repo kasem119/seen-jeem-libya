@@ -16,7 +16,10 @@ export async function seedCatalogToDb(
   db: SjlDatabase,
   categoriesList: readonly SeedCategoryInput[],
   questionsList: readonly TriviaQuestionInput[],
-): Promise<{ readonly categoriesSeeded: number; readonly questionsSeeded: number }> {
+): Promise<{
+  readonly categoriesSeeded: number;
+  readonly questionsSeeded: number;
+}> {
   await ensureLaunchPackAndCategories(db, categoriesList);
 
   let questionsSeeded = 0;

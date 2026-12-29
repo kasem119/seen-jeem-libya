@@ -3,9 +3,9 @@ import type { CatalogCategoriesData } from "@sjl/shared";
 import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
-export async function GET() {
+export async function GET(request: Request) {
   try {
-    const { db } = await getServerRuntime();
+    const { db } = await getServerRuntime(request);
     const categories = await listPlayableCategories(db);
     const data: CatalogCategoriesData = { categories };
     return jsonOk(data);

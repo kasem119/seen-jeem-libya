@@ -2,6 +2,8 @@ import { z } from "zod";
 import { normalizeDomain, questionSchema } from "@sjl/content-schema";
 import {
   appendAuditLog,
+  categoryExists,
+  findQuestionStatusById,
   insertQuestionWithSources,
   listAdminQuestions,
 } from "@sjl/db";
@@ -15,7 +17,7 @@ const statusQuerySchema = z
   .optional();
 
 export async function GET(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -40,7 +42,7 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -70,6 +72,24 @@ export async function POST(request: Request) {
     );
   }
 
+  const hasCategory = await categoryExists(db, q.categoryId);
+  if (!hasCategory) {
+    return jsonError(
+      "UNKNOWN_CATEGORY",
+      `Category ${q.categoryId} does not exist.`,
+      400,
+    );
+  }
+
+  const existing = await findQuestionStatusById(db, q.id);
+  if (existing) {
+    return jsonError(
+      "DUPLICATE_QUESTION_ID",
+      `Question ${q.id} already exists.`,
+      409,
+    );
+  }
+
   const normalizedStatus: QuestionReviewStatus = q.status;
 
   await insertQuestionWithSources(db, {
@@ -80,7 +100,7 @@ export async function POST(request: Request) {
     promptText: q.prompt.text,
     answerText: q.answer.text,
     acceptableAnswers: q.answer.acceptable ?? [],
-    explanation: q.answer.explanation ?? null,
+    explanation: q.answer.explanation || null,
     language: q.language === "ly-dialect" ? "ar-LY" : "ar-MSA",
     difficultyRationale: q.difficultyRationale,
     tags: q.tags ?? [],

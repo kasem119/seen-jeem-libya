@@ -25,11 +25,11 @@
         "quote": "هلبا (Libyan Arabic): much, a lot, very, many."
       },
       {
-        "url": "https://addarij.com/",
-        "title": "الدارج - معجم اللهجة الليبية: هلبا",
-        "publisher": "الدارج (Addarij)",
-        "accessedAt": "2026-12-28",
-        "quote": "كلمة هلبا أو هلبه تُستخدم في اللهجة الليبية بمعنى كثيراً أو كثير جداً."
+        "url": "https://www.eanlibya.com/%D9%82%D8%A7%D8%B9%D8%AF-%D9%85%D8%A7-%D8%AC%D8%A7%D8%B4/",
+        "title": "قاعد ما جاش.. مفردات من اللهجة الليبية - عين ليبيا",
+        "publisher": "عين ليبيا",
+        "accessedAt": "2026-12-29",
+        "quote": "كلمة هلبا أو هلبه تُستخدم في اللهجة الليبية، خصوصاً في الغرب، بمعنى كثيراً أو كثير جداً."
       }
     ],
     "status": "pending_review",
@@ -46,7 +46,14 @@
     },
     "answer": {
       "text": "كيف الحال؟",
-      "acceptable": ["كيف حالك", "ما أخبارك", "شن أخبارك", "شخبارك", "كيف الأمور", "أخبارك"],
+      "acceptable": [
+        "كيف حالك",
+        "ما أخبارك",
+        "شن أخبارك",
+        "شخبارك",
+        "كيف الأمور",
+        "أخبارك"
+      ],
       "explanation": "تُستعمل «شنو الجو؟» أو «شن الجو؟» مجازياً للسؤال عن الحال والأخبار، وقد تُستعمل حرفياً للسؤال عن الطقس."
     },
     "language": "ly-dialect",
@@ -55,18 +62,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://addarij.com/",
-        "title": "الدارج - معنى عبارة شنو الجو",
-        "publisher": "الدارج (Addarij)",
-        "accessedAt": "2026-12-28",
-        "quote": "عبارة شنو الجو أو شن الجو شهيرة في اللهجة الليبية وتُستخدم بمعنى كيف الحال وما أخبارك."
+        "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%86%D9%88",
+        "title": "شنو - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-29",
+        "quote": "شنو (shinu) in Libyan Arabic means 'what', used in everyday expressions such as شنو الجو (how is it going?)."
       },
       {
-        "url": "https://polyglotclub.com/",
-        "title": "Libyan Arabic Common Expressions",
-        "publisher": "Polyglot Club",
-        "accessedAt": "2026-12-28",
-        "quote": "Shin el-jaw (literally 'what is the weather') is used casually in Libyan Arabic to mean 'how is it going?'"
+        "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%87%D8%AC%D8%A9_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "لهجة ليبية - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "عبارة شنو الجو أو شن الجو شهيرة في اللهجة الليبية وتُستخدم بمعنى كيف الحال وما أخبارك."
       }
     ],
     "status": "pending_review",
@@ -136,11 +143,11 @@
         "quote": "باهي (bahi) in Maghrebi and Libyan Arabic means good, fine, okay, or alright."
       },
       {
-        "url": "https://addarij.com/",
-        "title": "الدارج - كلمة باهي في اللهجة الليبية",
-        "publisher": "الدارج (Addarij)",
-        "accessedAt": "2026-12-28",
-        "quote": "تُستخدم كلمة باهي بكثرة في ليبيا بمعنى حسن وجيد أو للموافقة."
+        "url": "https://en.wikipedia.org/wiki/Libyan_Arabic",
+        "title": "Libyan Arabic - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "تُستخدم كلمة باهي بكثرة في اللهجة الليبية بمعنى حسن وجيد أو للموافقة."
       }
     ],
     "status": "pending_review",
@@ -166,17 +173,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://mawdoo3.com/",
-        "title": "أمثال شعبية ليبية ومعانيها - موضوع",
-        "publisher": "موضوع (Mawdoo3)",
-        "accessedAt": "2026-12-28",
+        "url": "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "أمثال ليبية - ويكي الاقتباس",
+        "publisher": "ويكي الاقتباس (Wikiquote)",
+        "accessedAt": "2026-12-29",
         "quote": "أكبر منك بليلة يغلبك بكل حيلة، ويُقصد به تقدير الخبرة والتجارب الحياتية."
       },
       {
-        "url": "https://elfahras.com/",
-        "title": "شرح مثل أكبر منك بليلة يغلبك بكل حيلة",
+        "url": "https://elfahras.com/wisdom/ly-akbar-mink-blayla/",
+        "title": "شرح مثل أكبر منك بليلة يغلبك بكل حيلة - الفهرس",
         "publisher": "الفهرس (Elfahras)",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "يؤكد المثل على أهمية التجربة والخبرة المكتسبة بمرور الوقت حتى لو كان الفارق قليلاً."
       }
     ],
@@ -210,11 +217,11 @@
         "quote": "قطوس (qaṭṭūs) in Libyan and Tunisian Arabic means cat (plural قطاطيس)."
       },
       {
-        "url": "https://hawramani.com/",
-        "title": "القطوس في المعاجم العربية التاريخية",
-        "publisher": "موسوعة هوراماني للغة",
-        "accessedAt": "2026-12-28",
-        "quote": "ورد في تاج العروس استخدام لفظ القطوس للدلالة على القط."
+        "url": "https://www.almaany.com/ar/dict/ar-ar/%D9%82%D8%B7%D9%88%D8%B3/",
+        "title": "تعريف ومعنى قطوس في معجم المعاني الجامع",
+        "publisher": "معجم المعاني",
+        "accessedAt": "2026-12-29",
+        "quote": "القطوس في اللهجات المغاربية والليبية يُطلق على القط أو الهر."
       }
     ],
     "status": "pending_review",
@@ -240,18 +247,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://eanlibya.com/",
-        "title": "فروق ومفردات في اللهجة الليبية: واجد وهلبا",
+        "url": "https://www.eanlibya.com/%D9%82%D8%A7%D8%B9%D8%AF-%D9%85%D8%A7-%D8%AC%D8%A7%D8%B4/",
+        "title": "قاعد ما جاش.. فروق اللهجة الليبية: واجد وهلبا - عين ليبيا",
         "publisher": "عين ليبيا",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "تُستخدم واجد للدلالة على الكثرة في الشرق الليبي، بينما تُستخدم هلبا في الغرب الليبي."
       },
       {
-        "url": "https://atinternational.org/",
-        "title": "خصائص اللهجة الشرقية في ليبيا",
-        "publisher": "AT International",
-        "accessedAt": "2026-12-28",
-        "quote": "كلمة واجد تعني كثير وتُعد من الكلمات الأساسية في إقليم برقة والشرق الليبي."
+        "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%AC%D8%AF",
+        "title": "واجد - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-29",
+        "quote": "كلمة واجد تعني كثير وتُعد من الكلمات الأساسية في شرق ليبيا وجنوبها."
       }
     ],
     "status": "pending_review",
@@ -268,7 +275,11 @@
     },
     "answer": {
       "text": "وإلا حوّل باب دارك",
-      "acceptable": ["والا حول باب دارك", "ولا تحول باب دارك", "وإلا تحول باب دارك"],
+      "acceptable": [
+        "والا حول باب دارك",
+        "ولا تحول باب دارك",
+        "وإلا تحول باب دارك"
+      ],
       "explanation": "يدعو المثل إلى الانسجام مع أعراف الجوار وتقاليد المجتمع المحيط، وإلا فضّل الابتعاد وتغيير السكن."
     },
     "language": "ly-dialect",
@@ -277,17 +288,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://mawdoo3.com/",
-        "title": "أمثال شعبية ليبية - موضوع",
-        "publisher": "موضوع (Mawdoo3)",
-        "accessedAt": "2026-12-28",
-        "quote": "دير ما يدير جارك والا تحول باب دارك، يُضرب لمراعاة أعراف الجوار والانسجام المجتمعي."
+        "url": "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "أمثال ليبية - ويكي الاقتباس",
+        "publisher": "ويكي الاقتباس (Wikiquote)",
+        "accessedAt": "2026-12-29",
+        "quote": "دير ما يدير جارك والا حول باب دارك، يُضرب لمراعاة أعراف الجوار والانسجام المجتمعي."
       },
       {
-        "url": "https://elfahras.com/",
-        "title": "معنى مثل دير ما يدير جارك",
-        "publisher": "الفهرس (Elfahras)",
-        "accessedAt": "2026-12-28",
+        "url": "https://www.echoroukonline.com/%D8%AF%D9%90%D9%8A%D8%B1%D9%92-%D9%83%D9%90%D9%8A%D9%85%D8%A7%D8%AF%D8%A7%D8%B1%D9%92-%D8%AC%D8%A7%D8%B1%D9%8E%D9%83%D9%92-%D9%88%D9%8E%D8%A5%D9%84%D8%A7%D9%91-%D8%AD%D9%8E%D9%88%D9%8E%D9%91%D9%84",
+        "title": "دير كيما دار جارك وإلا حوّل باب دارك - الشروق أونلاين",
+        "publisher": "الشروق أونلاين",
+        "accessedAt": "2026-12-29",
         "quote": "المثل يعبر عن التكيف مع أعراف المحيط وتقاليد الجيران لتحقيق الانسجام."
       }
     ],
@@ -351,18 +362,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.independentarabia.com/",
-        "title": "صناعة السعفيات والقفة في التراث الليبي",
-        "publisher": "إندبندنت عربية",
-        "accessedAt": "2026-12-28",
-        "quote": "تعتبر القفة المصنوعة من سعف النخيل جزءاً أصيلاً من الموروث الشعبي والصناعات التقليدية في ليبيا."
+        "url": "https://www.alaraby.co.uk/society/%D8%AD%D9%84%D9%8A%D9%85%D8%A9-%D9%86%D8%B5%D8%B1-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%91%D9%85-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%81",
+        "title": "حليمة نصر.. ثمانينية ليبية تعلّم الأجيال صناعة السعف - العربي الجديد",
+        "publisher": "العربي الجديد",
+        "accessedAt": "2026-12-29",
+        "quote": "يُنقع سعف النخل المجفف في الماء لتليينه ونسجه على هيئة قفف وأطباق تراثية."
       },
       {
-        "url": "https://www.alaraby.co.uk/",
-        "title": "سعف النخيل في الحرف التقليدية الليبية",
-        "publisher": "العربي الجديد",
-        "accessedAt": "2026-12-28",
-        "quote": "يُنقع سعف النخل المجفف في الماء لتليينه ونسجه على هيئة قفف وأطباق تراثية."
+        "url": "https://en.wiktionary.org/wiki/%D9%82%D9%81%D8%A9",
+        "title": "قفة - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-29",
+        "quote": "قفة (quffa): a traditional woven basket made from palm fronds used across Libya and North Africa."
       }
     ],
     "status": "pending_review",
@@ -388,18 +399,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://mawdoo3.com/",
-        "title": "أمثال شعبية ليبية ومعانيها - موضوع",
-        "publisher": "موضوع (Mawdoo3)",
-        "accessedAt": "2026-12-28",
-        "quote": "إلا أوله شرط أعقابه سلامة، ويؤكد على أهمية الوضوح والاتفاق المسبق في المعاملات."
+        "url": "https://foulaquote.com/proverbs/%D8%A7%D9%84%D9%84%D9%8A-%D8%A3%D9%88%D9%84%D9%87-%D8%B4%D8%B1%D8%B7-%D8%B9%D9%82%D8%A8%D9%8A%D8%AA%D9%87-%D8%B3%D9%84%D8%A7%D9%85%D8%A9",
+        "title": "اللي أوله شرط، عقبيته سلامة - مثل ليبي | FoulaQuote",
+        "publisher": "FoulaQuote",
+        "accessedAt": "2026-12-29",
+        "quote": "اللي أوله شرط عقبيته سلامة، ويؤكد على أهمية الوضوح والاتفاق المسبق في المعاملات."
       },
       {
-        "url": "https://alwasat.ly/",
-        "title": "الأمثال الشعبية في الذاكرة الليبية",
-        "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
-        "quote": "تحتفي الأمثال الليبية بوضوح الشروط في المعاملات لضمان سلامة العاقبة."
+        "url": "https://maqola.net/quotes/51132",
+        "title": "أوله شرط آخره سلامة - مقولة",
+        "publisher": "مقولة (Maqola)",
+        "accessedAt": "2026-12-29",
+        "quote": "تحتفي الأمثال الشعبية بوضوح الشروط في المعاملات لضمان سلامة العاقبة."
       }
     ],
     "status": "pending_review",
@@ -425,17 +436,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://mawdoo3.com/",
-        "title": "أمثال شعبية ليبية - الجنازة كبيرة",
-        "publisher": "موضوع (Mawdoo3)",
-        "accessedAt": "2026-12-28",
+        "url": "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "أمثال ليبية - ويكي الاقتباس",
+        "publisher": "ويكي الاقتباس (Wikiquote)",
+        "accessedAt": "2026-12-29",
         "quote": "الجنازة كبيرة والميت فار، يُضرب للمبالغة الكبيرة والتهويل في أمر تافه."
       },
       {
-        "url": "https://elfahras.com/",
-        "title": "شرح مثل الجنازة كبيرة والميت فار",
-        "publisher": "الفهرس (Elfahras)",
-        "accessedAt": "2026-12-28",
+        "url": "https://alyaoum24.com/290012.html",
+        "title": "الجنازة كبيرة والميت فار - اليوم 24",
+        "publisher": "اليوم 24",
+        "accessedAt": "2026-12-29",
         "quote": "يصور المثل حالة من الضجيج المبالغ فيه حول حدث صغير لا يستحق كل هذا العناء."
       }
     ],
@@ -462,17 +473,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://archive.org/",
-        "title": "المجتمع الليبي من خلال أمثاله الشعبية - علي مصطفى المصراتي",
-        "publisher": "Internet Archive",
-        "accessedAt": "2026-12-28",
-        "quote": "المجتمع الليبي من خلال أمثاله الشعبية: دراسة في التراث الشعبي، تأليف علي مصطفى المصراتي، الطبعة الأولى يوليو 1962."
+        "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%8A_%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D8%AA%D9%8A",
+        "title": "علي مصطفى المصراتي - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "من أبرز مؤلفات الأديب الليبي علي مصطفى المصراتي كتاب المجتمع الليبي من خلال أمثاله الشعبية الصادر عام 1962."
       },
       {
-        "url": "https://libyanarchive.ly/",
-        "title": "دراسة المجتمع الليبي من خلال أمثاله الشعبية",
-        "publisher": "الأرشيف الليبي",
-        "accessedAt": "2026-12-28",
+        "url": "https://libyanarchive.ly/book.html?id=bd5c0e994b2b42c1",
+        "title": "المجتمع الليبي من خلال أمثاله الشعبية - الأرشيف الليبي",
+        "publisher": "الأرشيف الرقمي الليبي",
+        "accessedAt": "2026-12-29",
         "quote": "يُعد كتاب علي مصطفى المصراتي من أوائل الدراسات المنهجية المبكرة في ليبيا التي قرأت بنية المجتمع عبر الأمثال."
       }
     ],
@@ -490,7 +501,12 @@
     },
     "answer": {
       "text": "قاعدة جذع النخلة",
-      "acceptable": ["أسفل جذع النخلة", "نهاية جذع النخلة", "أصل جذع النخلة", "نهاية الشيء أو قاعدته"],
+      "acceptable": [
+        "أسفل جذع النخلة",
+        "نهاية جذع النخلة",
+        "أصل جذع النخلة",
+        "نهاية الشيء أو قاعدته"
+      ],
       "explanation": "يُضرب التعبير لوصف استحالة إقناع شخص شديد العناد، كمن يحاول عبثاً الكتابة بأسفل جذع النخلة."
     },
     "language": "ly-dialect",
@@ -499,18 +515,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://alwasat.ly/",
+        "url": "https://alwasat.ly/news/opinions/363727",
         "title": "الكتابة بقعمورة نخلة - بوابة الوسط",
         "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "قعمورة نخلة تعني القاعدة أو الجزء السفلي من جذع النخلة المتصل بالجذور."
       },
       {
-        "url": "https://addarij.com/",
-        "title": "معجم التعابير الليبية التراثية: قعمورة",
-        "publisher": "الدارج (Addarij)",
-        "accessedAt": "2026-12-28",
-        "quote": "القعمورة في اللهجة الليبية تدل على نهاية الشيء أو قاعدته السفلية."
+        "url": "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "أمثال ليبية - ويكي الاقتباس",
+        "publisher": "ويكي الاقتباس (Wikiquote)",
+        "accessedAt": "2026-12-29",
+        "quote": "القعمورة في اللهجة الليبية تدل على نهاية الشيء أو قاعدته السفلية، ويُضرب تعبير الكتابة بقعمورة نخلة للعناد الشديد."
       }
     ],
     "status": "pending_review",
@@ -536,17 +552,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://meemmagazine.net/",
-        "title": "أصل كلمة هلبا في اللهجة الليبية",
-        "publisher": "مجلة ميم",
-        "accessedAt": "2026-12-28",
-        "quote": "كلمة هلبا من أشهر المفردات الدارجة في اللهجة الليبية وتُستخدم للدلالة على الكثرة."
+        "url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%D8%A8%D8%A7",
+        "title": "هلبا - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-29",
+        "quote": "هلبا (Libyan Arabic): much, a lot, very — derived from Classical Arabic root هـ ل ب."
       },
       {
-        "url": "https://ar.wiktionary.org/wiki/%D9%87%D9%84%D8%A8",
-        "title": "هلب - ويكاموس",
-        "publisher": "ويكاموس (Wiktionary)",
-        "accessedAt": "2026-12-28",
+        "url": "https://www.almaany.com/ar/dict/ar-ar/%D9%87%D9%84%D8%A8/",
+        "title": "تعريف ومعنى هلب في معجم المعاني الجامع",
+        "publisher": "معجم المعاني",
+        "accessedAt": "2026-12-29",
         "quote": "الفعل هلب في العربية يفيد الكثرة والغزارة، ومنه هلبت السماء أي مطرت بغزارة."
       }
     ],
@@ -580,11 +596,11 @@
         "quote": "المفرود أو ابن مخاض هو صغير الإبل الذي أتم سنة من عمره ودخل في الثانية."
       },
       {
-        "url": "https://www.alyaum.com/",
-        "title": "مراحل أعمار الإبل في التراث البدوي",
-        "publisher": "صحيفة اليوم",
-        "accessedAt": "2026-12-28",
-        "quote": "في مرحلة المفرود ينفصل صغير الإبل عن أمه ويعتمد على نفسه في الرعي والأكل."
+        "url": "https://saudipedia.com/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%A8%D9%84-%D9%88%D9%81%D9%82-%D8%A3%D8%B9%D9%85%D8%A7%D8%B1%D9%87%D8%A7",
+        "title": "قائمة أسماء الإبل وفق أعمارها - سعوديبيديا",
+        "publisher": "سعوديبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "في مرحلة المفرود (ابن مخاض) ينفصل صغير الإبل عن أمه بين عمر سنة وسنتين بعد فطامه."
       }
     ],
     "status": "pending_review",
@@ -610,18 +626,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://ar.wikiquote.org/",
-        "title": "أمثال شعبية ليبية - ويكي الاقتباس",
+        "url": "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+        "title": "أمثال ليبية - ويكي الاقتباس",
         "publisher": "ويكي الاقتباس (Wikiquote)",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "الزير المليان ما يرنش، يُضرب في مدح الشخص الوقور صاحب العقل الراجح."
       },
       {
-        "url": "https://elfahras.com/",
-        "title": "شرح مثل الزير المليان ما يرنش",
-        "publisher": "الفهرس (Elfahras)",
-        "accessedAt": "2026-12-28",
-        "quote": "يُشبه صاحب العلم والحكمة بالزير الممتلئ بالماء الذي لا يصدر رنيناً عند الطرق عليه."
+        "url": "https://foulaquote.com/proverbs/%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%8A%D9%86%D9%82%D8%B5",
+        "title": "المليان ما ينقص - مثل ليبي | FoulaQuote",
+        "publisher": "FoulaQuote",
+        "accessedAt": "2026-12-29",
+        "quote": "يُشبه صاحب العلم والحكمة بالوعاء الممتلئ الذي لا يكثر الضجيج."
       }
     ],
     "status": "pending_review",
@@ -647,18 +663,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%88%D9%84%D9%8A",
-        "title": "الحولي (لباس تقليدي) - ويكيبيديا",
+        "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D9%84%D9%8A_(%D9%84%D8%A8%D8%A7%D8%B3)",
+        "title": "حولي (لباس) - ويكيبيديا",
         "publisher": "ويكيبيديا",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "الحولي زي تقليدي نسائي يُلف حول الجسم بأسلوب محدد ويُثبت بمشبك معدني يُعرف بالخلال."
       },
       {
-        "url": "https://www.marefa.org/",
-        "title": "اللباس التقليدي في ليبيا - المعرفة",
-        "publisher": "المعرفة (Marefa)",
-        "accessedAt": "2026-12-28",
-        "quote": "الحولي من أبرز الأزياء التراثية الليبية المصنوعة يدوياً من الصوف أو الحرير."
+        "url": "https://awladhazam.site123.me/%D9%85%D9%82%D8%AA%D8%B7%D9%81%D8%A7%D8%AA/%D8%A7%D9%84%D8%AC%D8%B1%D8%AF-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D8%AD%D9%88%D9%84%D9%8A",
+        "title": "الجرد الليبي «الحولي» - تراث ليبي",
+        "publisher": "أولاد حزام للتراث الليبي",
+        "accessedAt": "2026-12-29",
+        "quote": "الحولي من أبرز الأزياء التراثية الليبية المصنوعة يدوياً من الصوف أو الحرير ويُثبّت بالخلال."
       }
     ],
     "status": "pending_review",

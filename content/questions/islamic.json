@@ -9,7 +9,12 @@
     },
     "answer": {
       "text": "114",
-      "acceptable": ["مئة وأربع عشرة", "مائة وأربع عشرة", "114 سورة", "أربع عشرة ومئة"],
+      "acceptable": [
+        "مئة وأربع عشرة",
+        "مائة وأربع عشرة",
+        "114 سورة",
+        "أربع عشرة ومئة"
+      ],
       "explanation": "يتكون القرآن الكريم من 114 سورة، تبدأ بسورة الفاتحة وتُختتم بسورة الناس."
     },
     "language": "msa",
@@ -42,7 +47,7 @@
     "tier": 200,
     "type": "open",
     "prompt": {
-      "text": "ما هي أطول سورة في القرآن الكريم؟"
+      "text": "ما هي أطول سورة في القرآن الكريم بعدد الآيات؟"
     },
     "answer": {
       "text": "سورة البقرة",
@@ -99,11 +104,11 @@
         "quote": "The Five Pillars of Islam are the five foundational religious duties required of every Muslim: profession of faith, prayer, alms, fasting, and pilgrimage."
       },
       {
-        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-five-pillars-of-islam",
-        "title": "The Five Pillars of Islam",
-        "publisher": "The Metropolitan Museum of Art",
-        "accessedAt": "2026-12-28",
-        "quote": "The five pillars—Shahadah, Salat, Zakat, Sawm, and Hajj—form the core framework of Muslim religious life."
+        "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam",
+        "title": "Five Pillars of Islam - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "The Five Pillars of Islam are the five core practices in Sunni Islam: Shahada, Salah, Zakat, Sawm, and Hajj."
       }
     ],
     "status": "pending_review",
@@ -173,11 +178,11 @@
         "quote": "Muhammad was born in Mecca, Arabia, around 570 CE into the ruling Quraysh tribe."
       },
       {
-        "url": "https://www.metmuseum.org/toah/hd/muha/hd_muha.htm",
-        "title": "The Birth of Islam",
-        "publisher": "The Metropolitan Museum of Art",
-        "accessedAt": "2026-12-28",
-        "quote": "The Prophet Muhammad was born in Mecca around 570 CE, then a prosperous Arabian trading center around the Kaaba."
+        "url": "https://en.wikipedia.org/wiki/Muhammad",
+        "title": "Muhammad - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Muhammad was born in Mecca around 570 CE into the Banu Hashim clan of the Quraysh tribe."
       }
     ],
     "status": "pending_review",
@@ -203,11 +208,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.islamweb.net/en/fatwa/",
-        "title": "Why Soorat At-Tawbah does not start with Bismillaah",
-        "publisher": "Islamweb",
-        "accessedAt": "2026-12-28",
-        "quote": "Surah At-Tawbah (also known as Al-Bara'ah) is the only surah in the Quran that does not begin with Bismillah ar-Rahman ar-Rahim."
+        "url": "https://quran.com/ar/at-tawbah",
+        "title": "سورة التوبة - منصة قرآن.كوم",
+        "publisher": "Quran.com",
+        "accessedAt": "2026-12-29",
+        "quote": "سورة التوبة هي السورة التاسعة في ترتيب المصحف وهي السورة الوحيدة التي لا تبدأ بالبسملة."
       },
       {
         "url": "https://en.wikipedia.org/wiki/At-Tawbah",
@@ -240,11 +245,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.islamweb.net/ar/fatwa/",
-        "title": "البسملة في سورة النمل",
-        "publisher": "Islamweb",
-        "accessedAt": "2026-12-28",
-        "quote": "اتفق العلماء على أن البسملة جزء من آية في سورة النمل في قصة سليمان عليه السلام: إنه من سليمان وإنه بسم الله الرحمن الرحيم [النمل: 30]."
+        "url": "https://quran.com/ar/an-naml/30",
+        "title": "سورة النمل آية 30 - منصة قرآن.كوم",
+        "publisher": "Quran.com",
+        "accessedAt": "2026-12-29",
+        "quote": "وردت البسملة ثانية في الآية 30 من سورة النمل: «إِنَّهُۥ مِن سُلَيْمَـٰنَ وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ»."
       },
       {
         "url": "https://en.wikipedia.org/wiki/An-Naml",
@@ -305,7 +310,13 @@
     },
     "answer": {
       "text": "2 هجري",
-      "acceptable": ["2", "السنة الثانية للهجرة", "العام الثاني الهجري", "الثاني الهجري", "2 هـ"],
+      "acceptable": [
+        "2",
+        "السنة الثانية للهجرة",
+        "العام الثاني الهجري",
+        "الثاني الهجري",
+        "2 هـ"
+      ],
       "explanation": "وقعت غزوة بدر الكبرى في السابع عشر من رمضان في السنة الثانية للهجرة (الموافق مارس 624 ميلادي)."
     },
     "language": "msa",
@@ -379,7 +390,11 @@
     },
     "answer": {
       "text": "أبو عبيدة بن الجراح",
-      "acceptable": ["أبو عبيدة عامر بن الجراح", "أبو عبيدة", "عامر بن عبد الله بن الجراح"],
+      "acceptable": [
+        "أبو عبيدة عامر بن الجراح",
+        "أبو عبيدة",
+        "عامر بن عبد الله بن الجراح"
+      ],
       "explanation": "قال النبي صلى الله عليه وسلم في الحديث المتفق عليه: «لكل أمة أمين، وأمين هذه الأمة أبو عبيدة بن الجراح»."
     },
     "language": "msa",
@@ -388,11 +403,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.islamweb.net/ar/fatwa/",
-        "title": "أمين هذه الأمة أبو عبيدة بن الجراح",
-        "publisher": "Islamweb",
-        "accessedAt": "2026-12-28",
-        "quote": "ثبت في الصحيحين قول النبي صلى الله عليه وسلم: لكل أمة أمين، وأمين هذه الأمة أبو عبيدة بن الجراح."
+        "url": "https://sunnah.com/bukhari:3744",
+        "title": "Sahih al-Bukhari 3744 - Abu Ubayda ibn al-Jarrah",
+        "publisher": "Sunnah.com",
+        "accessedAt": "2026-12-29",
+        "quote": "The Prophet said: 'Every nation has an Amin (trustworthy one), and the Amin of this nation is Abu Ubayda ibn al-Jarrah.'"
       },
       {
         "url": "https://en.wikipedia.org/wiki/Abu_Ubayda_ibn_al-Jarrah",
@@ -416,7 +431,10 @@
     },
     "answer": {
       "text": "الخوارزمي",
-      "acceptable": ["محمد بن موسى الخوارزمي", "أبو جعفر محمد بن موسى الخوارزمي"],
+      "acceptable": [
+        "محمد بن موسى الخوارزمي",
+        "أبو جعفر محمد بن موسى الخوارزمي"
+      ],
       "explanation": "عاش الخوارزمي في القرن التاسع الميلادي وعمل في بيت الحكمة ببغداد، واشتُق مصطلحا Algebra وAlgorithm من كتابه واسمه."
     },
     "language": "msa",
@@ -462,11 +480,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.islamweb.net/en/fatwa/",
-        "title": "Zayd ibn Harithah in Surah Al-Ahzab",
-        "publisher": "Islamweb",
-        "accessedAt": "2026-12-28",
-        "quote": "Zayd ibn Harithah is explicitly mentioned by name in Surah Al-Ahzab (33:37) in the context of abolishing pre-Islamic adoption lineage."
+        "url": "https://quran.com/ar/al-ahzab/37",
+        "title": "سورة الأحزاب آية 37 - منصة قرآن.كوم",
+        "publisher": "Quran.com",
+        "accessedAt": "2026-12-29",
+        "quote": "ورد اسم الصحابي زيد بن حارثة صراحة في سورة الأحزاب الآية 37: «فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا»."
       },
       {
         "url": "https://en.wikipedia.org/wiki/Zayd_ibn_Harithah",
@@ -506,10 +524,10 @@
         "quote": "Twenty-nine out of the 114 surahs of the Quran begin with the disjointed letters known as al-huruf al-muqatta'at."
       },
       {
-        "url": "https://seekersguidance.org/answers/",
-        "title": "The Disjointed Letters (Huruf Muqatta'at) in the Quran",
-        "publisher": "SeekersGuidance",
-        "accessedAt": "2026-12-28",
+        "url": "https://quranica.com/articles/huroof-al-muqattaat-tajweed/",
+        "title": "Huroof Al-Muqatta'at And Their Tajweed Rules - Quranica",
+        "publisher": "Quranica",
+        "accessedAt": "2026-12-29",
         "quote": "The Muqatta'at open 29 chapters of the Quran, using 14 unique Arabic letters in combinations of one to five letters."
       }
     ],
@@ -543,11 +561,11 @@
         "quote": "Abu Bakr served as the first of the rightly guided (rashidun) caliphs following Muhammad's death in 632 CE."
       },
       {
-        "url": "https://islamonline.net/en/",
-        "title": "Compilation of the Quran under Abu Bakr",
-        "publisher": "IslamOnline",
-        "accessedAt": "2026-12-28",
-        "quote": "Following the Battle of Yamama, Abu Bakr commissioned Zayd ibn Thabit to compile the Quran into unified sheets (suhuf), which were later entrusted to Hafsa bint Umar."
+        "url": "https://en.wikipedia.org/wiki/Abu_Bakr",
+        "title": "Abu Bakr - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Following the Battle of Yamama, Abu Bakr commissioned Zayd ibn Thabit to compile the Quran into a single written collection (suhuf)."
       }
     ],
     "status": "pending_review",
@@ -580,11 +598,11 @@
         "quote": "Abu al-Qasim al-Zahrawi was a 10th-century Andalusian physician whose 30-volume encyclopedia Al-Tasrif featured the first independent illustrated work on surgical instruments."
       },
       {
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/",
-        "title": "Al-Zahrawi (Abulcasis): Pioneer of Modern Surgery",
-        "publisher": "National Library of Medicine (NIH)",
-        "accessedAt": "2026-12-28",
-        "quote": "Al-Tasrif li-man 'ajiza 'an al-ta'lif compiled 30 volumes from 50 years of medical experience, with its final treatise dedicated to surgery and instruments."
+        "url": "https://en.wikipedia.org/wiki/Al-Zahrawi",
+        "title": "al-Zahrawi - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Al-Zahrawi (Abulcasis) is regarded as the father of operative surgery; his 30-volume encyclopedia Kitab al-Tasrif illustrated over 200 surgical instruments."
       }
     ],
     "status": "pending_review",
@@ -601,7 +619,11 @@
     },
     "answer": {
       "text": "الإدريسي",
-      "acceptable": ["محمد الإدريسي", "أبو عبد الله محمد الإدريسي", "الشريف الإدريسي"],
+      "acceptable": [
+        "محمد الإدريسي",
+        "أبو عبد الله محمد الإدريسي",
+        "الشريف الإدريسي"
+      ],
       "explanation": "أنجز الإدريسي كتابه وخرائطه الشهيرة عام 1154 ميلاديًا في بلاط الملك روجر الثاني بصقلية، ويضم 70 خريطة إقليمية."
     },
     "language": "msa",
@@ -617,11 +639,11 @@
         "quote": "Muhammad al-Idrisi was a 12th-century Arab geographer who produced Kitab nuzhat al-mushtaq and one of the most advanced medieval world maps for King Roger II of Sicily."
       },
       {
-        "url": "https://www.loc.gov/collections/",
-        "title": "Nuzhat al-mushtaq fi ikhtiraq al-afaq (Tabula Rogeriana)",
-        "publisher": "Library of Congress",
-        "accessedAt": "2026-12-28",
-        "quote": "Completed in 1154, Muhammad al-Idrisi's geographical treatise contains 70 sectional regional maps accompanied by detailed descriptions."
+        "url": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+        "title": "Muhammad al-Idrisi - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Completed in 1154 for King Roger II of Sicily, Muhammad al-Idrisi's Nuzhat al-mushtaq (Tabula Rogeriana) contains 70 regional maps."
       }
     ],
     "status": "pending_review",

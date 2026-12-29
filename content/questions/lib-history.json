@@ -42,11 +42,16 @@
     "tier": 200,
     "type": "open",
     "prompt": {
-      "text": "من هو أول ملك حكم المملكة الليبية المتحدة بعد استقلالها عام 1951؟"
+      "text": "من هو أول ملك حكم المملكة الليبية المتحدة بعد إعلان استقلالها؟"
     },
     "answer": {
       "text": "الملك إدريس الأول",
-      "acceptable": ["إدريس الأول", "إدريس السنوسي", "محمد إدريس السنوسي", "الملك إدريس السنوسي"],
+      "acceptable": [
+        "إدريس الأول",
+        "إدريس السنوسي",
+        "محمد إدريس السنوسي",
+        "الملك إدريس السنوسي"
+      ],
       "explanation": "تولى الملك محمد إدريس المهدي السنوسي عرش المملكة الليبية المتحدة منذ إعلان الاستقلال عام 1951 حتى 1969."
     },
     "language": "msa",
@@ -136,11 +141,11 @@
         "quote": "Ancient Tripoli was founded by the Phoenicians as Oea and together with Sabratha and Leptis Magna formed Tripolis."
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Oea_(city)",
-        "title": "Oea (city)",
+        "url": "https://en.wikipedia.org/wiki/Oea",
+        "title": "Oea - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Oea was an ancient city located in what is now Tripoli, Libya, founded by the Phoenicians in the 7th century BC."
+        "accessedAt": "2026-12-29",
+        "quote": "Oea was an ancient Phoenician and Roman city in present-day Tripoli, Libya, forming Tripolitania alongside Sabratha and Leptis Magna."
       }
     ],
     "status": "pending_review",
@@ -231,7 +236,11 @@
     },
     "answer": {
       "text": "سيبتيموس سيفيروس",
-      "acceptable": ["سبتيموس سيفيروس", "سيبتيميوس سيفيروس", "لوسيوس سيبتيموس سيفيروس"],
+      "acceptable": [
+        "سبتيموس سيفيروس",
+        "سيبتيميوس سيفيروس",
+        "لوسيوس سيبتيموس سيفيروس"
+      ],
       "explanation": "وُلد سيبتيموس سيفيروس في لبدة الكبرى عام 145م وحكم الإمبراطورية الرومانية بين 193 و211م وشيّد معالمها الكبرى."
     },
     "language": "msa",
@@ -321,11 +330,11 @@
         "quote": "Omar al-Mukhtar was captured and publicly hanged on September 16, 1931, in the town of Soluch."
       },
       {
-        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/umar-al-mukhtar",
-        "title": "Umar al-Mukhtar",
-        "publisher": "Encyclopedia.com",
-        "accessedAt": "2026-12-28",
-        "quote": "After leading guerrilla resistance from 1923 to 1931, Umar al-Mukhtar was executed by Italian colonial authorities in September 1931."
+        "url": "https://www.britannica.com/biography/Umar-al-Mukhtar",
+        "title": "Umar al-Mukhtar | Libyan resistance leader",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-29",
+        "quote": "Captured by Italian forces in September 1931, Umar al-Mukhtar was tried and executed by hanging at Suluq on September 16, 1931."
       }
     ],
     "status": "pending_review",
@@ -347,7 +356,13 @@
     },
     "language": "msa",
     "difficultyRationale": "معرفة قائد الفتح الإسلامي لليبيا سؤال تاريخي متوسط يربط بين تاريخ مصر وليبيا.",
-    "tags": ["تاريخ ليبيا", "الفتح الإسلامي", "برقة", "طرابلس", "عمرو بن العاص"],
+    "tags": [
+      "تاريخ ليبيا",
+      "الفتح الإسلامي",
+      "برقة",
+      "طرابلس",
+      "عمرو بن العاص"
+    ],
     "timeSensitive": false,
     "sources": [
       {
@@ -379,7 +394,11 @@
     },
     "answer": {
       "text": "أحمد القره مانلي",
-      "acceptable": ["أحمد باشا القره مانلي", "أحمد القرمانلي", "أحمد باشا القرمانلي"],
+      "acceptable": [
+        "أحمد باشا القره مانلي",
+        "أحمد القرمانلي",
+        "أحمد باشا القرمانلي"
+      ],
       "explanation": "تولى أحمد القره مانلي الحكم في طرابلس عام 1711 وأسس سلالة حكمت البلاد حتى عام 1835."
     },
     "language": "msa",
@@ -469,11 +488,11 @@
         "quote": "The Battle of Gasr Bu Hadi (Qardabiyah) was fought on 29 April 1915 near Sirte, resulting in a major defeat for Italy."
       },
       {
-        "url": "https://english.aawsat.com/home/article/battle-of-qardabiyah",
-        "title": "Battle of Qardabiyah in Libyan History",
-        "publisher": "Asharq Al-Awsat",
-        "accessedAt": "2026-12-28",
-        "quote": "The 1915 Battle of Qardabiyah south of Sirte dealt a heavy blow to Italian expansion into the Libyan interior."
+        "url": "https://lcahs.ly/4288",
+        "title": "معركة القرضابية – المركز الليبي للمحفوظات والدراسات التاريخية",
+        "publisher": "المركز الليبي للمحفوظات والدراسات التاريخية",
+        "accessedAt": "2026-12-29",
+        "quote": "وقعت معركة القرضابية في 29 أبريل 1915 جنوب سرت وتوحد فيها المجاهدون الليبيون ملحقين هزيمة قاسية بالقوات الإيطالية."
       }
     ],
     "status": "pending_review",
@@ -569,7 +588,12 @@
     },
     "language": "msa",
     "difficultyRationale": "تذكر سنة انضمام ليبيا إلى الجامعة العربية بعد الاستقلال سؤال دقيق من الفئة الصعبة.",
-    "tags": ["تاريخ ليبيا", "جامعة الدول العربية", "المملكة الليبية المتحدة", "1953"],
+    "tags": [
+      "تاريخ ليبيا",
+      "جامعة الدول العربية",
+      "المملكة الليبية المتحدة",
+      "1953"
+    ],
     "timeSensitive": false,
     "sources": [
       {
@@ -617,11 +641,11 @@
         "quote": "Libya was admitted to membership in the United Nations on December 14, 1955, under General Assembly Resolution 995 (X)."
       },
       {
-        "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_995",
-        "title": "United Nations General Assembly Resolution 995",
+        "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+        "title": "Member states of the United Nations - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Adopted on 14 December 1955, Resolution 995 admitted 16 countries including Libya to the United Nations."
+        "accessedAt": "2026-12-29",
+        "quote": "Libya was admitted as a member state of the United Nations on 14 December 1955."
       }
     ],
     "status": "pending_review",

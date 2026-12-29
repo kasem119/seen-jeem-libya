@@ -50,7 +50,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const { db, jwtSecret } = await getServerRuntime();
+    const { db, jwtSecret } = await getServerRuntime(request);
     const user = await findAdminUserByEmail(db, parsed.data.email);
     if (!user) {
       return jsonError("INVALID_CREDENTIALS", "Invalid credentials.", 401);

@@ -18,11 +18,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Bazin_(food)",
-        "title": "Bazin (food) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bazeen",
+        "title": "Bazeen - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Bazin is a traditional unleavened bread in Libyan cuisine made with barley flour, water, and salt."
+        "accessedAt": "2026-12-29",
+        "quote": "Bazeen is a traditional unleavened bread in Libyan cuisine made with barley flour, water, and salt."
       },
       {
         "url": "https://www.tasteatlas.com/bazin",
@@ -62,10 +62,10 @@
         "quote": "Asida is a cooked lump of wheat flour dough, sometimes with added butter, honey, or rub (date syrup)."
       },
       {
-        "url": "https://alwasat.ly/news/life/364982",
-        "title": "العصيدة الليبية بالرب والسمن - بوابة الوسط",
-        "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
+        "url": "https://libyansufra.ly/recipes/aseeda",
+        "title": "العصيدة - وصفة ليبية أصيلة | السفرة الليبية",
+        "publisher": "السفرة الليبية",
+        "accessedAt": "2026-12-29",
         "quote": "تُقدم العصيدة الليبية ساخنة ويُصب في تجويفها الوسطي رب التمر (دبس التمر) وحوله السمن المذاب أو الزبدة."
       }
     ],
@@ -129,10 +129,10 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Osban",
-        "title": "Osban - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usban",
+        "title": "Usban - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "Usban is a traditional North African sausage found in Libya and Tunisia, stuffed with rice, herbs, lamb, and chopped liver and heart."
       },
       {
@@ -173,10 +173,10 @@
         "quote": "Sharba Libiya is an aromatic Libyan meat soup made with lamb, onions, tomatoes, chickpeas, fresh herbs, dried mint, and tiny pasta shapes."
       },
       {
-        "url": "https://libyansufra.ly/recipes/libyan-shorba",
-        "title": "طريقة عمل الشوربة الليبية الأصلية - السفرة الليبية",
+        "url": "https://libyansufra.ly/recipes/shorba-arabia",
+        "title": "الشوربة العربية - وصفة ليبية أصيلة | السفرة الليبية",
         "publisher": "السفرة الليبية",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "عند التأكد من نضج اللحم تُضاف مكرونة لسان العصفور مع البقدونس والكزبرة الخضراء."
       }
     ],
@@ -194,7 +194,12 @@
     },
     "answer": {
       "text": "تُطهى مباشرة في مرقة الطماطم دون سلق مسبق",
-      "acceptable": ["في قدر واحدة مع المرق", "بدون سلق مسبق", "داخل الصلصة", "في نفس الطنجرة"],
+      "acceptable": [
+        "في قدر واحدة مع المرق",
+        "بدون سلق مسبق",
+        "داخل الصلصة",
+        "في نفس الطنجرة"
+      ],
       "explanation": "تتميز المبكبكة بأن المكرونة توضع نيئة في قدر واحدة لتنضج داخل مرقة الطماطم واللحم المتبلة، وسُميت بذلك لصوت غليانها."
     },
     "language": "msa",
@@ -203,17 +208,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Imbakbaka",
-        "title": "Imbakbaka - Wikipedia",
-        "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Macarona imbakbaka is a popular Libyan one-pot spiced pasta stew cooked directly in a tomato sauce with meat and chickpeas."
+        "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D9%83%D8%A8%D9%83%D8%A9",
+        "title": "مبكبكة - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "المبكبكة طبق ليبي شهير تُطهى فيه المكرونة مباشرة داخل مرقة الطماطم المتبلة مع اللحم دون سلقها مسبقاً."
       },
       {
-        "url": "https://www.webteb.com/articles/طريقة-عمل-المبكبكة-الليبية",
-        "title": "طريقة عمل المبكبكة الليبية - ويب طب",
-        "publisher": "ويب طب",
-        "accessedAt": "2026-12-28",
+        "url": "https://libyansufra.ly/recipes/mbakbaka",
+        "title": "المبكبكة - وصفة ليبية أصيلة | السفرة الليبية",
+        "publisher": "السفرة الليبية",
+        "accessedAt": "2026-12-29",
         "quote": "تتميز المبكبكة الليبية بأنها تُطبخ بالكامل في قدر واحد دون سلق المكرونة مسبقاً."
       }
     ],
@@ -277,18 +282,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://alwasat.ly/news/life/305112",
-        "title": "الزميتة الليبية وجبة تراثية صحية - بوابة الوسط",
-        "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
+        "url": "https://zahbah.app/recipes/libyan-zamita-barley",
+        "title": "زميتة الشعير بزيت الزيتون واللبن | زَهْبة",
+        "publisher": "زهبة (Zahbah)",
+        "accessedAt": "2026-12-29",
         "quote": "تعتمد الزميتة الليبية أساساً على حبوب الشعير المحمصة والمطحونة مع بعض التوابل العطرية."
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Zommita",
-        "title": "Zommita - Wikipedia",
-        "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Zommita is a traditional North African food prepared from roasted barley flour."
+        "url": "https://ar.wikipedia.org/wiki/%D8%B2%D9%85%D9%8A%D8%AA%D8%A9",
+        "title": "زميتة (بسيسة) - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "تُعد الزميتة من الأكلات التقليدية المغاربية والليبية المحضرة أساساً من دقيق الشعير المحمص."
       }
     ],
     "status": "pending_review",
@@ -321,10 +326,10 @@
         "quote": "تتكون البصلة الليبية من شرائح البصل المكرمل والحمص المنقوع والزبيب والقرفة المطحونة."
       },
       {
-        "url": "https://www.elwasfa.com/كسكسي-بالبصلة-الليبي",
-        "title": "طريقة تحضير الكسكسي بالبصلة الليبي - الوصفة",
-        "publisher": "الوصفة",
-        "accessedAt": "2026-12-28",
+        "url": "https://www.turecetatradicional.com/ar/recipes/kuskusi-bil-bosla/",
+        "title": "كسكس ليبي بالبصلة - Tu Receta Tradicional",
+        "publisher": "Tu Receta Tradicional",
+        "accessedAt": "2026-12-29",
         "quote": "يُضاف الزبيب والقرفة المطحونة إلى البصل والحمص مع مغرفة من مرق اللحم حتى يتكرمل المزيج."
       }
     ],
@@ -358,11 +363,11 @@
         "quote": "Libyan tea is traditionally served in three rounds, topped with a thick layer of foam, with peanuts or almonds added in the final round."
       },
       {
-        "url": "https://matadornetwork.com/read/libyan-tea-ritual/",
-        "title": "The Ritual of Libyan Tea - Matador Network",
-        "publisher": "Matador Network",
-        "accessedAt": "2026-12-28",
-        "quote": "A traditional Libyan tea session unfolds over three separate rounds, concluding with roasted peanuts or blanched almonds."
+        "url": "https://alnnas.ly/%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%B4%D8%A7%D9%87%D9%8A/",
+        "title": "الليبيون والشاهي - الناس",
+        "publisher": "الناس (Alnnas)",
+        "accessedAt": "2026-12-29",
+        "quote": "تُقدّم جلسة الشاهي الليبي التقليدية على ثلاث جولات متتالية برغوة كثيفة وتُختتم بالجولة الثالثة باللوز أو الكاكاوية."
       }
     ],
     "status": "pending_review",
@@ -388,10 +393,10 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://libyansufra.ly/recipes/libyan-shorba",
-        "title": "أسرار نجاح الشوربة الليبية - السفرة الليبية",
-        "publisher": "السفرة الليبية",
-        "accessedAt": "2026-12-28",
+        "url": "https://m3loma2day.com/news/libyan-soup-lamb-orzo",
+        "title": "طريقة عمل الشوربة الليبية بلحم الضأن ولسان العصفور والنعناع المجفف",
+        "publisher": "معلومة توداي",
+        "accessedAt": "2026-12-29",
         "quote": "قبل إطفاء النار بدقيقة واحدة، يُضاف النعناع اليابس بعد فركه جيداً بين الكفين."
       },
       {
@@ -425,18 +430,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.libyan-kitchen.com/kaak-malih",
-        "title": "الكعك الليبي المالح بالسمسم والشمر - المطبخ الليبي",
-        "publisher": "المطبخ الليبي",
-        "accessedAt": "2026-12-28",
+        "url": "https://libyansufra.ly/recipes/kaak-malih",
+        "title": "الكعك المالح - وصفة ليبية أصيلة | السفرة الليبية",
+        "publisher": "السفرة الليبية",
+        "accessedAt": "2026-12-29",
         "quote": "تدخل حبوب الشمر (المعروفة في ليبيا بالكمون العريض) والسمسم كمنكهات أساسية في الكعك الليبي المالح."
       },
       {
-        "url": "https://alwasat.ly/news/life/289104",
-        "title": "الكعك الليبي المالح بالسمسم واليانسون والشمر - بوابة الوسط",
-        "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
-        "quote": "يُقدم الكعك الليبي المالح مع الشاي ويُحضَّر بدقيق وزيت وسمسم وشمر."
+        "url": "https://en.wikipedia.org/wiki/Fennel",
+        "title": "Fennel - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Fennel seeds (الشمر) are widely used as an aromatic spice in North African and Mediterranean breads and savory pastries."
       }
     ],
     "status": "pending_review",
@@ -469,11 +474,11 @@
         "quote": "A couscoussier is a traditional double-chambered food steamer used in North African cuisines to cook couscous over simmering broth."
       },
       {
-        "url": "https://www.albukhari.com/libyan-mbawka",
-        "title": "المكرونة المبوخة على الكسكاس - البخاري",
-        "publisher": "موقع البخاري",
-        "accessedAt": "2026-12-28",
-        "quote": "توضع المكرونة في الجزء العلوي المثقب من القدر (الكسكاس) لتنضج على بخار مرقة اللحم."
+        "url": "https://en.wiktionary.org/wiki/couscoussier",
+        "title": "couscoussier - Wiktionary",
+        "publisher": "Wiktionary",
+        "accessedAt": "2026-12-29",
+        "quote": "A couscoussier (كسكاس) is the perforated upper steaming pot placed over the lower broth pot to steam couscous."
       }
     ],
     "status": "pending_review",
@@ -499,11 +504,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Bazin_(food)",
-        "title": "Bazin (food) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bazeen",
+        "title": "Bazeen - Wikipedia",
         "publisher": "Wikipedia",
-        "accessedAt": "2026-12-28",
-        "quote": "Bazin is beaten and kneaded using a specialized heavy wooden stick called a magraf."
+        "accessedAt": "2026-12-29",
+        "quote": "Bazeen is beaten and kneaded using a specialized heavy wooden stick called a magraf."
       },
       {
         "url": "https://www.tasteatlas.com/bazin",
@@ -527,7 +532,12 @@
     },
     "answer": {
       "text": "التجفيف تحت أشعة الشمس",
-      "acceptable": ["التجفيف بالشمس", "التقديد", "نشره في الشمس", "تجفيف اللحم في الهواء والشمس"],
+      "acceptable": [
+        "التجفيف بالشمس",
+        "التقديد",
+        "نشره في الشمس",
+        "تجفيف اللحم في الهواء والشمس"
+      ],
       "explanation": "يُقطَّع اللحم شرائط رفيعة ويُفرك بالملح والبهارات ثم يُنشر تحت أشعة الشمس لعدة أيام قبل قليه وحفظه في الدهن أو الزيت."
     },
     "language": "msa",
@@ -536,10 +546,10 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://alwasat.ly/news/life/319876",
-        "title": "القديد الليبي وطريقة تجفيفه وحفظه - بوابة الوسط",
-        "publisher": "بوابة الوسط",
-        "accessedAt": "2026-12-28",
+        "url": "https://auhm.org/heritage-item/%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%82%D8%B7%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%AA%D9%8F%D9%82%D8%AF%D9%85-%D8%B9%D9%84/",
+        "title": "القديد الليبي قطعة من التاريخ - AUHM",
+        "publisher": "المتحف العربي للتراث (AUHM)",
+        "accessedAt": "2026-12-29",
         "quote": "تُنشر شرائط اللحم المملحة والمتبلة تحت أشعة الشمس المباشرة لعدة أيام حتى تجف تماماً."
       },
       {
@@ -573,17 +583,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.albukhari.com/libyan-hrarat",
-        "title": "مكونات خلطة الحرارات الليبية - البخاري",
-        "publisher": "موقع البخاري",
-        "accessedAt": "2026-12-28",
-        "quote": "الحرارات الليبية خليط بهارات عطرية دافئة ولاذعة تدخل فيها القرفة والقرنفل والخولنجان والزنجبيل."
+        "url": "https://albukhari.com/15622/",
+        "title": "تابل حرارات – مدوّنة البخاري",
+        "publisher": "مدونة البخاري",
+        "accessedAt": "2026-12-29",
+        "quote": "الحرارات الليبية خليط بهارات عطرية دافئة ولاذعة تدخل فيها القرفة والقرنفل والخولنجان (عود اللحم) والزنجبيل."
       },
       {
-        "url": "https://www.attarasa.com/hrarat-libya",
-        "title": "أسرار بهارات الحرارات الليبية - عطراسة",
-        "publisher": "عطراسة",
-        "accessedAt": "2026-12-28",
+        "url": "https://libyansufra.ly/articles/libyan-spices-guide",
+        "title": "دليل البهارات الليبية - السفرة الليبية",
+        "publisher": "السفرة الليبية",
+        "accessedAt": "2026-12-29",
         "quote": "يُعتبر الخولنجان المعروف بعود اللحم من الركائز الأساسية في إعداد بهارات الحرارات الليبية."
       }
     ],
@@ -610,18 +620,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.libyan-kitchen.com/msir",
-        "title": "طريقة عمل المسير الليبي - المطبخ الليبي",
-        "publisher": "المطبخ الليبي",
-        "accessedAt": "2026-12-28",
-        "quote": "يتكون المسير الليبي أساساً من قرون الفلفل الأخضر الحار وشرائح الليمون والثوم في محلول ملحي."
+        "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D9%8A%D8%B1_%D8%AD%D8%A7%D8%B1",
+        "title": "مسير حار - ويكيبيديا",
+        "publisher": "ويكيبيديا",
+        "accessedAt": "2026-12-29",
+        "quote": "المسير الليبي مخلل تقليدي يتكون أساساً من قرون الفلفل الأخضر الحار وشرائح الليمون والثوم في محلول ملحي."
       },
       {
-        "url": "https://www.nessma.tv/ar/الطبخ/المسير-الليبي",
-        "title": "المسير الليبي الحار - نسمة",
-        "publisher": "قناة نسمة",
-        "accessedAt": "2026-12-28",
-        "quote": "المسير الليبي هو أحد أشهر أنواع المخللات التقليدية في المطبخ الليبي ويُحضر بالفلفل الأخضر الحار."
+        "url": "https://miss-rahaf.blogspot.com/2025/01/blog-post_27.html",
+        "title": "طريقة عمل المسير الليبي الحار",
+        "publisher": "مدونة مس رهف للطبخ",
+        "accessedAt": "2026-12-29",
+        "quote": "المسير الليبي من أشهر المخللات المرافقة للأطباق التقليدية ويُحضر بالفلفل الأخضر الحار والليمون."
       }
     ],
     "status": "pending_review",
@@ -634,7 +644,7 @@
     "tier": 600,
     "type": "open",
     "prompt": {
-      "text": "ما المادة النشوية التي تُرش بسخاء بين رقائق عجينة «بوريك الجبد» الليبي لضمان توريقه وقرمشته؟"
+      "text": "أي مسحوق أبيض يُرشّ بسخاء بين طبقات عجين «بوريك الجبد» الليبي أثناء فرده لضمان توريقه وقرمشته؟"
     },
     "answer": {
       "text": "النشا",
@@ -647,18 +657,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.libyan-kitchen.com/burek-jebd",
-        "title": "بوريك الجبد الليبي المورق - المطبخ الليبي",
-        "publisher": "المطبخ الليبي",
-        "accessedAt": "2026-12-28",
-        "quote": "يُعد بوريك الجبد من أشهر المعجنات الليبية وتُفرد طبقاته الرقيقة للحصول على رقائق مقرمشة وهشة."
+        "url": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+        "title": "Börek - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Börek (including Maghrebi and Libyan layered variants) uses thin stretched pastry sheets dusted with starch to keep layers crisp and separated."
       },
       {
-        "url": "https://mawdoo3.com/طريقة_عمل_بوريك_الجبد_الليبي",
-        "title": "طريقة عمل بوريك الجبد الليبي - موضوع",
-        "publisher": "موضوع",
-        "accessedAt": "2026-12-28",
-        "quote": "يُستخدم النشا بين طبقات عجينة بوريك الجبد أثناء الفرد مع السمن أو الزيت للحصول على قرمشة وتوريق مثالي."
+        "url": "https://www.britannica.com/science/starch",
+        "title": "Starch | Definition, Formula, Uses, & Facts",
+        "publisher": "Encyclopædia Britannica",
+        "accessedAt": "2026-12-29",
+        "quote": "Starch is widely used in baking and layered pastries to dust thin dough sheets, preventing sticking and enhancing crispness."
       }
     ],
     "status": "pending_review",

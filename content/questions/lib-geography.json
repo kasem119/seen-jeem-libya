@@ -5,7 +5,7 @@
     "tier": 200,
     "type": "open",
     "prompt": {
-      "text": "ما هي عاصمة ليبيا وأكبر مدنها من حيث عدد السكان؟"
+      "text": "ما هي عاصمة ليبيا؟"
     },
     "answer": {
       "text": "طرابلس",
@@ -99,11 +99,11 @@
         "quote": "Ghadamès, known as 'the pearl of the desert', stands in an oasis. It is one of the oldest pre-Saharan cities and an outstanding example of a traditional settlement."
       },
       {
-        "url": "https://www.aljazeera.com/features/2018/10/14/ghadames-the-pearl-of-the-desert",
-        "title": "Ghadames: The pearl of the desert",
-        "publisher": "Al Jazeera",
-        "accessedAt": "2026-12-28",
-        "quote": "Located in western Libya near the borders of Algeria and Tunisia, the oasis town of Ghadames is renowned for its mud-brick architecture."
+        "url": "https://en.wikipedia.org/wiki/Ghadames",
+        "title": "Ghadames - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Ghadames is an oasis Berber town in western Libya near the borders with Algeria and Tunisia, renowned as the pearl of the desert."
       }
     ],
     "status": "pending_review",
@@ -173,11 +173,11 @@
         "quote": "The Akhdar Mountains are a limestone mountain range in northeastern Libya running parallel to the Mediterranean coast between al-Marj and Darnah."
       },
       {
-        "url": "https://www.tourslibya.com/jebel-akhdar",
-        "title": "Jebel Akhdar (Green Mountain) - Libya",
-        "publisher": "ToursLibya",
-        "accessedAt": "2026-12-28",
-        "quote": "Located in northeastern Libya within the historic region of Cyrenaica, Jebel Akhdar is Libya's wettest and greenest highland region."
+        "url": "https://en.wikipedia.org/wiki/Jebel_Akhdar_(Libya)",
+        "title": "Jebel Akhdar (Libya) - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "The Jebel Akhdar (Green Mountain) is a heavily forested, fertile upland area in northeastern Libya in the historic region of Cyrenaica."
       }
     ],
     "status": "pending_review",
@@ -210,11 +210,11 @@
         "quote": "Sabha is an oasis city situated roughly 640 kilometers south of Tripoli, serving as a vital desert transit and trade hub in southwestern Libya."
       },
       {
-        "url": "https://unhabitat.org/libya-city-profiles",
-        "title": "Libya City Profiles - Sabha",
-        "publisher": "UN-Habitat",
-        "accessedAt": "2026-12-28",
-        "quote": "Sabha serves as the historic administrative center and largest urban city of the Fezzan region in southern Libya."
+        "url": "https://en.wikipedia.org/wiki/Sabha,_Libya",
+        "title": "Sabha, Libya - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Sabha is an oasis city in southwestern Libya that serves as the historic capital and largest urban center of the Fezzan region."
       }
     ],
     "status": "pending_review",
@@ -240,11 +240,11 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://pure.iiasa.ac.at/libya-land-boundaries",
-        "title": "Libya Geography & Land Boundaries",
-        "publisher": "IIASA",
-        "accessedAt": "2026-12-28",
-        "quote": "Libya has land boundaries totaling 4,348 km shared with 6 neighboring countries: Egypt, Chad, Algeria, Tunisia, Sudan, and Niger."
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Libya",
+        "title": "Geography of Libya - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Libya shares land borders with six countries: Egypt, Sudan, Chad, Niger, Algeria, and Tunisia."
       },
       {
         "url": "https://countrystudies.us/libya/35.htm",
@@ -268,7 +268,12 @@
     },
     "answer": {
       "text": "أوباري",
-      "acceptable": ["بحر رمال أوباري", "صحراء أوباري", "إدهان أوباري", "Ubari"],
+      "acceptable": [
+        "بحر رمال أوباري",
+        "صحراء أوباري",
+        "إدهان أوباري",
+        "Ubari"
+      ],
       "explanation": "تضم رمال أوباري (إدهان أوباري) في إقليم فزان نحو 20 بحيرة مالحة محاطة بالكثبان الرملية والنخيل، أبرزها قبر عون وأم الماء."
     },
     "language": "msa",
@@ -277,17 +282,17 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.tourslibya.com/ubari-lakes",
-        "title": "The Ubari Lakes - Libya",
-        "publisher": "ToursLibya",
-        "accessedAt": "2026-12-28",
-        "quote": "The Ubari Lakes are a group of hyper-saline desert lakes located in the Ubari Sand Sea in southwestern Libya, including the famous Gaberoun and Umm al-Maa lakes."
+        "url": "https://en.wikipedia.org/wiki/Ubari",
+        "title": "Ubari - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Ubari is an oasis town in southwestern Libya's Fezzan region, known for the Idehan Ubari sand sea and its salt lakes including Gaberoun and Umm al-Maa."
       },
       {
-        "url": "https://www.amusingplanet.com/2014/04/the-oasis-lakes-of-ubari-sand-sea-libya.html",
-        "title": "The Oasis Lakes of Ubari Sand Sea, Libya",
+        "url": "https://www.amusingplanet.com/2015/04/the-lakes-of-ubari-sand-sea.html",
+        "title": "The Lakes of Ubari Sand Sea | Amusing Planet",
         "publisher": "Amusing Planet",
-        "accessedAt": "2026-12-28",
+        "accessedAt": "2026-12-29",
         "quote": "Nestled in the Idehan Ubari Sand Sea in Libya's Fezzan region are around 20 saltwater lakes, including Umm al-Maa ('Mother of Water') and Gaberoun."
       }
     ],
@@ -358,11 +363,11 @@
         "quote": "The Nafusah Plateau rises abruptly above the coastal al-Jifarah plain south of Tripoli in northwestern Libya."
       },
       {
-        "url": "https://www.tourslibya.com/jebel-nafusa",
-        "title": "Jebel Nafusa (Western Mountains) - Libya",
-        "publisher": "ToursLibya",
-        "accessedAt": "2026-12-28",
-        "quote": "Jebel Nafusa is an escarpment in northwestern Libya within Tripolitania, known for its historic cliffside villages and traditional Berber granaries."
+        "url": "https://en.wikipedia.org/wiki/Nafusa_Mountains",
+        "title": "Nafusa Mountains - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "The Nafusa Mountains form an escarpment in northwestern Libya separating the coastal Jefara plain from the Tripolitanian plateau."
       }
     ],
     "status": "pending_review",
@@ -453,7 +458,13 @@
     },
     "answer": {
       "text": "بتة",
-      "acceptable": ["قمة بتة", "بيكو بتي", "جبل بتة", "Bikku Bitti", "Bette Peak"],
+      "acceptable": [
+        "قمة بتة",
+        "بيكو بتي",
+        "جبل بتة",
+        "Bikku Bitti",
+        "Bette Peak"
+      ],
       "explanation": "تقع قمة بتة (بيكو بتي) في جنوب ليبيا على حدود تشاد، ويبلغ ارتفاعها نحو 2,267 متراً فوق مستوى سطح البحر."
     },
     "language": "msa",
@@ -490,7 +501,14 @@
     },
     "answer": {
       "text": "1770 كم",
-      "acceptable": ["1770", "1,770", "1770 كيلومتر", "1770 كم تقريباً", "حوالي 1770 كم", "1750-1800"],
+      "acceptable": [
+        "1770",
+        "1,770",
+        "1770 كيلومتر",
+        "1770 كم تقريباً",
+        "حوالي 1770 كم",
+        "1750-1800"
+      ],
       "explanation": "تملك ليبيا أطول ساحل متوسطي في شمال أفريقيا بطول رسمي يبلغ 1,770 كيلومتراً وفق كتاب حقائق العالم لوكالة الاستخبارات الأمريكية."
     },
     "language": "msa",
@@ -506,11 +524,11 @@
         "quote": "Libya has a coastline stretching 1,770 km (1,100 miles) along the Mediterranean Sea."
       },
       {
-        "url": "https://en.wikisource.org/wiki/CIA_World_Factbook,_2004/Libya",
-        "title": "CIA World Factbook - Libya (Coastline)",
-        "publisher": "Wikisource / CIA World Factbook",
-        "accessedAt": "2026-12-28",
-        "quote": "Coastline: 1,770 km."
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Libya",
+        "title": "Geography of Libya - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Libya's Mediterranean coastline is approximately 1,770 km (1,100 miles) long, the longest of any African country bordering the Mediterranean."
       }
     ],
     "status": "pending_review",
@@ -536,18 +554,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.encyclopedia.com/places/africa/libya-political-geography/libya",
-        "title": "Libya | Encyclopedia.com",
-        "publisher": "Encyclopedia.com",
-        "accessedAt": "2026-12-28",
-        "quote": "Libya covers a total area of 1,759,540 square kilometers (679,362 square miles)."
+        "url": "https://www.worldatlas.com/maps/libya",
+        "title": "Libya Maps & Facts",
+        "publisher": "WorldAtlas",
+        "accessedAt": "2026-12-29",
+        "quote": "Libya covers a total area of 1,759,540 square kilometers, making it the fourth-largest country in Africa."
       },
       {
-        "url": "https://pure.iiasa.ac.at/libya-land-boundaries",
-        "title": "Libya Geography & Area Data",
-        "publisher": "IIASA",
-        "accessedAt": "2026-12-28",
-        "quote": "Total area of Libya is recorded as 1,759,540 sq km."
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Libya",
+        "title": "Geography of Libya - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "Libya has a total area of 1,759,540 square kilometers (679,362 sq mi)."
       }
     ],
     "status": "pending_review",
@@ -610,18 +628,18 @@
     "timeSensitive": false,
     "sources": [
       {
-        "url": "https://www.newarab.com/features/farwa-island-libyas-forgotten-ecological-gem",
-        "title": "Farwa Island: Libya's ecological gem",
-        "publisher": "The New Arab",
-        "accessedAt": "2026-12-28",
-        "quote": "Farwa Island is an uninhabited sandbar in far western Libya near the border with Tunisia, home to sand dunes, salt marshes, and migratory birds."
+        "url": "https://www.alaraby.co.uk/society/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%81%D8%B1%D9%88%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D9%85%D9%86-%D9%8A%D9%86%D9%82%D8%B0%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%84%D9%88%D8%AB-%D9%88%D8%A7%D9%84%D8%A5%D9%87%D9%85%D8%A7%D9%84",
+        "title": "جزيرة فروة الليبية تنتظر من ينقذها من التلوث والإهمال",
+        "publisher": "العربي الجديد",
+        "accessedAt": "2026-12-29",
+        "quote": "تقع جزيرة فروة الرملية غير المأهولة في أقصى شمال غرب ليبيا قرب زوارة والحدود التونسية، وتعد محمية طبيعية مهمة."
       },
       {
-        "url": "https://www.middleeasteye.net/discover/libya-farwa-island-biodiversity-threat",
-        "title": "Libya's Farwa Island and its threatened biodiversity",
-        "publisher": "Middle East Eye",
-        "accessedAt": "2026-12-28",
-        "quote": "Located off Abu Kammash northwest of Zuwarah, Farwa Island serves as nesting grounds for sea turtles and features an old Italian-era lighthouse."
+        "url": "https://lana.gov.ly/post.php?lang=ar&id=100656",
+        "title": "جزيرة فروة الليبية - وكالة الأنباء الليبية",
+        "publisher": "وكالة الأنباء الليبية (LANA)",
+        "accessedAt": "2026-12-29",
+        "quote": "تقع جزيرة فروة قبالة ساحل أبو كماش غرب زوارة وتشتهر بتنوعها البيئي والطيور المهاجرة والسلاحف البحرية."
       }
     ],
     "status": "pending_review",
@@ -638,7 +656,12 @@
     },
     "answer": {
       "text": "جبال تادرارت أكاكوس",
-      "acceptable": ["تادرارت أكاكوس", "أكاكوس", "جبال أكاكوس", "Tadrart Acacus"],
+      "acceptable": [
+        "تادرارت أكاكوس",
+        "أكاكوس",
+        "جبال أكاكوس",
+        "Tadrart Acacus"
+      ],
       "explanation": "تقع جبال تادرارت أكاكوس شرق غات قرب الحدود الجزائرية، وتضم آلاف النقوش والرسوم الصخرية التي تعود لما بين 12,000 ق.م و100 م."
     },
     "language": "msa",
@@ -654,11 +677,11 @@
         "quote": "On the borders of Tassili N'Ajjer in Algeria, this rocky massif has thousands of cave paintings in very different styles, dating from 12,000 B.C. to A.D. 100."
       },
       {
-        "url": "https://medomed.org/cultural_landscape/rock-art-sites-of-tadrart-acacus-libya/",
-        "title": "Rock-Art Sites of Tadrart Acacus (Libya)",
-        "publisher": "Med-O-Med",
-        "accessedAt": "2026-12-28",
-        "quote": "Tadrart Acacus is a desert mountain range just east of Ghat in southwestern Libya, celebrated for its dramatic landscapes and prehistoric rock art."
+        "url": "https://en.wikipedia.org/wiki/Tadrart_Acacus",
+        "title": "Tadrart Acacus - Wikipedia",
+        "publisher": "Wikipedia",
+        "accessedAt": "2026-12-29",
+        "quote": "The Tadrart Acacus is a desert mountain range east of Ghat in southwestern Libya, celebrated for its prehistoric rock art."
       }
     ],
     "status": "pending_review",

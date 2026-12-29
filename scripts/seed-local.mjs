@@ -10,7 +10,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { spawnSync } from "node:child_process";
-import { join, resolve } from "node:path";
+import { join, relative, resolve } from "node:path";
 import process from "node:process";
 import { TextEncoder } from "node:util";
 import {
@@ -19,7 +19,35 @@ import {
 } from "../packages/content-schema/src/index.ts";
 
 const ROOT = process.cwd();
-const DEV_VARS_PATH = resolve(ROOT, "apps", "web", ".dev.vars");
+const WEB_DIR = resolve(ROOT, "apps", "web");
+const DEV_VARS_PATH = resolve(WEB_DIR, ".dev.vars");
+
+function parseCliArgs(argv) {
+  let production = false;
+  let emitSqlPath = null;
+  let noApproveSample = false;
+
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    if (arg === "--production") {
+      production = true;
+      noApproveSample = true;
+    } else if (arg === "--no-approve-sample") {
+      noApproveSample = true;
+    } else if (arg === "--emit-sql") {
+      const next = argv[i + 1];
+      if (!next) {
+        throw new Error("--emit-sql requires a target file path.");
+      }
+      emitSqlPath = resolve(ROOT, next);
+      i += 1;
+    } else if (arg && arg.startsWith("--emit-sql=")) {
+      emitSqlPath = resolve(ROOT, arg.slice("--emit-sql=".length));
+    }
+  }
+
+  return { production, emitSqlPath, noApproveSample };
+}
 
 function loadDevVars(filePath) {
   const vars = {};
@@ -31,7 +59,10 @@ function loadDevVars(filePath) {
     const eqIdx = trimmed.indexOf("=");
     if (eqIdx === -1) continue;
     const key = trimmed.slice(0, eqIdx).trim();
-    const value = trimmed.slice(eqIdx + 1).trim().replace(/^["']|["']$/g, "");
+    const value = trimmed
+      .slice(eqIdx + 1)
+      .trim()
+      .replace(/^["']|["']$/g, "");
     vars[key] = value;
   }
   return vars;
@@ -42,11 +73,13 @@ function sqlStr(value) {
   return `'${String(value).replace(/'/g, "''")}'`;
 }
 
-function mimeForFile(filename) {
-  if (filename.endsWith(".jpg") || filename.endsWith(".jpeg")) return "image/jpeg";
-  if (filename.endsWith(".png")) return "image/png";
-  if (filename.endsWith(".webp")) return "image/webp";
-  if (filename.endsWith(".svg")) return "image/svg+xml";
+export function mimeForFile(filename) {
+  const lower = filename.toLowerCase();
+  if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "image/jpeg";
+  if (lower.endsWith(".png")) return "image/png";
+  if (lower.endsWith(".webp")) return "image/webp";
+  if (lower.endsWith(".avif")) return "image/avif";
+  if (lower.endsWith(".svg")) return "image/svg+xml";
   return "application/octet-stream";
 }
 
@@ -68,14 +101,59 @@ async function hashPasswordPbkdf2(password) {
     256,
   );
   const toHex = (buf) =>
-    Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join(
-      "",
-    );
+    Array.from(new Uint8Array(buf), (b) =>
+      b.toString(16).padStart(2, "0"),
+    ).join("");
   return `pbkdf2_sha256$${iterations}$${toHex(salt)}$${toHex(derived)}`;
 }
 
-async function main() {
-  const devVars = loadDevVars(DEV_VARS_PATH);
+/**
+ * Resolves the local Wrangler JS CLI entrypoint so we invoke `process.execPath`
+ * directly with `shell: false`. This avoids Windows cmd.exe splitting paths that
+ * contain spaces (e.g. `seen jeem Libya`) and eliminates Node DEP0190 warnings.
+ */
+export function resolveWranglerCli(rootDir = ROOT) {
+  const candidates = [
+    resolve(
+      rootDir,
+      "apps",
+      "web",
+      "node_modules",
+      "wrangler",
+      "bin",
+      "wrangler.js",
+    ),
+    resolve(rootDir, "node_modules", "wrangler", "bin", "wrangler.js"),
+  ];
+  for (const candidate of candidates) {
+    if (existsSync(candidate)) {
+      return candidate;
+    }
+  }
+  throw new Error(
+    `Unable to locate wrangler/bin/wrangler.js under ${rootDir}. Run pnpm install first.`,
+  );
+}
+
+function runWrangler(wranglerArgs) {
+  const wranglerCli = resolveWranglerCli(ROOT);
+  const result = spawnSync(process.execPath, [wranglerCli, ...wranglerArgs], {
+    cwd: WEB_DIR,
+    stdio: "inherit",
+    shell: false,
+  });
+  if (result.error) {
+    throw result.error;
+  }
+  if (result.status !== 0) {
+    process.exit(result.status ?? 1);
+  }
+}
+
+export async function buildSeedPlan(options = {}) {
+  const production = Boolean(options.production);
+  const devVars = production ? {} : loadDevVars(DEV_VARS_PATH);
+
   const adminEmail = (
     process.env["SEED_ADMIN_EMAIL"] ??
     devVars["SEED_ADMIN_EMAIL"] ??
@@ -85,10 +163,13 @@ async function main() {
     .toLowerCase();
   const adminPassword =
     process.env["SEED_ADMIN_PASSWORD"] ?? devVars["SEED_ADMIN_PASSWORD"] ?? "";
+
   const approveSample =
-    (process.env["SEED_APPROVE_SAMPLE"] ??
-      devVars["SEED_APPROVE_SAMPLE"] ??
-      "true") !== "false";
+    production || options.noApproveSample
+      ? false
+      : (process.env["SEED_APPROVE_SAMPLE"] ??
+          devVars["SEED_APPROVE_SAMPLE"] ??
+          "true") !== "false";
 
   const categoriesPath = resolve(ROOT, "content", "categories.json");
   const categories = JSON.parse(readFileSync(categoriesPath, "utf8"));
@@ -110,7 +191,7 @@ async function main() {
   const nowIso = new Date().toISOString();
   const statements = [
     "PRAGMA foreign_keys = ON;",
-    `INSERT OR IGNORE INTO packs (id, name_ar, is_free, price_minor, currency, status) VALUES ('pack-launch-free', 'الباقة الليبية الأساسية', 1, 0, 'LYD', 'active');`,
+    `INSERT INTO packs (id, name_ar, is_free, price_minor, currency, status) VALUES ('pack-launch-free', 'الباقة الليبية الأساسية', 1, 0, 'LYD', 'active') ON CONFLICT(id) DO UPDATE SET name_ar = excluded.name_ar, status = excluded.status;`,
   ];
 
   const r2Uploads = [];
@@ -133,32 +214,25 @@ async function main() {
         const mimeType = mimeForFile(coverEntry.file);
         const byteSize = statSync(localCoverPath).size;
         statements.push(
-          `INSERT OR IGNORE INTO media (id, r2_key, mime_type, byte_size, alt_ar, credit, license, created_at) VALUES (${sqlStr(coverMediaId)}, ${sqlStr(r2Key)}, ${sqlStr(mimeType)}, ${byteSize}, ${sqlStr(coverEntry.altAr)}, 'Seen Jeem Libya', 'Project Original', ${sqlStr(nowIso)});`,
+          `INSERT INTO media (id, r2_key, mime_type, byte_size, alt_ar, credit, license, created_at) VALUES (${sqlStr(coverMediaId)}, ${sqlStr(r2Key)}, ${sqlStr(mimeType)}, ${byteSize}, ${sqlStr(coverEntry.altAr)}, 'Seen Jeem Libya', 'Project Original', ${sqlStr(nowIso)}) ON CONFLICT(id) DO UPDATE SET r2_key = excluded.r2_key, mime_type = excluded.mime_type, byte_size = excluded.byte_size, alt_ar = excluded.alt_ar, credit = excluded.credit, license = excluded.license;`,
         );
         r2Uploads.push({ r2Key, localCoverPath, mimeType });
       }
     }
 
     statements.push(
-      `INSERT OR IGNORE INTO categories (id, pack_id, name_ar, description_ar, cover_media_id, sort_order, is_active) VALUES (${sqlStr(cat.id)}, 'pack-launch-free', ${sqlStr(cat.nameAr)}, ${sqlStr(cat.descriptionAr)}, ${sqlStr(coverMediaId)}, ${Number(cat.sortOrder) || 0}, 1);`,
+      `INSERT INTO categories (id, pack_id, name_ar, description_ar, cover_media_id, sort_order, is_active) VALUES (${sqlStr(cat.id)}, 'pack-launch-free', ${sqlStr(cat.nameAr)}, ${sqlStr(cat.descriptionAr)}, ${sqlStr(coverMediaId)}, ${Number(cat.sortOrder) || 0}, 1) ON CONFLICT(id) DO UPDATE SET name_ar = excluded.name_ar, description_ar = excluded.description_ar, cover_media_id = COALESCE(categories.cover_media_id, excluded.cover_media_id), sort_order = excluded.sort_order;`,
     );
-    if (coverMediaId) {
-      statements.push(
-        `UPDATE categories SET cover_media_id = ${sqlStr(coverMediaId)} WHERE id = ${sqlStr(cat.id)} AND cover_media_id IS NULL;`,
-      );
-    }
   }
 
+  let ownerSeeded = false;
   if (adminEmail && adminPassword.length >= 8) {
     const hash = await hashPasswordPbkdf2(adminPassword);
+    const adminId = production ? "admin-owner-initial" : "admin-owner-local";
     statements.push(
-      `INSERT OR IGNORE INTO admin_users (id, email, password_hash, role, created_at) VALUES ('admin-owner-local', ${sqlStr(adminEmail)}, ${sqlStr(hash)}, 'owner', ${sqlStr(nowIso)});`,
+      `INSERT INTO admin_users (id, email, password_hash, role, created_at) VALUES (${sqlStr(adminId)}, ${sqlStr(adminEmail)}, ${sqlStr(hash)}, 'owner', ${sqlStr(nowIso)}) ON CONFLICT(email) DO UPDATE SET password_hash = excluded.password_hash, role = 'owner';`,
     );
-    console.log(`[seed] Prepared local owner account for ${adminEmail}`);
-  } else {
-    console.warn(
-      "[seed] Skipping owner user seed (set SEED_ADMIN_EMAIL and SEED_ADMIN_PASSWORD in apps/web/.dev.vars to seed a local owner).",
-    );
+    ownerSeeded = true;
   }
 
   const questionsDir = resolve(ROOT, "content", "questions");
@@ -175,14 +249,15 @@ async function main() {
     const raw = JSON.parse(readFileSync(join(questionsDir, file), "utf8"));
     const report = validateQuestionBatch(raw);
     if (!report.ok) {
-      console.error(`[seed] Validation failed for ${file}:`, report.errors);
-      process.exit(1);
+      throw new Error(
+        `[seed] Validation failed for ${file}: ${report.errors.join("; ")}`,
+      );
     }
 
     const approvedPerTier = { 200: 0, 400: 0, 600: 0 };
 
     for (const q of raw) {
-      let status = q.status;
+      let status = "pending_review";
       if (approveSample && approvedPerTier[q.tier] < 2) {
         status = "approved";
         approvedPerTier[q.tier] += 1;
@@ -190,14 +265,25 @@ async function main() {
       }
 
       const lang = q.language === "ly-dialect" ? "ar-LY" : "ar-MSA";
+
+      // Upsert question fields on re-seed so repaired prompts/answers/explanations
+      // update cleanly while preserving any existing owner review status/reviewed_by!
+      const statusUpdateExpr = approveSample
+        ? `CASE WHEN questions.status = 'pending_review' AND excluded.status = 'approved' THEN 'approved' ELSE questions.status END`
+        : `questions.status`;
+
       statements.push(
-        `INSERT OR IGNORE INTO questions (id, category_id, tier, type, prompt_text, answer_text, acceptable_json, explanation, language, difficulty_rationale, tags_json, time_sensitive, as_of, status, created_by, created_at) VALUES (${sqlStr(q.id)}, ${sqlStr(q.categoryId)}, ${q.tier}, ${sqlStr(q.type)}, ${sqlStr(q.prompt.text)}, ${sqlStr(q.answer.text)}, ${sqlStr(JSON.stringify(q.answer.acceptable ?? []))}, ${sqlStr(q.answer.explanation ?? null)}, ${sqlStr(lang)}, ${sqlStr(q.difficultyRationale)}, ${sqlStr(JSON.stringify(q.tags ?? []))}, ${q.timeSensitive ? 1 : 0}, ${sqlStr(q.asOf ?? null)}, ${sqlStr(status)}, ${sqlStr(q.createdBy)}, ${sqlStr(q.createdAt)});`,
+        `INSERT INTO questions (id, category_id, tier, type, prompt_text, answer_text, acceptable_json, explanation, language, difficulty_rationale, tags_json, time_sensitive, as_of, status, created_by, created_at) VALUES (${sqlStr(q.id)}, ${sqlStr(q.categoryId)}, ${q.tier}, ${sqlStr(q.type)}, ${sqlStr(q.prompt.text)}, ${sqlStr(q.answer.text)}, ${sqlStr(JSON.stringify(q.answer.acceptable ?? []))}, ${sqlStr(q.answer.explanation ?? null)}, ${sqlStr(lang)}, ${sqlStr(q.difficultyRationale)}, ${sqlStr(JSON.stringify(q.tags ?? []))}, ${q.timeSensitive ? 1 : 0}, ${sqlStr(q.asOf ?? null)}, ${sqlStr(status)}, ${sqlStr(q.createdBy)}, ${sqlStr(q.createdAt)}) ON CONFLICT(id) DO UPDATE SET category_id = excluded.category_id, tier = excluded.tier, type = excluded.type, prompt_text = excluded.prompt_text, answer_text = excluded.answer_text, acceptable_json = excluded.acceptable_json, explanation = excluded.explanation, language = excluded.language, difficulty_rationale = excluded.difficulty_rationale, tags_json = excluded.tags_json, time_sensitive = excluded.time_sensitive, as_of = excluded.as_of, status = ${statusUpdateExpr};`,
       );
 
+      // Replace question_sources cleanly so repaired source URLs/titles/quotes sync on re-seed.
+      statements.push(
+        `DELETE FROM question_sources WHERE question_id = ${sqlStr(q.id)};`,
+      );
       q.sources.forEach((src, idx) => {
         const srcId = `${q.id}-src-${idx + 1}`;
         statements.push(
-          `INSERT OR IGNORE INTO question_sources (id, question_id, url, domain, title, publisher, accessed_at, quote) VALUES (${sqlStr(srcId)}, ${sqlStr(q.id)}, ${sqlStr(src.url)}, ${sqlStr(normalizeDomain(src.url))}, ${sqlStr(src.title)}, ${sqlStr(src.publisher ?? null)}, ${sqlStr(src.accessedAt)}, ${sqlStr(src.quote ?? null)});`,
+          `INSERT INTO question_sources (id, question_id, url, domain, title, publisher, accessed_at, quote) VALUES (${sqlStr(srcId)}, ${sqlStr(q.id)}, ${sqlStr(src.url)}, ${sqlStr(normalizeDomain(src.url))}, ${sqlStr(src.title)}, ${sqlStr(src.publisher ?? null)}, ${sqlStr(src.accessedAt)}, ${sqlStr(src.quote ?? null)});`,
         );
       });
 
@@ -205,61 +291,66 @@ async function main() {
     }
   }
 
-function runPnpm(args) {
-  const result = spawnSync("pnpm", args, {
-    cwd: ROOT,
-    stdio: "inherit",
-    shell: process.platform === "win32",
-  });
-  if (result.error) {
-    throw result.error;
-  }
-  if (result.status !== 0) {
-    process.exit(result.status ?? 1);
-  }
+  return {
+    statements,
+    r2Uploads,
+    categoriesCount: categories.length,
+    totalQuestions,
+    approvedSampleCount,
+    ownerSeeded,
+    adminEmail,
+  };
 }
 
-  const tmpDir = resolve(ROOT, "apps", "web", ".wrangler");
+async function main() {
+  const cli = parseCliArgs(process.argv.slice(2));
+  const plan = await buildSeedPlan(cli);
+
+  if (plan.ownerSeeded) {
+    console.log(`[seed] Prepared owner account for ${plan.adminEmail}`);
+  } else {
+    console.warn(
+      "[seed] Skipping owner user seed (set SEED_ADMIN_EMAIL and SEED_ADMIN_PASSWORD >= 8 chars to seed an owner).",
+    );
+  }
+
+  if (cli.emitSqlPath) {
+    mkdirSync(resolve(cli.emitSqlPath, ".."), { recursive: true });
+    writeFileSync(cli.emitSqlPath, `${plan.statements.join("\n")}\n`, "utf8");
+    console.log(
+      `[seed] Wrote SQL file (${plan.categoriesCount} categories, ${plan.totalQuestions} questions, ${plan.approvedSampleCount} auto-approved) to ${cli.emitSqlPath}`,
+    );
+    return;
+  }
+
+  const tmpDir = resolve(WEB_DIR, ".wrangler");
   mkdirSync(tmpDir, { recursive: true });
   const sqlFile = join(tmpDir, "tmp-seed-local.sql");
-  writeFileSync(sqlFile, statements.join("\n"), "utf8");
+  const relativeSqlFile = relative(WEB_DIR, sqlFile);
+  writeFileSync(sqlFile, `${plan.statements.join("\n")}\n`, "utf8");
 
   try {
     console.log("[seed] Applying local D1 migrations...");
-    runPnpm(["--filter", "@sjl/web", "db:migrate:local"]);
+    runWrangler(["d1", "migrations", "apply", "DB", "--local"]);
 
     console.log(
-      `[seed] Executing seed SQL (${categories.length} categories, ${totalQuestions} questions, ${approvedSampleCount} local sample approved)...`,
+      `[seed] Executing seed SQL (${plan.categoriesCount} categories, ${plan.totalQuestions} questions, ${plan.approvedSampleCount} local sample approved)...`,
     );
-    runPnpm([
-      "--filter",
-      "@sjl/web",
-      "exec",
-      "wrangler",
-      "d1",
-      "execute",
-      "DB",
-      "--local",
-      "--file",
-      sqlFile,
-    ]);
+    runWrangler(["d1", "execute", "DB", "--local", "--file", relativeSqlFile]);
 
-    if (r2Uploads.length > 0) {
+    if (plan.r2Uploads.length > 0) {
       console.log(
-        `[seed] Seeding ${r2Uploads.length} category cover artworks into local R2 (/api/media/categories/<file>)...`,
+        `[seed] Seeding ${plan.r2Uploads.length} category cover artworks into local R2 (/api/media/categories/<file>)...`,
       );
-      for (const item of r2Uploads) {
-        runPnpm([
-          "--filter",
-          "@sjl/web",
-          "exec",
-          "wrangler",
+      for (const item of plan.r2Uploads) {
+        const relativeCoverPath = relative(WEB_DIR, item.localCoverPath);
+        runWrangler([
           "r2",
           "object",
           "put",
           `seen-jeem-libya-media/${item.r2Key}`,
           "--file",
-          item.localCoverPath,
+          relativeCoverPath,
           "--content-type",
           item.mimeType,
           "--local",
@@ -275,4 +366,10 @@ function runPnpm(args) {
   }
 }
 
-await main();
+const isMainModule =
+  process.argv[1] &&
+  resolve(process.argv[1]) === resolve(ROOT, "scripts", "seed-local.mjs");
+
+if (isMainModule) {
+  await main();
+}

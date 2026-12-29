@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   CATEGORY_IDS,
   categoryIdSchema,
+  launchCategoryIdSchema,
   normalizeDomain,
   questionMediaSchema,
   questionSchema,
@@ -23,10 +24,12 @@ function makeValidQuestion(
     answer: {
       text: "1951",
       acceptable: ["24 ديسمبر 1951"],
-      explanation: "أعلن الملك إدريس السنوسي استقلال المملكة الليبية المتحدة في 24 ديسمبر 1951.",
+      explanation:
+        "أعلن الملك إدريس السنوسي استقلال المملكة الليبية المتحدة في 24 ديسمبر 1951.",
     },
     language: "msa",
-    difficultyRationale: "سؤال تاريخي أساسي ومعروف على نطاق واسع في المناهج الليبية.",
+    difficultyRationale:
+      "سؤال تاريخي أساسي ومعروف على نطاق واسع في المناهج الليبية.",
     tags: ["استقلال", "تاريخ-حديث"],
     timeSensitive: false,
     sources: [
@@ -35,14 +38,16 @@ function makeValidQuestion(
         title: "Libya - Independence",
         publisher: "Encyclopaedia Britannica",
         accessedAt: "2026-03-01",
-        quote: "Libya declared its independence as the United Kingdom of Libya on December 24, 1951.",
+        quote:
+          "Libya declared its independence as the United Kingdom of Libya on December 24, 1951.",
       },
       {
         url: "https://ar.wikipedia.org/wiki/استقلال_ليبيا",
         title: "استقلال ليبيا",
         publisher: "ويكيبيديا العربية",
         accessedAt: "2026-03-01",
-        quote: "أُعلن استقلال ليبيا في 24 ديسمبر 1951 باسم المملكة الليبية المتحدة.",
+        quote:
+          "أُعلن استقلال ليبيا في 24 ديسمبر 1951 باسم المملكة الليبية المتحدة.",
       },
     ],
     verification: {
@@ -58,17 +63,30 @@ function makeValidQuestion(
   };
 }
 
-describe("CATEGORY_IDS & categoryIdSchema", () => {
+describe("CATEGORY_IDS, launchCategoryIdSchema & dynamic categoryIdSchema", () => {
   it("contains 10 unique launch category slugs", () => {
     expect(CATEGORY_IDS).toHaveLength(10);
     expect(new Set(CATEGORY_IDS).size).toBe(10);
   });
 
-  it("validates known category slugs and rejects unknown ones", () => {
+  it("validates static launch category slugs via launchCategoryIdSchema and dynamic admin slugs via categoryIdSchema", () => {
     for (const slug of CATEGORY_IDS) {
+      expect(launchCategoryIdSchema.safeParse(slug).success).toBe(true);
       expect(categoryIdSchema.safeParse(slug).success).toBe(true);
     }
-    expect(categoryIdSchema.safeParse("unknown-cat").success).toBe(false);
+    expect(launchCategoryIdSchema.safeParse("lib-music").success).toBe(false);
+    expect(categoryIdSchema.safeParse("lib-music").success).toBe(true);
+    expect(
+      questionSchema.safeParse(
+        makeValidQuestion({
+          id: "lib-music-0001",
+          categoryId: "lib-music",
+        }),
+      ).success,
+    ).toBe(true);
+    expect(categoryIdSchema.safeParse("INVALID_UPPER").success).toBe(false);
+    expect(categoryIdSchema.safeParse("-bad-prefix").success).toBe(false);
+    expect(categoryIdSchema.safeParse("a").success).toBe(false);
   });
 });
 
@@ -282,9 +300,9 @@ describe("validateQuestionBatch", () => {
         e.includes("Duplicate question ID: lib-history-0001"),
       ),
     ).toBe(true);
-    expect(
-      report.errors.some((e) => e.includes("Duplicate prompt text")),
-    ).toBe(true);
+    expect(report.errors.some((e) => e.includes("Duplicate prompt text"))).toBe(
+      true,
+    );
     expect(report.warnings).toHaveLength(3);
   });
 

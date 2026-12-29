@@ -10,7 +10,11 @@ import { getServerRuntime } from "@/server/db";
 import { jsonError, jsonOk } from "@/server/http";
 
 const upsertCategorySchema = z.object({
-  id: z.string().regex(/^[a-z0-9-]+$/).min(2).max(48),
+  id: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .min(2)
+    .max(48),
   nameAr: z.string().min(2).max(80),
   descriptionAr: z.string().min(4).max(240),
   coverMediaId: z.string().min(1).nullable().optional(),
@@ -24,7 +28,7 @@ const toggleCategorySchema = z.object({
 });
 
 export async function GET(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner", "editor"]);
   if (!guard.ok) return guard.response;
 
@@ -33,7 +37,7 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner"]);
   if (!guard.ok) return guard.response;
 
@@ -74,7 +78,7 @@ export async function POST(request: Request) {
 }
 
 export async function PATCH(request: Request) {
-  const { db, jwtSecret } = await getServerRuntime();
+  const { db, jwtSecret } = await getServerRuntime(request);
   const guard = await requireAdmin(request, jwtSecret, ["owner"]);
   if (!guard.ok) return guard.response;
 
@@ -87,7 +91,11 @@ export async function PATCH(request: Request) {
 
   const parsed = toggleCategorySchema.safeParse(rawBody);
   if (!parsed.success) {
-    return jsonError("VALIDATION_ERROR", "Invalid category toggle payload.", 400);
+    return jsonError(
+      "VALIDATION_ERROR",
+      "Invalid category toggle payload.",
+      400,
+    );
   }
 
   const updated = await setCategoryActive(

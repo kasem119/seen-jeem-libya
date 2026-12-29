@@ -37,24 +37,54 @@ describe("server/media helpers", () => {
 
     it("detects valid WebP magic bytes (RIFF....WEBP)", () => {
       const webp = new Uint8Array([
-        0x52, 0x49, 0x46, 0x46, // RIFF
-        0x24, 0x00, 0x00, 0x00, // chunk size
-        0x57, 0x45, 0x42, 0x50, // WEBP
-        0x56, 0x50, 0x38, 0x20, // VP8
+        0x52,
+        0x49,
+        0x46,
+        0x46, // RIFF
+        0x24,
+        0x00,
+        0x00,
+        0x00, // chunk size
+        0x57,
+        0x45,
+        0x42,
+        0x50, // WEBP
+        0x56,
+        0x50,
+        0x38,
+        0x20, // VP8
       ]);
       expect(detectAllowedImageMime(webp)).toBe("image/webp");
     });
 
     it("detects valid AVIF magic bytes (ftypavif and ftypavis)", () => {
       const avifStill = new Uint8Array([
-        0x00, 0x00, 0x00, 0x1c, // box size
-        0x66, 0x74, 0x79, 0x70, // ftyp
-        0x61, 0x76, 0x69, 0x66, // avif
+        0x00,
+        0x00,
+        0x00,
+        0x1c, // box size
+        0x66,
+        0x74,
+        0x79,
+        0x70, // ftyp
+        0x61,
+        0x76,
+        0x69,
+        0x66, // avif
       ]);
       const avifSequence = new Uint8Array([
-        0x00, 0x00, 0x00, 0x20, // box size
-        0x66, 0x74, 0x79, 0x70, // ftyp
-        0x61, 0x76, 0x69, 0x73, // avis
+        0x00,
+        0x00,
+        0x00,
+        0x20, // box size
+        0x66,
+        0x74,
+        0x79,
+        0x70, // ftyp
+        0x61,
+        0x76,
+        0x69,
+        0x73, // avis
       ]);
       expect(detectAllowedImageMime(avifStill)).toBe("image/avif");
       expect(detectAllowedImageMime(avifSequence)).toBe("image/avif");
@@ -90,7 +120,9 @@ describe("server/media helpers", () => {
       ).toBeNull();
       expect(
         detectAllowedImageMime(
-          asciiBytes("<!DOCTYPE html><html><body><script>alert(1)</script></body></html>"),
+          asciiBytes(
+            "<!DOCTYPE html><html><body><script>alert(1)</script></body></html>",
+          ),
         ),
       ).toBeNull();
       expect(
@@ -142,11 +174,17 @@ describe("server/media helpers", () => {
           "image/webp",
           "fixed-uuid-1234",
         ),
-      ).toBe("media/landmarks-pictures/landmarks-pictures-0001/fixed-uuid-1234.webp");
+      ).toBe(
+        "media/landmarks-pictures/landmarks-pictures-0001/fixed-uuid-1234.webp",
+      );
     });
 
     it("generates a random UUID filename when randomId is omitted", () => {
-      const key = buildMediaR2Key("lib-history", "lib-history-0002", "image/jpeg");
+      const key = buildMediaR2Key(
+        "lib-history",
+        "lib-history-0002",
+        "image/jpeg",
+      );
       expect(key).toMatch(
         /^media\/lib-history\/lib-history-0002\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\.jpg$/i,
       );

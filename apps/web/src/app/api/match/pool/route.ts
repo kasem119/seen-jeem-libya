@@ -44,7 +44,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const { db } = await getServerRuntime();
+    const { db } = await getServerRuntime(request);
     const allCategories = await listPlayableCategories(db);
     const categoryById = new Map(allCategories.map((c) => [c.id, c]));
 

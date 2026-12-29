@@ -1,9 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { ApiResponse, AdminMediaUploadData } from "@sjl/shared";
-import {
-  ADMIN_SESSION_COOKIE,
-  signAdminSession,
-} from "@/server/auth/session";
+import { ADMIN_SESSION_COOKIE, signAdminSession } from "@/server/auth/session";
 import { MAX_MEDIA_BYTES } from "@/server/media";
 
 const TEST_ORIGIN = "https://seenjeem.ly";
@@ -17,6 +14,8 @@ const mocks = vi.hoisted(() => {
   const mockListAllAdminCategories = vi.fn();
   const mockUpsertAdminCategory = vi.fn();
   const mockSetCategoryActive = vi.fn();
+  const mockCategoryExists = vi.fn();
+  const mockFindQuestionStatusById = vi.fn();
   const mockInsertQuestionWithSources = vi.fn();
   const mockInsertMediaRecord = vi.fn();
   const mockListMediaRecords = vi.fn();
@@ -29,6 +28,8 @@ const mocks = vi.hoisted(() => {
     mockListAllAdminCategories,
     mockUpsertAdminCategory,
     mockSetCategoryActive,
+    mockCategoryExists,
+    mockFindQuestionStatusById,
     mockInsertQuestionWithSources,
     mockInsertMediaRecord,
     mockListMediaRecords,
@@ -44,6 +45,8 @@ vi.mock("@sjl/db", () => ({
   listAllAdminCategories: mocks.mockListAllAdminCategories,
   upsertAdminCategory: mocks.mockUpsertAdminCategory,
   setCategoryActive: mocks.mockSetCategoryActive,
+  categoryExists: mocks.mockCategoryExists,
+  findQuestionStatusById: mocks.mockFindQuestionStatusById,
   insertQuestionWithSources: mocks.mockInsertQuestionWithSources,
   insertMediaRecord: mocks.mockInsertMediaRecord,
   listMediaRecords: mocks.mockListMediaRecords,
@@ -111,7 +114,8 @@ function buildValidImportQuestion(
         title: "Archaeological Site of Leptis Magna",
         publisher: "UNESCO World Heritage Centre",
         accessedAt: "2026-04-01",
-        quote: "Leptis Magna was embellished by Septimius Severus, who was born there.",
+        quote:
+          "Leptis Magna was embellished by Septimius Severus, who was born there.",
       },
       {
         url: "https://www.britannica.com/biography/Septimius-Severus",
@@ -140,6 +144,8 @@ describe("Admin API route handlers", () => {
     });
     mocks.mockUpsertAdminCategory.mockResolvedValue(undefined);
     mocks.mockSetCategoryActive.mockResolvedValue(true);
+    mocks.mockCategoryExists.mockResolvedValue(true);
+    mocks.mockFindQuestionStatusById.mockResolvedValue(null);
     mocks.mockInsertQuestionWithSources.mockResolvedValue(undefined);
     mocks.mockInsertMediaRecord.mockResolvedValue(undefined);
     mocks.mockAppendAuditLog.mockResolvedValue(undefined);

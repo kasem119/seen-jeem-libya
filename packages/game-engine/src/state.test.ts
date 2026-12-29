@@ -76,7 +76,9 @@ function makeSixCategories(perTierCount = 3): CategoryPoolInput[] {
 
 function unwrapOk<T>(result: Result<T, EngineError>): T {
   if (!result.ok) {
-    throw new Error(`Expected ok result, got ${result.error.code}: ${result.error.message}`);
+    throw new Error(
+      `Expected ok result, got ${result.error.code}: ${result.error.message}`,
+    );
   }
   return result.value;
 }
@@ -260,12 +262,18 @@ describe("buildBoardFromPool", () => {
     const boardNum2 = unwrapOk(buildBoardFromPool({ categories, seed: 98765 }));
     expect(boardNum1).toEqual(boardNum2);
 
-    const boardEmptySeed = unwrapOk(buildBoardFromPool({ categories, seed: "" }));
+    const boardEmptySeed = unwrapOk(
+      buildBoardFromPool({ categories, seed: "" }),
+    );
     expect(boardEmptySeed).toHaveLength(6);
 
     // Different seeds pick a different question arrangement from a 5-per-tier pool
-    const idsStr = boardStr1.flatMap((c) => c.cells.map((cell) => cell.question.id));
-    const idsNum = boardNum1.flatMap((c) => c.cells.map((cell) => cell.question.id));
+    const idsStr = boardStr1.flatMap((c) =>
+      c.cells.map((cell) => cell.question.id),
+    );
+    const idsNum = boardNum1.flatMap((c) =>
+      c.cells.map((cell) => cell.question.id),
+    );
     expect(idsStr).not.toEqual(idsNum);
 
     // Verify 6 columns x 6 cells ordered [200, 200, 400, 400, 600, 600]
@@ -275,12 +283,16 @@ describe("buildBoardFromPool", () => {
 
     for (const col of boardStr1) {
       expect(col.cells).toHaveLength(6);
-      expect(col.cells.map((c) => c.tier)).toEqual([200, 200, 400, 400, 600, 600]);
+      expect(col.cells.map((c) => c.tier)).toEqual([
+        200, 200, 400, 400, 600, 600,
+      ]);
       expect(col.cells.map((c) => c.slotIndex)).toEqual([0, 1, 0, 1, 0, 1]);
       const colQuestionIds = col.cells.map((c) => c.question.id);
       expect(new Set(colQuestionIds).size).toBe(6);
       for (const cell of col.cells) {
-        expect(cell.cellId).toBe(`${col.categoryId}:${cell.tier}:${cell.slotIndex}`);
+        expect(cell.cellId).toBe(
+          `${col.categoryId}:${cell.tier}:${cell.slotIndex}`,
+        );
         expect(cell.isPlayed).toBe(false);
         expect(cell.awardedTo).toBeNull();
         expect(cell.awardedPoints).toBe(0);
@@ -336,7 +348,9 @@ describe("buildBoardFromPool", () => {
       "lib-history-400-0003",
     ]).toContain(tier400Cells[1]?.question.id);
 
-    const tier600Ids = cells.filter((c) => c.tier === 600).map((c) => c.question.id);
+    const tier600Ids = cells
+      .filter((c) => c.tier === 600)
+      .map((c) => c.question.id);
     expect(tier600Ids).toHaveLength(2);
     expect(new Set(tier600Ids).size).toBe(2);
   });
