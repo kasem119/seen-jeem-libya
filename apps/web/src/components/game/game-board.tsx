@@ -1,3 +1,4 @@
+import { Cover } from "./cover";
 import type { Controls } from "@/hooks/use-match";
 import { motion } from "motion/react";
 import { Num } from "../ui/badge";
@@ -31,7 +32,10 @@ export function GameBoard({ s, send }: Controls) {
     >
       {s.board.map((col) => (
         <section key={col.categoryId}>
-          <h3>{col.nameAr}</h3>
+          <h3>
+            <Cover url={col.coverMediaUrl} alt="" />
+            <span>{col.nameAr}</span>
+          </h3>
           {col.cells.map((x) => {
             const team =
               x.awardedTo && x.awardedTo !== "none"

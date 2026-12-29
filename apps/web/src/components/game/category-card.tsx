@@ -1,7 +1,7 @@
 import type { CategorySummary } from "@sjl/shared";
 import { ar } from "./copy-ar";
 import { Badge, Num } from "../ui/badge";
-export const marks = ["♜", "◉", "⚽︎", "❞", "♨︎", "♫", "✧", "☾", "⚛︎", "▣"];
+import { Cover } from "./cover";
 export function CategoryCard({
   category: c,
   order,
@@ -18,9 +18,7 @@ export function CategoryCard({
       aria-pressed={order > 0}
       onClick={pick}
     >
-      <span aria-hidden className="symbol">
-        {marks[c.sortOrder]}
-      </span>
+      <Cover url={c.coverMediaUrl} alt={c.coverAltAr ?? c.nameAr} />
       <h3>{c.nameAr}</h3>
       <p>{c.descriptionAr}</p>
       {order ? (

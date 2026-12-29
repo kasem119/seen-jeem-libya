@@ -9,3 +9,4 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     </main>
   );
 }
+export { siteIcon as metadata } from "@/components/ui/site-icon";
