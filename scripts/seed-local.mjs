@@ -9,7 +9,7 @@ import {
   unlinkSync,
   writeFileSync,
 } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { join, resolve } from "node:path";
 import process from "node:process";
 import { TextEncoder } from "node:util";
@@ -205,63 +205,65 @@ async function main() {
     }
   }
 
+function runPnpm(args) {
+  const result = spawnSync("pnpm", args, {
+    cwd: ROOT,
+    stdio: "inherit",
+    shell: process.platform === "win32",
+  });
+  if (result.error) {
+    throw result.error;
+  }
+  if (result.status !== 0) {
+    process.exit(result.status ?? 1);
+  }
+}
+
   const tmpDir = resolve(ROOT, "apps", "web", ".wrangler");
   mkdirSync(tmpDir, { recursive: true });
   const sqlFile = join(tmpDir, "tmp-seed-local.sql");
   writeFileSync(sqlFile, statements.join("\n"), "utf8");
 
-  const pnpmCmd = process.platform === "win32" ? "pnpm.cmd" : "pnpm";
   try {
     console.log("[seed] Applying local D1 migrations...");
-    execFileSync(pnpmCmd, ["--filter", "@sjl/web", "db:migrate:local"], {
-      cwd: ROOT,
-      stdio: "inherit",
-    });
+    runPnpm(["--filter", "@sjl/web", "db:migrate:local"]);
 
     console.log(
       `[seed] Executing seed SQL (${categories.length} categories, ${totalQuestions} questions, ${approvedSampleCount} local sample approved)...`,
     );
-    execFileSync(
-      pnpmCmd,
-      [
-        "--filter",
-        "@sjl/web",
-        "exec",
-        "wrangler",
-        "d1",
-        "execute",
-        "DB",
-        "--local",
-        "--file",
-        sqlFile,
-      ],
-      { cwd: ROOT, stdio: "inherit" },
-    );
+    runPnpm([
+      "--filter",
+      "@sjl/web",
+      "exec",
+      "wrangler",
+      "d1",
+      "execute",
+      "DB",
+      "--local",
+      "--file",
+      sqlFile,
+    ]);
 
     if (r2Uploads.length > 0) {
       console.log(
         `[seed] Seeding ${r2Uploads.length} category cover artworks into local R2 (/api/media/categories/<file>)...`,
       );
       for (const item of r2Uploads) {
-        execFileSync(
-          pnpmCmd,
-          [
-            "--filter",
-            "@sjl/web",
-            "exec",
-            "wrangler",
-            "r2",
-            "object",
-            "put",
-            `seen-jeem-libya-media/${item.r2Key}`,
-            "--file",
-            item.localCoverPath,
-            "--content-type",
-            item.mimeType,
-            "--local",
-          ],
-          { cwd: ROOT, stdio: "inherit" },
-        );
+        runPnpm([
+          "--filter",
+          "@sjl/web",
+          "exec",
+          "wrangler",
+          "r2",
+          "object",
+          "put",
+          `seen-jeem-libya-media/${item.r2Key}`,
+          "--file",
+          item.localCoverPath,
+          "--content-type",
+          item.mimeType,
+          "--local",
+        ]);
       }
     }
 
