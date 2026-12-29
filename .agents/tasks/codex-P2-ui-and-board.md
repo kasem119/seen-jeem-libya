@@ -10,12 +10,14 @@
 ## 1. Git & Strict File Ownership Protocol
 
 Before writing any code:
+
 ```bash
 git fetch origin
 git checkout -b codex/p2-ui-and-board origin/main
 ```
 
 ### ALLOWED Paths (Codex Owned — Edit/Create ONLY here)
+
 - `apps/web/src/components/**`
 - `apps/web/src/app/(game)/**`
 - `apps/web/src/styles/**`
@@ -23,6 +25,7 @@ git checkout -b codex/p2-ui-and-board origin/main
 - `apps/web/public/sfx/**`
 
 ### FORBIDDEN Paths (Antigravity Owned — DO NOT TOUCH)
+
 - `packages/**` (`shared`, `game-engine`, `db`, `content-schema`)
 - `apps/web/src/app/api/**`
 - `apps/web/src/server/**`
@@ -55,6 +58,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
 ## 4. Deliverables
 
 ### A) Design System & Styling
+
 1. **`apps/web/src/styles/game.css`** (imported inside `apps/web/src/app/(game)/layout.tsx`):
    - TV safe-area utility (`>= 1600px`: `5%` outer padding), Ghadames geometric SVG background pattern (`<= 6%` opacity), Tripoli Old City arch frame styling, and crisp `3px solid var(--color-gold)` focus-visible ring.
    - Honor `@media (prefers-reduced-motion: reduce)` and a `[data-reduced-motion="true"]` override.
@@ -68,6 +72,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
    - `ghadames-backdrop.tsx` — subtle repeating Ghadames geometric SVG motif at `<= 6%` opacity.
 
 ### B) Copy & Formatting
+
 3. **`apps/web/src/components/game/copy-ar.ts`**:
    - Centralize **all** Arabic UI copy in warm Libyan dialect (zero hard-coded Arabic strings inside JSX):
      - Start: **يلا نبدوا**
@@ -79,6 +84,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
    - Format all scores, timers, and point tiers (`200`, `400`, `600`) with Western digits `0–9` using `Intl.NumberFormat("ar-LY", { numberingSystem: "latn" })` and `tabular-nums` inside `<bdi dir="ltr">`.
 
 ### C) Hooks & Audio (`apps/web/src/hooks/` & `apps/web/public/sfx/`)
+
 4. **`apps/web/src/hooks/use-mock-match.ts`**:
    - Strictly typed against `@sjl/shared` (`MatchState`, `GameAction`, `CategorySummary`, `BoardColumn`, `BoardCell`, `GAME_DEFAULTS`).
    - Includes 10 realistic Libyan mock categories matching `CATEGORY_IDS` (at least 6 sample questions per category: 2×200, 2×400, 2×600) plus reserve `400`-tier tie-breaker questions.
@@ -90,6 +96,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
    - Unlocks audio strictly after first user gesture; persists global mute toggle in `localStorage`.
 
 ### D) Interactive Game Components (`apps/web/src/components/game/`)
+
 7. **`scoreboard.tsx`**:
    - Persistent top bar displaying Team A & Team B names, color badges, animated score count-up (`300–400ms`), active-turn highlight ring, and 3 lifeline status chips per team (used vs available).
 8. **`category-card.tsx`**:
@@ -122,6 +129,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
     - Configure `answerSeconds`, `stealSeconds`, `stealEnabled`, `sfxEnabled`, and `reducedMotion` override.
 
 ### E) App Router Screens (`apps/web/src/app/(game)/`)
+
 17. **`apps/web/src/app/(game)/layout.tsx`**:
     - Imports `@/styles/game.css`, wraps game routes with `GhadamesBackdrop` and TV safe-area layout.
 18. **`apps/web/src/app/(game)/setup/page.tsx`**:
@@ -140,6 +148,7 @@ Because Gemini 4 Neon is implementing the pure reducer in `packages/game-engine`
 5. **Contrast & A11y:** ≥4.5:1 contrast (dark navy text `#0A1628` on gold/turquoise/amber buttons), ≥44px touch targets, `3px solid #D9A441` visible focus rings, `prefers-reduced-motion` honored.
 
 ### Required Commands Before Pushing
+
 ```bash
 pnpm typecheck
 pnpm lint
@@ -148,6 +157,7 @@ git status
 ```
 
 Confirm `git status` shows ONLY files under Codex-owned paths, then commit and push:
+
 ```bash
 git add apps/web/src/components apps/web/src/app/(game) apps/web/src/styles apps/web/src/hooks apps/web/public/sfx
 git commit -m "feat(ui): build Libyan RTL design system, setup, draft, and 6x6 game board"

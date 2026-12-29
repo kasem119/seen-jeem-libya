@@ -33,13 +33,13 @@ pnpm dev
 
 ## أوامر الجودة والتحقق / Verification Commands
 
-| Command | Purpose |
-| --- | --- |
-| `pnpm typecheck` | TypeScript `--noEmit` across all workspaces |
-| `pnpm lint` | ESLint across all workspaces (incl. RTL physical-class & engine-purity checks) |
-| `pnpm test` | Vitest unit & API tests across all workspaces |
-| `pnpm content:validate` | Validate all 10 trivia JSON files (schema, unique IDs, ≥2 distinct domains, tier balance) |
-| `pnpm --filter @sjl/web build` | Next.js production build check |
+| Command                        | Purpose                                                                                   |
+| ------------------------------ | ----------------------------------------------------------------------------------------- |
+| `pnpm typecheck`               | TypeScript `--noEmit` across all workspaces                                               |
+| `pnpm lint`                    | ESLint across all workspaces (incl. RTL physical-class & engine-purity checks)            |
+| `pnpm test`                    | Vitest unit & API tests across all workspaces                                             |
+| `pnpm content:validate`        | Validate all 10 trivia JSON files (schema, unique IDs, ≥2 distinct domains, tier balance) |
+| `pnpm --filter @sjl/web build` | Next.js production build check                                                            |
 
 ---
 

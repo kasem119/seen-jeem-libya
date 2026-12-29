@@ -10,12 +10,14 @@
 ## 1. Git & Strict File Ownership Protocol
 
 Before writing any code:
+
 ```bash
 git fetch origin
 git checkout -b codex/p4-final-wiring-and-real-e2e origin/main
 ```
 
 ### ALLOWED Paths (Codex Owned — Edit/Create ONLY here)
+
 - `apps/web/src/components/**`
 - `apps/web/src/app/(game)/**`
 - `apps/web/src/app/admin/**`
@@ -24,6 +26,7 @@ git checkout -b codex/p4-final-wiring-and-real-e2e origin/main
 - `apps/web/public/sfx/**`
 
 ### FORBIDDEN Paths (Antigravity Owned — DO NOT TOUCH)
+
 - `packages/**` (`shared`, `game-engine`, `db`, `content-schema`)
 - `apps/web/src/app/api/**`
 - `apps/web/src/server/**`
@@ -62,6 +65,7 @@ git checkout -b codex/p4-final-wiring-and-real-e2e origin/main
 ## 3. Deliverables
 
 ### Part 1 — Wire Admin Dashboard to All Real Upgraded Endpoints
+
 1. **Owner Review Queue (`apps/web/src/components/admin/review-queue.tsx` & `labels.ts`):**
    - Switch status typing to `QuestionReviewStatus` from `@sjl/shared` and add `"rejected"` (**مرفوض**) to filter tabs, status badges, and 1-click owner action buttons (`PATCH /api/admin/questions/[id]/status`).
    - Render the real **`sources[]`** list on every expanded question card (clickable `<a target="_blank" rel="noopener noreferrer">` with `dir="ltr"` domain/URL, publisher, title, and supporting quote), plus parsed `tags[]` and `altAnswers[]`.
@@ -78,11 +82,13 @@ git checkout -b codex/p4-final-wiring-and-real-e2e origin/main
      - Gallery grid previewing uploaded images via `/api/media/[...key]` with 1-click copy `mediaId` / URL for attaching to questions or categories.
 
 ### Part 2 — Render the 10 Libyan Category Cover Artworks in the Game UI
+
 5. **Category Draft Cards & 6×6 Game Board Headers (`apps/web/src/components/game/`):**
    - `GET /api/catalog/categories` now returns `coverMediaUrl` (e.g. `/api/media/categories/lib-history.jpg`) and `coverAltAr` for all 10 categories after `pnpm db:seed:local`!
    - Render `category.coverMediaUrl` cleanly (with graceful fallback to the geometric crest if null/offline) inside `CategoryCard` (on the Category Draft screen) and compact column header thumbnails on `GameBoard` (maintaining zero layout shift and crisp contrast).
 
 ### Part 3 — Real Full-Stack Local D1 + R2 Browser Playtest (Owned by Codex)
+
 6. **Local Full-Stack Setup Commands (Run by Codex before testing):**
    1. Ensure `apps/web/.dev.vars` exists (copy from `apps/web/.dev.vars.example` if missing — never commit `.dev.vars`!):
       ```env
@@ -119,6 +125,7 @@ git status
 ```
 
 Confirm `git status` touches ONLY Codex-owned paths (never commit `.dev.vars`), commit with a Conventional Commit, and push:
+
 ```bash
 git push -u origin codex/p4-final-wiring-and-real-e2e
 ```
